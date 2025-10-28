@@ -1,0 +1,5 @@
+The concept of Simple Linear Regression is taught first. It's introduced in Video 02, titled "Simple Linear Regression Algorithm Indepth Maths Intuition With Notes In Hindi". The video starts at 9 seconds and covers the basics of the algorithm.
+
+If you want to dive deeper into the implementation of linear regression, I'd recommend watching Video 03, also titled "Linear Regression Practical Implementation In Hindi", which starts at 457 seconds. This video provides a practical example of how to implement linear regression in a real-world scenario.
+
+You can start by watching Video 02 for an introduction to Simple Linear Regression and then move on to Video 03 for hands-on implementation details.

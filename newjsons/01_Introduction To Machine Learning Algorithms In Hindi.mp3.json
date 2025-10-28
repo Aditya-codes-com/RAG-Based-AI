@@ -1,0 +1,397 @@
+{
+    "chunks": [
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 0.0,
+            "end": 22.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my channel.  So guys, in today's video we are going to see the introduction to Machine Learning Algorithms.  So now I have made a playlist about Machine Learning Algorithms.  In this, I will try to explain all the Machine Learning Algorithms, both theoretically and practically.  I have also started a Python playlist, around 6-7 videos have been uploaded there."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 22.0,
+            "end": 48.0,
+            "text": " So you can watch that too.  And here we start to understand about Machine Learning Algorithms.  So today's agenda is that, first we will understand the difference between AI vs ML vs DL vs Data Science.  So let's understand this thing, after that we will understand the types of Machine Learning Algorithms.  And what are the different types of Machine Learning Algorithms that are necessary for us to solve business use cases."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 48.0,
+            "end": 77.0,
+            "text": " So let's discuss the first topic, what is the difference between AI vs ML vs Data Science.  So let's consider a universe, and I want to name this universe as AI.  So this will be my universe, and I want to name it as AI.  So this is AI, at the end of the day you have learned Machine Learning, you have learned Deep Learning,  you have learned Data Science, at the end of the day you are making an AI application."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 77.0,
+            "end": 110.0,
+            "text": " You are making an Artificial Intelligence application.  Always remember guys, that you will always make AI application as the end goal.  If I talk about what is an AI application, I can say in a very simple language that AI application is an application  which can do its task without any human intervention.  So I will write here, it can do its task without any human intervention."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 110.0,
+            "end": 138.0,
+            "text": " Here no human intervention is required, and it can take the decision by using data in a smarter way.  Let me show you some examples, the first example is Netflix.  I hope you all have Netflix, you watch a lot of movies.  There is a feature in Netflix, whenever you watch an action movie,  so if you are continuously watching an action movie,"
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 138.0,
+            "end": 163.0,
+            "text": " after some time, the recommendation is also given to you as an action movie.  After that, you change your taste and watch comedy movies.  After some time, it again starts recommending this type of comedy movies.  So here, what kind of task, AI application will be a small module in Netflix,  which does this task specifically, that is recommendation."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 163.0,
+            "end": 179.0,
+            "text": " And it does it without any human intervention.  Human is using its app, watching movies, doing everything,  but this is an added additional functionality, which is an AI functionality,  which recommends the thing in front of everyone.  So this is a very important point."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 179.0,
+            "end": 192.0,
+            "text": " Let's see the second example, we can write self-driving cars.  What does self-driving cars do?  The passenger sits there automatically, right?  So what does the car do automatically?  Their task is self-driving."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 192.0,
+            "end": 213.0,
+            "text": " So this application is basically, there are such applications in cars,  which detects the road and objects and automatically moves the car.  And in such a way that no harm is done.  So this is also an AI application.  And if we take the third example, we will take the Amazon.in website."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 213.0,
+            "end": 236.0,
+            "text": " If you have seen in Amazon.in, if you take the iPhone,  then it automatically recommends headphones with the iPhone.  So this type of recommendation is also a type of AI application.  Now to implement this, a lot of things are required.  For that, data is required, for that, probably you have applied a machine learning algorithm."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 236.0,
+            "end": 249.0,
+            "text": " Or you have applied the end of recommendation system algorithms.  Or deep learning techniques have been applied. Anything can happen.  Now let's go to the next one.  We have discussed this, what is AI?  Now let's go to machine learning."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 249.0,
+            "end": 278.0,
+            "text": " So where does machine learning come in this?  So we will call machine learning, it is a subset of AI.  And what does it provide?  It provides you with stat tools, stats tools to analyze data, visualize data.  And further, you will be able to forecast it using this stats tool."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 278.0,
+            "end": 300.0,
+            "text": " It will help you in forecasting and help you in predictions.  So here, if I talk about machine learning,  this is specifically machine learning, I will write it here.  This is ML, a machine learning provides you stats tools to analyze data,  visualize data, forecast data, to do some prediction of the new data."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 300.0,
+            "end": 316.0,
+            "text": " So all these tasks are provided by this machine learning.  It is a subset of AI.  We call it as a subset of AI.  So this is the definition in a very simple way.  Now let's come to the next terminology, which is deep learning."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 316.0,
+            "end": 336.0,
+            "text": " Now deep learning is a subset of machine learning.  Now I will tell you why deep learning came.  Think, there was a lot of research in 1950s and 1960s.  And researchers tried to understand,  can we teach the machine in the same way we learn from outside experience,"
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 336.0,
+            "end": 362.0,
+            "text": " how is the learning process automatically?  So the main aim here was to mimic the human brain.  This is the most important point.  So to do this mimicking, we have basically brought deep learning for this.  Where we specifically use neural networks."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 362.0,
+            "end": 386.0,
+            "text": " And here I would like to say multi-layered neural networks.  What are we doing with these multi-layered neural networks?  As our human brain is trained, we can train these machines and applications similarly.  So this is the main part of deep learning.  So this part I am talking about is deep learning, where we specifically use DL."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 386.0,
+            "end": 409.0,
+            "text": " Now see, there are a lot of tools, like if I take the topic of maths,  or the topic of stats, all these places are used somewhere.  In maths, the topics of statistics, linear algebra,  differentiation, integration, wherever we have to implement these topics,  that will definitely be used."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 409.0,
+            "end": 431.0,
+            "text": " So the next point is where will the data scientist come?  Because you have seen a lot of roles, like machine learning engineers, deep learning engineers,  AI engineers, but data scientists are also an amazing job profile.  Why do I say this? Because where will the data scientist come?  So if I assume, if I include the data scientist,"
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 431.0,
+            "end": 452.0,
+            "text": " data scientist can be the part of anything.  I will write it here, green color, sub-color is done,  I will write the data scientist in blue color.  So when I talk about data scientist, it is a part of everything.  Why am I saying this? I will explain it to you now."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 452.0,
+            "end": 476.0,
+            "text": " So this is my data scientist, data science, and it can be the part of anything.  As a data scientist, always remember,  if someone tells you that you have to make a machine learning application,  then the data scientist will have a straight answer that yes, I will make it.  You don't have any option because data scientist specifically focuses on the domain"
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 476.0,
+            "end": 491.0,
+            "text": " and focuses on solving the business use case of the domain.  For that, if it is used for machine learning, then machine learning will use it.  If it is used for deep learning, then deep learning will use it.  If it is used for stats, then stats will use it.  If it is used for linear algebra, then linear algebra."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 491.0,
+            "end": 514.0,
+            "text": " So all the things have to be used in some part or the other.  But their end goal is to finally make an AI application.  So this is the task of a data scientist.  My entire experience in the data science industry is around 7 years.  And I have seen that I have worked in many different domains."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 514.0,
+            "end": 537.0,
+            "text": " I have seen different datasets, live datasets, IOT type datasets.  And as a data scientist, you don't have any option.  You will say that we will work only in machine learning algorithm.  If you call yourself a data scientist, that basically means you have to include any task.  And at the end of the day, you have to create an AI application."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 537.0,
+            "end": 556.0,
+            "text": " So this is a very important thing.  Understanding this is a very important thing.  If you become a data scientist in the industry, you will not have any option.  You will say that I have to work only in the vision project.  No, you will have to work in deep learning, vision, machine learning."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 556.0,
+            "end": 570.0,
+            "text": " You have to take it.  That is the true role of a data scientist.  I have seen many people, I have seen my juniors.  When my old company used to come in Panasonic, people used to say that I am good in machine learning.  But I want to call myself a data scientist."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 570.0,
+            "end": 585.0,
+            "text": " So I say there that you are not a data scientist.  You are specifically in the same role.  So this is a very good, simple language I have explained to you.  What is the difference between AI vs Machine Learning vs Deep Learning.  Now let me take the next topic."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 585.0,
+            "end": 605.0,
+            "text": " Machine Learning and Deep Learning.  So about Machine Learning and Deep Learning.  When I talk about Machine Learning and Deep Learning,  Now you have to find out that there are so many different types of algorithms.  Whenever we solve any problem, usually we solve two types of problems."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 605.0,
+            "end": 627.0,
+            "text": " One is supervised machine learning, supervised machine learning, unsupervised machine learning.  So let's discuss what happens in supervised machine learning algorithm.  Whenever I talk about supervised machine learning algorithm,  First of all, we take an example according to a data set.  There are two important things in the data set."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 627.0,
+            "end": 650.0,
+            "text": " One is independent features and one is dependent features.  Now let's take an example of independent and dependent features.  Let me take two simple features.  One is age and one is weight.  Now in this I will say that independent feature is my age and dependent feature is my weight."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 651.0,
+            "end": 676.0,
+            "text": " That basically means, based on this age values, I want to predict.  I want to predict what is the weight.  So in this case, I am saying independent because when this value changes, the weight value will also change.  So here you know that I know my output feature.  I know my output feature."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 676.0,
+            "end": 696.0,
+            "text": " I know my output feature.  So what I will do with this, I will train a machine learning algorithm,  which in the future can take the value of new age and predict my weight or someone else's weight.  So this is our prediction.  And we call this hypothesis."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 696.0,
+            "end": 717.0,
+            "text": " Hypothesis is also called.  So basically what happens, I will train my model in this data set.  And after that I give new age, so it should do its own prediction.  So always remember in supervised, your output feature is there.  Your output feature is specifically said there that this is the dependent feature and you have to compute all this."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 717.0,
+            "end": 738.0,
+            "text": " So I hope you understand.  Now let's solve two types of problems in supervised machine learning.  So I will write here, in supervised machine learning algorithms, we solve two types of problems.  And this also applies to deep learning.  One is your classification problem."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 738.0,
+            "end": 757.0,
+            "text": " Now what is the classification problem and regression problem?  Let me give you an example for both.  So this is your first thing.  Now understand that I have written classification here.  Let's see a data set of classification."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 757.0,
+            "end": 779.0,
+            "text": " Understand that I have three features.  Number of study hours.  Number of play hours.  Number of sleep hours.  Now you have these three features and according to this I have been given an output."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 779.0,
+            "end": 796.0,
+            "text": " Whether the person is passing or failing.  Whether the person is passing or failing.  So if I see this, these three features are my independent feature.  This is my dependent feature.  This is independent and this is dependent."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 796.0,
+            "end": 821.0,
+            "text": " So I write here, independent feature and this is dependent.  Now in dependent feature, whenever we solve a classification problem,  your output will be of categorical value and will be at a fixed number.  Like here there are only two outputs, either pass or fail.  So this is called binary classification problem."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 821.0,
+            "end": 843.0,
+            "text": " If we have multiple options here but fixed number of options,  then we will call it multi-class classification problem.  So this was the example of classification problem.  Now let's see the second example which we will call regression problem.  Now in regression problem, I will take a very simple feature."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 843.0,
+            "end": 865.0,
+            "text": " Suppose I have a feature house size and this is house price.  And I will take another example of feature, location.  So these are my two independent features and this is my dependent feature.  Which is the output feature.  Now here, according to this value, the price of the house keeps increasing."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 866.0,
+            "end": 883.0,
+            "text": " So here you can see, this value is the output.  This is a continuous value. Anything can come here.  Anything can come here based on these independent features.  So this will be called regression problem statement.  Whenever your output value is continuous."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 883.0,
+            "end": 898.0,
+            "text": " So what will happen now? Your graph will be like this.  So this is your data, data points.  And this is according to your size.  Suppose we are taking only two features as an example.  So I will make a straight line here and will solve this regression problem."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 898.0,
+            "end": 921.0,
+            "text": " So this line is coming from regression algorithm.  And specifically I will talk about linear regression.  Non-linear regression is also a different problem statement.  But I am showing you an example of what is the difference between classification and regression.  And this classification and regression problem can be solved by deep learning."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 921.0,
+            "end": 938.0,
+            "text": " So let's see which are the machine learning algorithms and deep learning algorithms.  So I am going to write ML algorithm here.  And deep learning algorithm.  I will assume deep learning is in ML only.  Deep learning is a subset of machine learning."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 938.0,
+            "end": 963.0,
+            "text": " So here if I divide by two according to regression and classification.  So which algorithms come?  So here our first one will be linear regression.  Second one will be lasso and ridge.  Third one will be decision tree."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 963.0,
+            "end": 991.0,
+            "text": " There are many algorithms and I am telling you in this playlist.  I will upload all the algorithms within two months time.  Decision tree regression.  Random forest regression.  Next one is XGBoost regression."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 991.0,
+            "end": 1007.0,
+            "text": " So there are many algorithms like this.  If I talk about deep learning, we use ANN in regression.  In 7th we use RNN.  We solve that also as a regression problem.  Because you will understand in the performance matrix we will use."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 1007.0,
+            "end": 1023.0,
+            "text": " So if I talk about classification here.  In classification, which algorithms we use?  Logistic.  Second one.  All these algorithms we will write classification only."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 1023.0,
+            "end": 1033.0,
+            "text": " Decision tree classification.  Random forest classification.  XGBoost.  AdaBoost.  We use ANN also to solve classification problem."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 1033.0,
+            "end": 1056.0,
+            "text": " We use CNN to solve image classification.  So these were some examples with respect to ML algorithms and DL algorithms.  Now let's discuss about unsupervised ML.  Here we specifically solve the problem of clustering.  In unsupervised ML, there is no output."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 1057.0,
+            "end": 1073.0,
+            "text": " Suppose you have salary and age.  So these are two data sets.  You have some values.  You have put many values here.  So what you will do is by using unsupervised ML, you will make groups of these."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 1073.0,
+            "end": 1089.0,
+            "text": " So when you plot this,  In this, using unsupervised ML, you will make different groups of these.  Let's say that this group's salary is the highest.  This group's salary is less.  This cluster's salary is less."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 1089.0,
+            "end": 1104.0,
+            "text": " This cluster's salary is a little less.  So you can make groups by taking different examples.  Why will this be useful?  Because this will be useful for our customer segmentation.  Because according to that group, we make our different models."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 1104.0,
+            "end": 1121.0,
+            "text": " So I hope you got the idea.  In unsupervised ML, we have many algorithms like hierarchical clustering, K-means clustering,  DB scan clustering.  So we use all these clustering differently.  So I hope you got the idea."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 1121.0,
+            "end": 1137.0,
+            "text": " This was the first tutorial introduction to ML algorithm.  Please make sure that you watch the whole video and revise it.  Because when I will start the regression algorithm, you will get a lot of understanding.  So understand it very well.  So yes, I will see you all in the next video."
+        },
+        {
+            "number": "01",
+            "title": "Introduction To Machine Learning Algorithms In Hindi",
+            "start": 1137.0,
+            "end": 1139.0,
+            "text": " Have a great day. Thank you and all. Bye-bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my channel. So guys, in today's video we are going to see the introduction to Machine Learning Algorithms. So now I have made a playlist about Machine Learning Algorithms. In this, I will try to explain all the Machine Learning Algorithms, both theoretically and practically. I have also started a Python playlist, around 6-7 videos have been uploaded there. So you can watch that too. And here we start to understand about Machine Learning Algorithms. So today's agenda is that, first we will understand the difference between AI vs ML vs DL vs Data Science. So let's understand this thing, after that we will understand the types of Machine Learning Algorithms. And what are the different types of Machine Learning Algorithms that are necessary for us to solve business use cases. So let's discuss the first topic, what is the difference between AI vs ML vs Data Science. So let's consider a universe, and I want to name this universe as AI. So this will be my universe, and I want to name it as AI. So this is AI, at the end of the day you have learned Machine Learning, you have learned Deep Learning, you have learned Data Science, at the end of the day you are making an AI application. You are making an Artificial Intelligence application. Always remember guys, that you will always make AI application as the end goal. If I talk about what is an AI application, I can say in a very simple language that AI application is an application which can do its task without any human intervention. So I will write here, it can do its task without any human intervention. Here no human intervention is required, and it can take the decision by using data in a smarter way. Let me show you some examples, the first example is Netflix. I hope you all have Netflix, you watch a lot of movies. There is a feature in Netflix, whenever you watch an action movie, so if you are continuously watching an action movie, after some time, the recommendation is also given to you as an action movie. After that, you change your taste and watch comedy movies. After some time, it again starts recommending this type of comedy movies. So here, what kind of task, AI application will be a small module in Netflix, which does this task specifically, that is recommendation. And it does it without any human intervention. Human is using its app, watching movies, doing everything, but this is an added additional functionality, which is an AI functionality, which recommends the thing in front of everyone. So this is a very important point. Let's see the second example, we can write self-driving cars. What does self-driving cars do? The passenger sits there automatically, right? So what does the car do automatically? Their task is self-driving. So this application is basically, there are such applications in cars, which detects the road and objects and automatically moves the car. And in such a way that no harm is done. So this is also an AI application. And if we take the third example, we will take the Amazon.in website. If you have seen in Amazon.in, if you take the iPhone, then it automatically recommends headphones with the iPhone. So this type of recommendation is also a type of AI application. Now to implement this, a lot of things are required. For that, data is required, for that, probably you have applied a machine learning algorithm. Or you have applied the end of recommendation system algorithms. Or deep learning techniques have been applied. Anything can happen. Now let's go to the next one. We have discussed this, what is AI? Now let's go to machine learning. So where does machine learning come in this? So we will call machine learning, it is a subset of AI. And what does it provide? It provides you with stat tools, stats tools to analyze data, visualize data. And further, you will be able to forecast it using this stats tool. It will help you in forecasting and help you in predictions. So here, if I talk about machine learning, this is specifically machine learning, I will write it here. This is ML, a machine learning provides you stats tools to analyze data, visualize data, forecast data, to do some prediction of the new data. So all these tasks are provided by this machine learning. It is a subset of AI. We call it as a subset of AI. So this is the definition in a very simple way. Now let's come to the next terminology, which is deep learning. Now deep learning is a subset of machine learning. Now I will tell you why deep learning came. Think, there was a lot of research in 1950s and 1960s. And researchers tried to understand, can we teach the machine in the same way we learn from outside experience, how is the learning process automatically? So the main aim here was to mimic the human brain. This is the most important point. So to do this mimicking, we have basically brought deep learning for this. Where we specifically use neural networks. And here I would like to say multi-layered neural networks. What are we doing with these multi-layered neural networks? As our human brain is trained, we can train these machines and applications similarly. So this is the main part of deep learning. So this part I am talking about is deep learning, where we specifically use DL. Now see, there are a lot of tools, like if I take the topic of maths, or the topic of stats, all these places are used somewhere. In maths, the topics of statistics, linear algebra, differentiation, integration, wherever we have to implement these topics, that will definitely be used. So the next point is where will the data scientist come? Because you have seen a lot of roles, like machine learning engineers, deep learning engineers, AI engineers, but data scientists are also an amazing job profile. Why do I say this? Because where will the data scientist come? So if I assume, if I include the data scientist, data scientist can be the part of anything. I will write it here, green color, sub-color is done, I will write the data scientist in blue color. So when I talk about data scientist, it is a part of everything. Why am I saying this? I will explain it to you now. So this is my data scientist, data science, and it can be the part of anything. As a data scientist, always remember, if someone tells you that you have to make a machine learning application, then the data scientist will have a straight answer that yes, I will make it. You don't have any option because data scientist specifically focuses on the domain and focuses on solving the business use case of the domain. For that, if it is used for machine learning, then machine learning will use it. If it is used for deep learning, then deep learning will use it. If it is used for stats, then stats will use it. If it is used for linear algebra, then linear algebra. So all the things have to be used in some part or the other. But their end goal is to finally make an AI application. So this is the task of a data scientist. My entire experience in the data science industry is around 7 years. And I have seen that I have worked in many different domains. I have seen different datasets, live datasets, IOT type datasets. And as a data scientist, you don't have any option. You will say that we will work only in machine learning algorithm. If you call yourself a data scientist, that basically means you have to include any task. And at the end of the day, you have to create an AI application. So this is a very important thing. Understanding this is a very important thing. If you become a data scientist in the industry, you will not have any option. You will say that I have to work only in the vision project. No, you will have to work in deep learning, vision, machine learning. You have to take it. That is the true role of a data scientist. I have seen many people, I have seen my juniors. When my old company used to come in Panasonic, people used to say that I am good in machine learning. But I want to call myself a data scientist. So I say there that you are not a data scientist. You are specifically in the same role. So this is a very good, simple language I have explained to you. What is the difference between AI vs Machine Learning vs Deep Learning. Now let me take the next topic. Machine Learning and Deep Learning. So about Machine Learning and Deep Learning. When I talk about Machine Learning and Deep Learning, Now you have to find out that there are so many different types of algorithms. Whenever we solve any problem, usually we solve two types of problems. One is supervised machine learning, supervised machine learning, unsupervised machine learning. So let's discuss what happens in supervised machine learning algorithm. Whenever I talk about supervised machine learning algorithm, First of all, we take an example according to a data set. There are two important things in the data set. One is independent features and one is dependent features. Now let's take an example of independent and dependent features. Let me take two simple features. One is age and one is weight. Now in this I will say that independent feature is my age and dependent feature is my weight. That basically means, based on this age values, I want to predict. I want to predict what is the weight. So in this case, I am saying independent because when this value changes, the weight value will also change. So here you know that I know my output feature. I know my output feature. I know my output feature. So what I will do with this, I will train a machine learning algorithm, which in the future can take the value of new age and predict my weight or someone else's weight. So this is our prediction. And we call this hypothesis. Hypothesis is also called. So basically what happens, I will train my model in this data set. And after that I give new age, so it should do its own prediction. So always remember in supervised, your output feature is there. Your output feature is specifically said there that this is the dependent feature and you have to compute all this. So I hope you understand. Now let's solve two types of problems in supervised machine learning. So I will write here, in supervised machine learning algorithms, we solve two types of problems. And this also applies to deep learning. One is your classification problem. Now what is the classification problem and regression problem? Let me give you an example for both. So this is your first thing. Now understand that I have written classification here. Let's see a data set of classification. Understand that I have three features. Number of study hours. Number of play hours. Number of sleep hours. Now you have these three features and according to this I have been given an output. Whether the person is passing or failing. Whether the person is passing or failing. So if I see this, these three features are my independent feature. This is my dependent feature. This is independent and this is dependent. So I write here, independent feature and this is dependent. Now in dependent feature, whenever we solve a classification problem, your output will be of categorical value and will be at a fixed number. Like here there are only two outputs, either pass or fail. So this is called binary classification problem. If we have multiple options here but fixed number of options, then we will call it multi-class classification problem. So this was the example of classification problem. Now let's see the second example which we will call regression problem. Now in regression problem, I will take a very simple feature. Suppose I have a feature house size and this is house price. And I will take another example of feature, location. So these are my two independent features and this is my dependent feature. Which is the output feature. Now here, according to this value, the price of the house keeps increasing. So here you can see, this value is the output. This is a continuous value. Anything can come here. Anything can come here based on these independent features. So this will be called regression problem statement. Whenever your output value is continuous. So what will happen now? Your graph will be like this. So this is your data, data points. And this is according to your size. Suppose we are taking only two features as an example. So I will make a straight line here and will solve this regression problem. So this line is coming from regression algorithm. And specifically I will talk about linear regression. Non-linear regression is also a different problem statement. But I am showing you an example of what is the difference between classification and regression. And this classification and regression problem can be solved by deep learning. So let's see which are the machine learning algorithms and deep learning algorithms. So I am going to write ML algorithm here. And deep learning algorithm. I will assume deep learning is in ML only. Deep learning is a subset of machine learning. So here if I divide by two according to regression and classification. So which algorithms come? So here our first one will be linear regression. Second one will be lasso and ridge. Third one will be decision tree. There are many algorithms and I am telling you in this playlist. I will upload all the algorithms within two months time. Decision tree regression. Random forest regression. Next one is XGBoost regression. So there are many algorithms like this. If I talk about deep learning, we use ANN in regression. In 7th we use RNN. We solve that also as a regression problem. Because you will understand in the performance matrix we will use. So if I talk about classification here. In classification, which algorithms we use? Logistic. Second one. All these algorithms we will write classification only. Decision tree classification. Random forest classification. XGBoost. AdaBoost. We use ANN also to solve classification problem. We use CNN to solve image classification. So these were some examples with respect to ML algorithms and DL algorithms. Now let's discuss about unsupervised ML. Here we specifically solve the problem of clustering. In unsupervised ML, there is no output. Suppose you have salary and age. So these are two data sets. You have some values. You have put many values here. So what you will do is by using unsupervised ML, you will make groups of these. So when you plot this, In this, using unsupervised ML, you will make different groups of these. Let's say that this group's salary is the highest. This group's salary is less. This cluster's salary is less. This cluster's salary is a little less. So you can make groups by taking different examples. Why will this be useful? Because this will be useful for our customer segmentation. Because according to that group, we make our different models. So I hope you got the idea. In unsupervised ML, we have many algorithms like hierarchical clustering, K-means clustering, DB scan clustering. So we use all these clustering differently. So I hope you got the idea. This was the first tutorial introduction to ML algorithm. Please make sure that you watch the whole video and revise it. Because when I will start the regression algorithm, you will get a lot of understanding. So understand it very well. So yes, I will see you all in the next video. Have a great day. Thank you and all. Bye-bye."
+}

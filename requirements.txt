@@ -1,0 +1,6 @@
+streamlit
+faiss-cpu
+joblib
+pandas
+numpy
+openai

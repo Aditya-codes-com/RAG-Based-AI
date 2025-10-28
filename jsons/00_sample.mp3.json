@@ -1,0 +1,26 @@
+{
+    "chunks": [
+        {
+            "number": "00",
+            "title": "sample",
+            "start": 0.0,
+            "end": 4.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel."
+        },
+        {
+            "number": "00",
+            "title": "sample",
+            "start": 4.0,
+            "end": 7.0,
+            "text": " So guys, we will continue the playlist of machine learning."
+        },
+        {
+            "number": "00",
+            "title": "sample",
+            "start": 7.0,
+            "end": 11.0,
+            "text": " In the previous video, we saw that decision tree classes are very important."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning. In the previous video, we saw that decision tree classes are very important."
+}

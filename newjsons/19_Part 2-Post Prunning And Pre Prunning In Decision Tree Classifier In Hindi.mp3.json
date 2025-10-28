@@ -1,0 +1,257 @@
+{
+    "chunks": [
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 0.0,
+            "end": 25.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning.  And in the previous video, we saw that we understood the in-depth intuition of decision tree classifier.  In short, how decision tree is made with the help of entropy, Gini impurity and information gain.  And we constructed it and we saw a lot of mathematical intuition."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 25.0,
+            "end": 42.0,
+            "text": " In today's video, we are going to cover a very important topic from the point of view of entropy.  We call it post pruning and pre pruning.  Now what is post pruning and pre pruning?  What is pruning?  Pruning means, you must have seen in the garden, right?"
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 42.0,
+            "end": 63.0,
+            "text": " Whenever a tree grows too much or weeds come, we cut it.  So we prune it so that we can decorate it and show it well.  So in the case of decision tree, we have to do a little pruning.  Because if I talk from a mathematical point of view, then decision tree leads to over fitting.  You should know how we will discuss it."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 63.0,
+            "end": 80.0,
+            "text": " So let's go without wasting any time, I will share the screen with you.  But before that, please make sure that you subscribe the channel.  Share with all your friends because I am teaching in Hindi.  And I will try to put more than 500 videos in this year of all machine learning algorithms.  And apart from that, I will also tell you practical implementation."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 80.0,
+            "end": 103.0,
+            "text": " So let's go without wasting any time, let's go to the screen.  So your first question, in our previous video, we saw entropy, Gini impurity.  And we also understood the differences between them.  Because it actually determines split, purity split.  So apart from that, we had completed something called as information gain."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 103.0,
+            "end": 128.0,
+            "text": " So we have covered all this, we have covered all this very efficiently.  And in today's video, as I said, we will discuss about post pruning and pre pruning.  So let's say that I have a dataset F1, F2, F3 and this is my output feature.  In the current fieldwork, I am taking this example of classification problem.  So as we have all these features, you know what we do."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 128.0,
+            "end": 142.0,
+            "text": " First of all, we construct the decision tree.  If you have constructed the decision tree, then understand that this is my decision tree.  I have taken F1 root node here.  You know how to take root node according to information gain.  And I have started dividing like this."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 142.0,
+            "end": 166.0,
+            "text": " Let's say, and this is done and this is also done.  Let's say that I have got this kind of decision tree of this dataset.  Now the decision tree that has been constructed, you know that when we make decision tree,  If we do not select any parameter, then it will split to the entire leaf node.  So what you are seeing here, right, these are all leaf nodes."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 166.0,
+            "end": 186.0,
+            "text": " This, this, this, this, these are all leaf nodes, right.  So it has been split to the entire leaf node in depth.  Because we have not selected any parameter yet.  There are some hyper parameters also with which we can apply some pruning techniques, not even leaf node.  I will just talk about that."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 186.0,
+            "end": 201.0,
+            "text": " Now what will happen in this scenario?  Always it leads to something called as overfitting.  Overfitting always happens in this scenario.  Why? Because the decision tree that has been constructed, right,  Obviously you know that it is constructed from training dataset, right."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 201.0,
+            "end": 218.0,
+            "text": " Now whenever you construct any decision tree from training dataset,  To the entire leaf node, then obviously when you take test data,  Then obviously it will give less accuracy.  So that scenario, what we call, overfitting condition.  So overfitting condition can be a lot with this type of decision tree."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 218.0,
+            "end": 236.0,
+            "text": " Now if we have to prevent this, then how will we do it?  So for this we use two steps.  One is post pruning, post pruning,  You can get to know from the name only, what is post pruning and pre pruning.  Now I will definitely tell you what is post pruning and what is not."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 236.0,
+            "end": 259.0,
+            "text": " So post pruning, first if I take a point, how does post pruning save you from overfitting?  Post pruning, as the name says, post, post means first you make a decision tree,  Okay, after that start cutting it.  Start cutting, I am telling you in Hindi.  It means after that you basically define how much depth should be there."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 259.0,
+            "end": 275.0,
+            "text": " Maximum feature that you are taking to split, how much should it be.  There are many different parameters.  Now in the fieldwork, there is a parameter called max depth,  I will explain you according to that.  Let's say in this node, we had 9 yes and 2 no's."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 275.0,
+            "end": 294.0,
+            "text": " 9 yes and 2 no's, this is my output.  Now if I see this 9 yes and 2 no's, it is still an impure split.  So what I did is I split it more, now here I have 9 yes and here I have 2 no's.  This is 0 no's, this is 0 yes.  So here you see, this is basically our leaf node."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 294.0,
+            "end": 311.0,
+            "text": " It became a leaf node.  So this is good, you have split the whole leaf node.  But you understand guys, here you see the ratio of the number of yes and no's.  Here when you say 9 yes, the ratio of yes is quite high.  You did not need to split this."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 311.0,
+            "end": 330.0,
+            "text": " Whenever any data point comes on this node, by default, which is the highest?  If yes is more, then I would have made its output yes only.  You did not need to split more.  So this is what we can do by setting up this max depth parameter.  If I say max depth, I define the level in max depth."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 330.0,
+            "end": 350.0,
+            "text": " This is my 0 level, this is my 1 level, this is my 2 level, this is my 3 level and this is finally my 4 level.  What I could have done is I would have defined max depth in 3 level.  And I would have said that I do not want to split beyond this.  So what happened here is I saved this overfitting condition.  Because when my new test data set will come,"
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 350.0,
+            "end": 371.0,
+            "text": " Obviously we have done a hyper parameter tuning.  This is a hyper parameter tuning technique.  And I have put a restriction with this hyper parameter that you can split up to this only.  You will not go beyond that.  So in this way, you will give a good output of training data and test data."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 371.0,
+            "end": 383.0,
+            "text": " So in that condition, what is happening to us?  We are making overfitting normal.  We are reducing overfitting.  This is about post pruning.  Now what is pre pruning?"
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 383.0,
+            "end": 403.0,
+            "text": " See, the name says pre pruning.  Pre pruning means, if I go to the second topic, pre pruning.  In pre pruning, I am simply saying that as you are constructing decision tree,  Then only you start applying this hyper parameter tuning.  First of all, you define max depth in some range of values."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 403.0,
+            "end": 420.0,
+            "text": " And there are some more features like max features, number of features used to split.  Here also you define it from the beginning.  And from these, it will select.  Basically, it will select decision tree.  And will apply all parameters to see where the accuracy is coming the most."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 420.0,
+            "end": 438.0,
+            "text": " If I make decision tree up to the third level,  Is my accuracy coming more with train, test and validation data set?  So pre pruning says that as you are constructing decision tree,  Then only you apply all hyper parameters.  Post pruning says that first you construct decision tree, then you apply."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 438.0,
+            "end": 455.0,
+            "text": " This is the simple difference.  Now my next question is when I have to apply post pruning and when I have to apply pre pruning.  You can apply post pruning for smaller data set.  Because obviously when you are making decision tree of smaller data set,  Then you will get a small decision tree."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 455.0,
+            "end": 468.0,
+            "text": " So you will be able to see that yes, you can keep it in this much depth.  You should always do pre pruning for bigger data set.  Bigger data set.  This is very important.  I will consider efficient pre pruning."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 468.0,
+            "end": 483.0,
+            "text": " Because you don't have to construct decision tree completely.  You have to play with all parameters and make it.  And an efficient decision tree is made for pre pruning.  So let me show you quickly what are the different types of parameters.  And with whom you can play."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 483.0,
+            "end": 501.0,
+            "text": " And anyway I will give you all these materials in GitHub.  So without wasting any time, let me show you.  SKlearn decision tree classifier.  I am googling and here is my decision tree classifier.  Now see how many parameters are there here."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 501.0,
+            "end": 513.0,
+            "text": " First of all, we use criterion in decision tree classifier.  Which all can you use?  Gini, entropy and log loss.  Log loss is same.  And this is specifically for binary classification."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 513.0,
+            "end": 525.0,
+            "text": " And same like logistic regression.  And see here, first parameter is max depth.  Max depth of the tree.  So this is a good hyper parameter.  Minimum sample split."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 525.0,
+            "end": 534.0,
+            "text": " Minimum sample leaf.  Minimum fraction weight.  Maximum features.  How many features you can take to split.  So when you play with all these parameters."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 534.0,
+            "end": 545.0,
+            "text": " When you play, means in case of pre pruning.  What you will do is define it from the beginning.  And in that we will put grid search CV.  Now I will show you in the coming video.  Practically by telling all this."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 545.0,
+            "end": 555.0,
+            "text": " So after that you will apply grid search CV or randomize search CV.  So what will you do?  Will play with all the parameters.  And the parameters which are best fit with best accuracy.  We will pick that."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 555.0,
+            "end": 569.0,
+            "text": " And we will basically implement pre pruning.  Okay.  So I hope you all understood this very well.  Very important interview question is.  How to reduce over fitting in decision tree by using post pruning and pre pruning techniques."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 569.0,
+            "end": 579.0,
+            "text": " You just have to remember the name of 2-3 parameters.  And according to that you have to tell.  That is more than enough.  Okay.  So in the coming video I will show you its practical implementation."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 579.0,
+            "end": 585.0,
+            "text": " This was it from my side.  Please make sure that you subscribe the channel.  I will see you all in the next video.  Have a great day ahead.  Thank you one and all."
+        },
+        {
+            "number": "19",
+            "title": "Part 2-Post Prunning And Pre Prunning In Decision Tree Classifier In Hindi",
+            "start": 585.0,
+            "end": 586.0,
+            "text": " Bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning. And in the previous video, we saw that we understood the in-depth intuition of decision tree classifier. In short, how decision tree is made with the help of entropy, Gini impurity and information gain. And we constructed it and we saw a lot of mathematical intuition. In today's video, we are going to cover a very important topic from the point of view of entropy. We call it post pruning and pre pruning. Now what is post pruning and pre pruning? What is pruning? Pruning means, you must have seen in the garden, right? Whenever a tree grows too much or weeds come, we cut it. So we prune it so that we can decorate it and show it well. So in the case of decision tree, we have to do a little pruning. Because if I talk from a mathematical point of view, then decision tree leads to over fitting. You should know how we will discuss it. So let's go without wasting any time, I will share the screen with you. But before that, please make sure that you subscribe the channel. Share with all your friends because I am teaching in Hindi. And I will try to put more than 500 videos in this year of all machine learning algorithms. And apart from that, I will also tell you practical implementation. So let's go without wasting any time, let's go to the screen. So your first question, in our previous video, we saw entropy, Gini impurity. And we also understood the differences between them. Because it actually determines split, purity split. So apart from that, we had completed something called as information gain. So we have covered all this, we have covered all this very efficiently. And in today's video, as I said, we will discuss about post pruning and pre pruning. So let's say that I have a dataset F1, F2, F3 and this is my output feature. In the current fieldwork, I am taking this example of classification problem. So as we have all these features, you know what we do. First of all, we construct the decision tree. If you have constructed the decision tree, then understand that this is my decision tree. I have taken F1 root node here. You know how to take root node according to information gain. And I have started dividing like this. Let's say, and this is done and this is also done. Let's say that I have got this kind of decision tree of this dataset. Now the decision tree that has been constructed, you know that when we make decision tree, If we do not select any parameter, then it will split to the entire leaf node. So what you are seeing here, right, these are all leaf nodes. This, this, this, this, these are all leaf nodes, right. So it has been split to the entire leaf node in depth. Because we have not selected any parameter yet. There are some hyper parameters also with which we can apply some pruning techniques, not even leaf node. I will just talk about that. Now what will happen in this scenario? Always it leads to something called as overfitting. Overfitting always happens in this scenario. Why? Because the decision tree that has been constructed, right, Obviously you know that it is constructed from training dataset, right. Now whenever you construct any decision tree from training dataset, To the entire leaf node, then obviously when you take test data, Then obviously it will give less accuracy. So that scenario, what we call, overfitting condition. So overfitting condition can be a lot with this type of decision tree. Now if we have to prevent this, then how will we do it? So for this we use two steps. One is post pruning, post pruning, You can get to know from the name only, what is post pruning and pre pruning. Now I will definitely tell you what is post pruning and what is not. So post pruning, first if I take a point, how does post pruning save you from overfitting? Post pruning, as the name says, post, post means first you make a decision tree, Okay, after that start cutting it. Start cutting, I am telling you in Hindi. It means after that you basically define how much depth should be there. Maximum feature that you are taking to split, how much should it be. There are many different parameters. Now in the fieldwork, there is a parameter called max depth, I will explain you according to that. Let's say in this node, we had 9 yes and 2 no's. 9 yes and 2 no's, this is my output. Now if I see this 9 yes and 2 no's, it is still an impure split. So what I did is I split it more, now here I have 9 yes and here I have 2 no's. This is 0 no's, this is 0 yes. So here you see, this is basically our leaf node. It became a leaf node. So this is good, you have split the whole leaf node. But you understand guys, here you see the ratio of the number of yes and no's. Here when you say 9 yes, the ratio of yes is quite high. You did not need to split this. Whenever any data point comes on this node, by default, which is the highest? If yes is more, then I would have made its output yes only. You did not need to split more. So this is what we can do by setting up this max depth parameter. If I say max depth, I define the level in max depth. This is my 0 level, this is my 1 level, this is my 2 level, this is my 3 level and this is finally my 4 level. What I could have done is I would have defined max depth in 3 level. And I would have said that I do not want to split beyond this. So what happened here is I saved this overfitting condition. Because when my new test data set will come, Obviously we have done a hyper parameter tuning. This is a hyper parameter tuning technique. And I have put a restriction with this hyper parameter that you can split up to this only. You will not go beyond that. So in this way, you will give a good output of training data and test data. So in that condition, what is happening to us? We are making overfitting normal. We are reducing overfitting. This is about post pruning. Now what is pre pruning? See, the name says pre pruning. Pre pruning means, if I go to the second topic, pre pruning. In pre pruning, I am simply saying that as you are constructing decision tree, Then only you start applying this hyper parameter tuning. First of all, you define max depth in some range of values. And there are some more features like max features, number of features used to split. Here also you define it from the beginning. And from these, it will select. Basically, it will select decision tree. And will apply all parameters to see where the accuracy is coming the most. If I make decision tree up to the third level, Is my accuracy coming more with train, test and validation data set? So pre pruning says that as you are constructing decision tree, Then only you apply all hyper parameters. Post pruning says that first you construct decision tree, then you apply. This is the simple difference. Now my next question is when I have to apply post pruning and when I have to apply pre pruning. You can apply post pruning for smaller data set. Because obviously when you are making decision tree of smaller data set, Then you will get a small decision tree. So you will be able to see that yes, you can keep it in this much depth. You should always do pre pruning for bigger data set. Bigger data set. This is very important. I will consider efficient pre pruning. Because you don't have to construct decision tree completely. You have to play with all parameters and make it. And an efficient decision tree is made for pre pruning. So let me show you quickly what are the different types of parameters. And with whom you can play. And anyway I will give you all these materials in GitHub. So without wasting any time, let me show you. SKlearn decision tree classifier. I am googling and here is my decision tree classifier. Now see how many parameters are there here. First of all, we use criterion in decision tree classifier. Which all can you use? Gini, entropy and log loss. Log loss is same. And this is specifically for binary classification. And same like logistic regression. And see here, first parameter is max depth. Max depth of the tree. So this is a good hyper parameter. Minimum sample split. Minimum sample leaf. Minimum fraction weight. Maximum features. How many features you can take to split. So when you play with all these parameters. When you play, means in case of pre pruning. What you will do is define it from the beginning. And in that we will put grid search CV. Now I will show you in the coming video. Practically by telling all this. So after that you will apply grid search CV or randomize search CV. So what will you do? Will play with all the parameters. And the parameters which are best fit with best accuracy. We will pick that. And we will basically implement pre pruning. Okay. So I hope you all understood this very well. Very important interview question is. How to reduce over fitting in decision tree by using post pruning and pre pruning techniques. You just have to remember the name of 2-3 parameters. And according to that you have to tell. That is more than enough. Okay. So in the coming video I will show you its practical implementation. This was it from my side. Please make sure that you subscribe the channel. I will see you all in the next video. Have a great day ahead. Thank you one and all. Bye."
+}

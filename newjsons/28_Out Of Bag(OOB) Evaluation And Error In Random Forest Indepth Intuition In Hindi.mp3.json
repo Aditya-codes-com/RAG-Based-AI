@@ -1,0 +1,173 @@
+{
+    "chunks": [
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 0.0,
+            "end": 21.0,
+            "text": " Hello all, my name is krishnayak and welcome to my youtube channel.  So guys, in today's video we are going to see out of wide evaluation in random forest.  In our previous video, which was in my machine learning playlist, we had discussed about random forest.  There we had discussed about regression and classification.  And random forest is usually called bagging technique."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 21.0,
+            "end": 35.0,
+            "text": " It is also called bootstrap aggregation.  And internally, decision tree is used in random forest.  You all know this.  Now we will understand what is out of bag evaluation.  And this is an important interview question."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 35.0,
+            "end": 51.0,
+            "text": " It is very important for you to understand.  You can ask what is out of bag score?  What is out of bag score?  This interview question was asked to one of my subscriber.  What is out of bag score?"
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 51.0,
+            "end": 66.0,
+            "text": " So I will cover all this in this video.  Please make sure you watch the whole video till the end.  So you know how random forest works if I revise it.  You know that random forest has a data set.  Let's say that there are d data points and m features in this data set."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 66.0,
+            "end": 85.0,
+            "text": " And we will train multiple decision trees parallelly.  Which we call as base learners.  In every decision tree, we take sample of rows with replacement and sample of features with replacement.  So here you can see that in decision tree 1, some sample of rows will go.  In decision tree 2, other sample of rows can go."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 85.0,
+            "end": 101.0,
+            "text": " In decision tree 3, other sample of rows can go.  Sample of rows means data points.  In this case, when I am saying, in my first decision tree 1, m dash features went.  D dash rows and data points went.  Always remember that D dash should always be less than D."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 101.0,
+            "end": 119.0,
+            "text": " M dash will always be less than M.  In this scenario, when I say row sampling with replacement.  It means that the data points used in decision tree 1.  There are such possibilities that all those data points can be repeated in decision tree 2.  It can be repeated in decision tree 3."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 119.0,
+            "end": 140.0,
+            "text": " It won't be repeated much but at least some number of rows can be repeated.  Now the second thing is that the data points here.  Now we know that we take sample of rows and select in decision tree 1, 2, 3.  And use it for training.  Now such a scenario is also created in which in these data points,"
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 140.0,
+            "end": 158.0,
+            "text": " Few sets of data points are never used.  Because they are never selected in the sample.  To be selected in the decision tree.  So this particular data point is not used in any decision tree.  No decision tree basically uses it."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 158.0,
+            "end": 179.0,
+            "text": " But we can use this data in validation purpose in this decision tree.  And I will call this data out of bag.  Why I am saying out of bag?  Because the data set that I have to use for bagging.  I have already used it in all the decision trees."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 179.0,
+            "end": 196.0,
+            "text": " Now the data that is never selected for bagging training or random forest training.  We will call them specifically out of bag.  Now obviously we can't leave these data points like this.  We have to use this data point in any way.  So what do we do?"
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 196.0,
+            "end": 213.0,
+            "text": " Let's say we have a complete data set.  Now you know what we will do to this data set.  We will divide it in train and test.  Now when I divide train and test.  You know this test data."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 213.0,
+            "end": 235.0,
+            "text": " After the model is trained, we will verify how the test data is performing.  So my model should not know anything about this test data.  Now we can classify train data in two more ways.  One is trail and other is validation data.  Now you know that in random forest,"
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 235.0,
+            "end": 253.0,
+            "text": " A data of out of bag always remains.  So if I make the property of OOB true in random forest.  Then it will take this data set as validation data internally.  So what will it do?  I will also tell you the percentage that is lost."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 253.0,
+            "end": 274.0,
+            "text": " If you have N data points.  Total N data points.  Mathematically and statistically it is also proven that  2 by 3rd multiplied by N data points is lost in training data.  And in out of bag, 1 by 3 multiplied by N data points is lost."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 274.0,
+            "end": 291.0,
+            "text": " N means that much number of data points.  Let's say that my total data points in training is 1000 data points.  So 2 by 3rd multiplied by 1000 will go to train.  And the remaining in out of bag is basically 1 by 3.  Because this data point never gets a chance to select the decision tree."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 291.0,
+            "end": 310.0,
+            "text": " So that's why we can take this validation data set.  And according to this, we can get an out of bag score.  Out of bag score is nothing but it will be the accuracy with respect to this validation data set.  Or out of bag data set.  That's it."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 310.0,
+            "end": 338.0,
+            "text": " This is the only difference to understand about out of bag.  We call out of bag evaluation because if I show this property when I train the model mathematically.  When I train with a scalar, you will see a parameter of OOB.  If I set this as true, then what will it do internally?  The remaining data point which is never selected, it will consider it as out of bag data."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 338.0,
+            "end": 355.0,
+            "text": " And we also call it validation data.  And according to that, it will get an OOB score.  This OOB score is nothing but the accuracy of training data and validation data.  This is nothing but it is called as validation data.  This is the accuracy of OOB score."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 355.0,
+            "end": 372.0,
+            "text": " Okay.  And this is the basic difference.  You should know only one thing about out of bag evaluation in random forest.  Always remember how much percentage that is 2 by 3 multiplied by n will go in your training data.  1 by 3 multiplied by n will go in your out of bag."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 372.0,
+            "end": 387.0,
+            "text": " Because this data is never selected in random forest.  So this was a simple understanding about random forest.  And about out of bag evaluation.  Always remember that all data points are not counted in all decision trees.  It is not possible because sample of data points are counted."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 387.0,
+            "end": 399.0,
+            "text": " And there are some rows which are never selected.  I will call that data point as out of bag.  Okay.  So you probably know about OOB score because this interview question was asked recently.  Okay."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 399.0,
+            "end": 410.0,
+            "text": " So yes, this was it from my side.  In the next video, we will do its practical implementation.  And there also I will tell you about out of bag.  So yes, I will see you all in the next video.  Thank you, Vandal."
+        },
+        {
+            "number": "28",
+            "title": "Out Of Bag(OOB) Evaluation And Error In Random Forest Indepth Intuition In Hindi",
+            "start": 410.0,
+            "end": 411.0,
+            "text": " Bye."
+        }
+    ],
+    "text": " Hello all, my name is krishnayak and welcome to my youtube channel. So guys, in today's video we are going to see out of wide evaluation in random forest. In our previous video, which was in my machine learning playlist, we had discussed about random forest. There we had discussed about regression and classification. And random forest is usually called bagging technique. It is also called bootstrap aggregation. And internally, decision tree is used in random forest. You all know this. Now we will understand what is out of bag evaluation. And this is an important interview question. It is very important for you to understand. You can ask what is out of bag score? What is out of bag score? This interview question was asked to one of my subscriber. What is out of bag score? So I will cover all this in this video. Please make sure you watch the whole video till the end. So you know how random forest works if I revise it. You know that random forest has a data set. Let's say that there are d data points and m features in this data set. And we will train multiple decision trees parallelly. Which we call as base learners. In every decision tree, we take sample of rows with replacement and sample of features with replacement. So here you can see that in decision tree 1, some sample of rows will go. In decision tree 2, other sample of rows can go. In decision tree 3, other sample of rows can go. Sample of rows means data points. In this case, when I am saying, in my first decision tree 1, m dash features went. D dash rows and data points went. Always remember that D dash should always be less than D. M dash will always be less than M. In this scenario, when I say row sampling with replacement. It means that the data points used in decision tree 1. There are such possibilities that all those data points can be repeated in decision tree 2. It can be repeated in decision tree 3. It won't be repeated much but at least some number of rows can be repeated. Now the second thing is that the data points here. Now we know that we take sample of rows and select in decision tree 1, 2, 3. And use it for training. Now such a scenario is also created in which in these data points, Few sets of data points are never used. Because they are never selected in the sample. To be selected in the decision tree. So this particular data point is not used in any decision tree. No decision tree basically uses it. But we can use this data in validation purpose in this decision tree. And I will call this data out of bag. Why I am saying out of bag? Because the data set that I have to use for bagging. I have already used it in all the decision trees. Now the data that is never selected for bagging training or random forest training. We will call them specifically out of bag. Now obviously we can't leave these data points like this. We have to use this data point in any way. So what do we do? Let's say we have a complete data set. Now you know what we will do to this data set. We will divide it in train and test. Now when I divide train and test. You know this test data. After the model is trained, we will verify how the test data is performing. So my model should not know anything about this test data. Now we can classify train data in two more ways. One is trail and other is validation data. Now you know that in random forest, A data of out of bag always remains. So if I make the property of OOB true in random forest. Then it will take this data set as validation data internally. So what will it do? I will also tell you the percentage that is lost. If you have N data points. Total N data points. Mathematically and statistically it is also proven that 2 by 3rd multiplied by N data points is lost in training data. And in out of bag, 1 by 3 multiplied by N data points is lost. N means that much number of data points. Let's say that my total data points in training is 1000 data points. So 2 by 3rd multiplied by 1000 will go to train. And the remaining in out of bag is basically 1 by 3. Because this data point never gets a chance to select the decision tree. So that's why we can take this validation data set. And according to this, we can get an out of bag score. Out of bag score is nothing but it will be the accuracy with respect to this validation data set. Or out of bag data set. That's it. This is the only difference to understand about out of bag. We call out of bag evaluation because if I show this property when I train the model mathematically. When I train with a scalar, you will see a parameter of OOB. If I set this as true, then what will it do internally? The remaining data point which is never selected, it will consider it as out of bag data. And we also call it validation data. And according to that, it will get an OOB score. This OOB score is nothing but the accuracy of training data and validation data. This is nothing but it is called as validation data. This is the accuracy of OOB score. Okay. And this is the basic difference. You should know only one thing about out of bag evaluation in random forest. Always remember how much percentage that is 2 by 3 multiplied by n will go in your training data. 1 by 3 multiplied by n will go in your out of bag. Because this data is never selected in random forest. So this was a simple understanding about random forest. And about out of bag evaluation. Always remember that all data points are not counted in all decision trees. It is not possible because sample of data points are counted. And there are some rows which are never selected. I will call that data point as out of bag. Okay. So you probably know about OOB score because this interview question was asked recently. Okay. So yes, this was it from my side. In the next video, we will do its practical implementation. And there also I will tell you about out of bag. So yes, I will see you all in the next video. Thank you, Vandal. Bye."
+}

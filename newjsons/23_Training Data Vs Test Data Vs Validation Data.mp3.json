@@ -1,0 +1,376 @@
+{
+    "chunks": [
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 0.0,
+            "end": 17.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning.  And in today's video, we are going to discuss a very important topic,  which we call training dataset, test dataset and validation dataset.  Now what is the difference between these three?"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 17.0,
+            "end": 29.5,
+            "text": " And many people have a lot of confusion related to this.  What is training data? What is test data?  When is validation data? What is it?  When should we use train and test data?  When should we use validation data?"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 29.5,
+            "end": 49.5,
+            "text": " So whenever you solve a problem statement about these things,  many people get confused.  We will try to give you a clear idea in this video,  that what is the difference between train, test and validation.  If you are new to my channel, please make sure that you subscribe the channel,"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 49.5,
+            "end": 67.0,
+            "text": " press the bell notification icon and watch the video till the end.  Because all these questions can come in the interview.  So without wasting any time, I will share my screen.  Here we are going to discuss train, test and validation data.  Let's take an example."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 67.0,
+            "end": 91.0,
+            "text": " You know what type of problem statements we solve in supervised machine learning.  One problem statement can be regression.  The second problem statement can be classification.  Now we can usually solve both these problem statements in supervised machine learning.  Now what happens in these two problem statements is that you have a data set."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 91.0,
+            "end": 113.0,
+            "text": " Let's say this data set has 10,000 records or 20,000 records or some records.  And what is the main thing in this data set?  Here we have features F1, F2, F3, F4.  Let's say these are my four features.  And I will specifically call these features as independent features or input features."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 113.0,
+            "end": 134.0,
+            "text": " And let's say I have an output feature after that.  So I will basically train the model with this input feature so that it will be able to predict the output.  So this is our focus in any problem statement, regression or classification cases.  Now whenever we train the first model,  If we understand the life cycle of the data science project,"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 134.0,
+            "end": 153.0,
+            "text": " What is our first stage?  You should always remember the first stage.  We basically do data pre-processing.  There are many things in data pre-processing like EDA, cleaning and all.  Now in this data processing, we apply a good concept which we call feature engineering."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 153.0,
+            "end": 171.0,
+            "text": " I will write it like this.  You have done feature engineering, you have done feature selection.  That means you have taken another step forward.  After this, in feature selection, we basically see which are the most important features to use for model training.  And finally we go to model training."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 171.0,
+            "end": 184.0,
+            "text": " Okay?  In model training.  After that you know that the next step will be your model deployment.  But after this, there is one more very important step which we call hyper parameter tuning.  Okay?"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 184.0,
+            "end": 202.0,
+            "text": " Hyper parameter.  I will write it properly here.  Let's say.  So this is my whole square.  And this is my hyper parameter tuning."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 202.0,
+            "end": 211.0,
+            "text": " Okay?  And finally our model is deployed.  Let's say we are going to deploy it in the cloud.  Okay?  So these are usually the steps."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 211.0,
+            "end": 229.0,
+            "text": " Now what should this feature engineering process and feature selection process be done for?  And what technique should you use?  We will see all that in the next playlist.  How do you do feature engineering and how do you do feature selection?  But whenever I talk, if you have a data set."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 229.0,
+            "end": 239.0,
+            "text": " Okay?  There is a data set.  We usually divide this data set into two main categories.  Okay?  I will not say two, I will say three main categories."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 239.0,
+            "end": 252.0,
+            "text": " The first category we will call it train data.  So basically what can I do?  Here my train data set will be there.  The second category that I specifically say.  And I will write it here."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 252.0,
+            "end": 264.0,
+            "text": " We will call this category test data.  Okay?  Test data.  And there is another category which is a very important category.  And I will also tell you its purpose."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 264.0,
+            "end": 276.0,
+            "text": " We call it validation data.  Okay?  So I hope you got the idea.  Train data, validation data and test data.  Now you have to understand that train data, training data is used for what?"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 276.0,
+            "end": 292.0,
+            "text": " See guys, whenever we get a data set in the starting.  And we have to make a model specifically from this data set.  Initially, whatever model you train.  So to train that model, we take a training data set specifically.  Okay?"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 292.0,
+            "end": 307.0,
+            "text": " Specifically to train this model.  I will write here train.  For training this model, we specifically take this training data set.  Okay?  And usually in this complete data set, let's say 70-80% of the data goes here."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 307.0,
+            "end": 317.0,
+            "text": " Okay?  Let's say if I have 10,000 records.  Somewhere around 7000 data points can go in training data set.  Okay?  And again you can play with this percentage."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 317.0,
+            "end": 338.0,
+            "text": " Definitely not a problem.  So if I come here, I come here specifically in this training data set.  And the remaining 20% of the data, let's say the test data is going here.  This test data is used to check the performance of the model.  Okay?"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 338.0,
+            "end": 352.0,
+            "text": " I am saying very clearly that model's performance.  What does this mean?  We take this data and basically we make the model predict.  And confusion matrix.  Confusion matrix."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 352.0,
+            "end": 360.0,
+            "text": " I will not say confusion matrix.  Performance matrix.  We specifically check here.  Okay?  Performance matrix."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 360.0,
+            "end": 374.0,
+            "text": " Anything can come in performance matrix.  Your accuracy score, precision, recall.  And many more different features and parameters can come.  And obviously you can use some libraries here.  Like accuracy score, classification report."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 374.0,
+            "end": 395.0,
+            "text": " And all this thing I am telling you practically in machine learning.  So you have understood that okay, we basically take training data to fit the model and train it.  After that test data is basically some new type of data which we check the model performance.  We basically predict from this and compare it with its real output.  Right?"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 395.0,
+            "end": 417.0,
+            "text": " This is real output and this is prediction output.  We will basically compare these two and based on the performance matrix we will decide how is the model's performance.  On this basis, we basically understood about bias and variance that bias and variance can be derived.  And I have taken this topic in great detail where bias and variance can be called trade-off.  When is overfitting and when is underfitting."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 417.0,
+            "end": 441.0,
+            "text": " Like if I say an example, if my training data's accuracy is high and test data's accuracy is low.  So basically our scenario will be overfitting condition.  If our training accuracy is low and this accuracy is also low.  So that condition will be underfitting.  So like this high bias, low bias, high bias, low variance, low bias, high variance."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 441.0,
+            "end": 463.0,
+            "text": " Basically what should we do?  Training accuracy should be high and test accuracy should be high.  This is basically the main aim of the model.  Now you have to understand this term that where validation data comes.  See guys, we use validation data because we can do hyper parameter tuning of the model."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 463.0,
+            "end": 478.0,
+            "text": " We can do hyper parameter tuning.  Right?  We use this data to do hyper parameter tuning.  But you will say that Krish, where do we have data?  We have divided it into training and test."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 478.0,
+            "end": 489.0,
+            "text": " Right?  We have divided it into training and test.  But where will this validation data come from?  Because we don't have any data left.  So that's why when we do hyper parameter tuning,"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 489.0,
+            "end": 511.0,
+            "text": " So what we do is that we keep adding some data from the training data set to the validation data.  We keep splitting and sending validation data so that we can do model hyper parameter tuning.  So now your question will be Krish, how is this possible?  There is a very amazing concept which we call cross validation.  Cross validation."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 511.0,
+            "end": 531.0,
+            "text": " There are many different types of cross validation which we will discuss in the next video.  But I want to show you an idea that how cross validation works.  Let's say, in my training data point, after splitting, I have put 8000 records here.  And in my test, I have put 2000 records.  Right?"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 531.0,
+            "end": 545.0,
+            "text": " So we will basically train the model from the training data.  Right?  And once the model is trained, we will find out the prediction and see the performance metrics.  Now let's consider that we take training data here.  Now how will you do cross validation?"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 545.0,
+            "end": 566.0,
+            "text": " Because we have to create validation data from this data.  So let's say I have 8000 records.  Now cross validation says that if I take cross validation equal to 5 or equal to 10.  Let's say I am going to perform cross validation specifically for hyper parameter tuning.  What does it mean?"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 566.0,
+            "end": 600.0,
+            "text": " I will create validation data set from this training data set.  And here I specifically write cross validation equal to 5.  Now cross validation equal to 5 means I am going to divide this 8000 record by 5.  Now when I divide by 5, then here will come my 5 1's, 5 6's and 0 0's.  So in every cross validation, for every cross validation, my training data size."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 600.0,
+            "end": 616.0,
+            "text": " See my train data set size should be 8000 minus 1600.  So how much is it? 7400.  And my test data set size should be 1600.  Sorry, this should be 6400.  I hope I have written it correctly."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 616.0,
+            "end": 638.0,
+            "text": " So this should be my training data set 6400.  And my validation, I will say test, I can say validation.  Here the validation data will be 1600.  And this validation data that I am using will help us for hyper parameter tuning.  But you must be thinking that how will our model train by doing this?"
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 638.0,
+            "end": 653.0,
+            "text": " Let's say my cross validation is equal to 5.  So 5 experiments have been done.  I am going to do 5 experiments.  I am going to do 5 experiments.  In the first experiment, let's say this is my entire 8000 data point."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 654.0,
+            "end": 677.0,
+            "text": " Starting 1600 data point, this is my 1600 data point which is validation data.  Now in CV is equal to 1, means in the first experiment,  I will take starting 1600 validation data and remaining 7400 data points,  I will take this as my train data.  I will take train data."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 677.0,
+            "end": 688.0,
+            "text": " Now I will specifically train the model in this data set.  And we will get some accuracy.  Let's say.  So my accuracy is 1.  But we are doing 5 experiments because cross validation is 5."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 688.0,
+            "end": 708.0,
+            "text": " So what will happen in the second experiment?  When my cross validation is equal to 2.  When my CV is equal to 2.  Next 1600 records from here, this will be my validation data set.  And this will be my train data."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 708.0,
+            "end": 718.0,
+            "text": " Remaining 7400.  And this CV is equal to 2.  Now I will keep doing this.  So here also I will get some accuracy.  So this is my accuracy 2."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 718.0,
+            "end": 742.0,
+            "text": " Similarly, I will go to cross validation is equal to 3.  My next 1600 data points will be my test data and this will be my train data.  And this is my accuracy is equal to 3.  See, why are we doing this with different train and test?  And I will not call this test."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 742.0,
+            "end": 753.0,
+            "text": " We call this validation.  But usually we do this for a long time.  We are used to saying test.  But this is my validation data set.  Now here we will get a different accuracy."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 753.0,
+            "end": 763.0,
+            "text": " After that, by doing this, this CV is equal to 3.  Similarly, CV is equal to 4.  And similarly CV is equal to 5.  Okay.  Let's say."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 763.0,
+            "end": 792.0,
+            "text": " Now my next validation data set is this.  And finally my validation data set is this.  And according to this, I will get accuracy 4 here and 5 here.  Fifth accuracy means what accuracy I got according to this train and test.  And if we combine all of this, let's take its mean."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 792.0,
+            "end": 803.0,
+            "text": " Let's take the mean of all of this.  Okay.  Mean and average.  So this is our average accuracy.  Right."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 803.0,
+            "end": 812.0,
+            "text": " Or whatever performance matrix you use.  Okay.  So what did I do with this?  I have done a lot of cross validation.  I have done a lot of hyper parameter tuning."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 812.0,
+            "end": 836.0,
+            "text": " With a lot of different parameters and models.  And I have made sure that my train and validation data kept changing in every experiment.  So in this way, you can use validation data set to do your hyper parameter tuning.  Okay.  So in short, if I talk about training and validation data, it helps you for training plus hyper parameter tuning."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 836.0,
+            "end": 856.0,
+            "text": " And test data basically helps you to check the accuracy of your model based on the performance matrix.  Okay.  This was a very simple difference between train, validation and test data.  So whenever you have a data set, first of all train and test it.  After that, you can split validation in training data only."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 856.0,
+            "end": 870.0,
+            "text": " By applying cross validation.  And with a lot of algorithms, you can get accuracy by doing hyper parameter tuning.  Okay.  So I hope you liked this video.  You have understood this clearly."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 870.0,
+            "end": 878.0,
+            "text": " A lot of people get confused.  So I thought to make a video.  This was it from my side.  Please make sure that you subscribe to the channel.  Share with all your friends."
+        },
+        {
+            "number": "23",
+            "title": "Training Data Vs Test Data Vs Validation Data",
+            "start": 878.0,
+            "end": 881.0,
+            "text": " I will see you all in the next video.  Bye-bye.  Take care."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning. And in today's video, we are going to discuss a very important topic, which we call training dataset, test dataset and validation dataset. Now what is the difference between these three? And many people have a lot of confusion related to this. What is training data? What is test data? When is validation data? What is it? When should we use train and test data? When should we use validation data? So whenever you solve a problem statement about these things, many people get confused. We will try to give you a clear idea in this video, that what is the difference between train, test and validation. If you are new to my channel, please make sure that you subscribe the channel, press the bell notification icon and watch the video till the end. Because all these questions can come in the interview. So without wasting any time, I will share my screen. Here we are going to discuss train, test and validation data. Let's take an example. You know what type of problem statements we solve in supervised machine learning. One problem statement can be regression. The second problem statement can be classification. Now we can usually solve both these problem statements in supervised machine learning. Now what happens in these two problem statements is that you have a data set. Let's say this data set has 10,000 records or 20,000 records or some records. And what is the main thing in this data set? Here we have features F1, F2, F3, F4. Let's say these are my four features. And I will specifically call these features as independent features or input features. And let's say I have an output feature after that. So I will basically train the model with this input feature so that it will be able to predict the output. So this is our focus in any problem statement, regression or classification cases. Now whenever we train the first model, If we understand the life cycle of the data science project, What is our first stage? You should always remember the first stage. We basically do data pre-processing. There are many things in data pre-processing like EDA, cleaning and all. Now in this data processing, we apply a good concept which we call feature engineering. I will write it like this. You have done feature engineering, you have done feature selection. That means you have taken another step forward. After this, in feature selection, we basically see which are the most important features to use for model training. And finally we go to model training. Okay? In model training. After that you know that the next step will be your model deployment. But after this, there is one more very important step which we call hyper parameter tuning. Okay? Hyper parameter. I will write it properly here. Let's say. So this is my whole square. And this is my hyper parameter tuning. Okay? And finally our model is deployed. Let's say we are going to deploy it in the cloud. Okay? So these are usually the steps. Now what should this feature engineering process and feature selection process be done for? And what technique should you use? We will see all that in the next playlist. How do you do feature engineering and how do you do feature selection? But whenever I talk, if you have a data set. Okay? There is a data set. We usually divide this data set into two main categories. Okay? I will not say two, I will say three main categories. The first category we will call it train data. So basically what can I do? Here my train data set will be there. The second category that I specifically say. And I will write it here. We will call this category test data. Okay? Test data. And there is another category which is a very important category. And I will also tell you its purpose. We call it validation data. Okay? So I hope you got the idea. Train data, validation data and test data. Now you have to understand that train data, training data is used for what? See guys, whenever we get a data set in the starting. And we have to make a model specifically from this data set. Initially, whatever model you train. So to train that model, we take a training data set specifically. Okay? Specifically to train this model. I will write here train. For training this model, we specifically take this training data set. Okay? And usually in this complete data set, let's say 70-80% of the data goes here. Okay? Let's say if I have 10,000 records. Somewhere around 7000 data points can go in training data set. Okay? And again you can play with this percentage. Definitely not a problem. So if I come here, I come here specifically in this training data set. And the remaining 20% of the data, let's say the test data is going here. This test data is used to check the performance of the model. Okay? I am saying very clearly that model's performance. What does this mean? We take this data and basically we make the model predict. And confusion matrix. Confusion matrix. I will not say confusion matrix. Performance matrix. We specifically check here. Okay? Performance matrix. Anything can come in performance matrix. Your accuracy score, precision, recall. And many more different features and parameters can come. And obviously you can use some libraries here. Like accuracy score, classification report. And all this thing I am telling you practically in machine learning. So you have understood that okay, we basically take training data to fit the model and train it. After that test data is basically some new type of data which we check the model performance. We basically predict from this and compare it with its real output. Right? This is real output and this is prediction output. We will basically compare these two and based on the performance matrix we will decide how is the model's performance. On this basis, we basically understood about bias and variance that bias and variance can be derived. And I have taken this topic in great detail where bias and variance can be called trade-off. When is overfitting and when is underfitting. Like if I say an example, if my training data's accuracy is high and test data's accuracy is low. So basically our scenario will be overfitting condition. If our training accuracy is low and this accuracy is also low. So that condition will be underfitting. So like this high bias, low bias, high bias, low variance, low bias, high variance. Basically what should we do? Training accuracy should be high and test accuracy should be high. This is basically the main aim of the model. Now you have to understand this term that where validation data comes. See guys, we use validation data because we can do hyper parameter tuning of the model. We can do hyper parameter tuning. Right? We use this data to do hyper parameter tuning. But you will say that Krish, where do we have data? We have divided it into training and test. Right? We have divided it into training and test. But where will this validation data come from? Because we don't have any data left. So that's why when we do hyper parameter tuning, So what we do is that we keep adding some data from the training data set to the validation data. We keep splitting and sending validation data so that we can do model hyper parameter tuning. So now your question will be Krish, how is this possible? There is a very amazing concept which we call cross validation. Cross validation. There are many different types of cross validation which we will discuss in the next video. But I want to show you an idea that how cross validation works. Let's say, in my training data point, after splitting, I have put 8000 records here. And in my test, I have put 2000 records. Right? So we will basically train the model from the training data. Right? And once the model is trained, we will find out the prediction and see the performance metrics. Now let's consider that we take training data here. Now how will you do cross validation? Because we have to create validation data from this data. So let's say I have 8000 records. Now cross validation says that if I take cross validation equal to 5 or equal to 10. Let's say I am going to perform cross validation specifically for hyper parameter tuning. What does it mean? I will create validation data set from this training data set. And here I specifically write cross validation equal to 5. Now cross validation equal to 5 means I am going to divide this 8000 record by 5. Now when I divide by 5, then here will come my 5 1's, 5 6's and 0 0's. So in every cross validation, for every cross validation, my training data size. See my train data set size should be 8000 minus 1600. So how much is it? 7400. And my test data set size should be 1600. Sorry, this should be 6400. I hope I have written it correctly. So this should be my training data set 6400. And my validation, I will say test, I can say validation. Here the validation data will be 1600. And this validation data that I am using will help us for hyper parameter tuning. But you must be thinking that how will our model train by doing this? Let's say my cross validation is equal to 5. So 5 experiments have been done. I am going to do 5 experiments. I am going to do 5 experiments. In the first experiment, let's say this is my entire 8000 data point. Starting 1600 data point, this is my 1600 data point which is validation data. Now in CV is equal to 1, means in the first experiment, I will take starting 1600 validation data and remaining 7400 data points, I will take this as my train data. I will take train data. Now I will specifically train the model in this data set. And we will get some accuracy. Let's say. So my accuracy is 1. But we are doing 5 experiments because cross validation is 5. So what will happen in the second experiment? When my cross validation is equal to 2. When my CV is equal to 2. Next 1600 records from here, this will be my validation data set. And this will be my train data. Remaining 7400. And this CV is equal to 2. Now I will keep doing this. So here also I will get some accuracy. So this is my accuracy 2. Similarly, I will go to cross validation is equal to 3. My next 1600 data points will be my test data and this will be my train data. And this is my accuracy is equal to 3. See, why are we doing this with different train and test? And I will not call this test. We call this validation. But usually we do this for a long time. We are used to saying test. But this is my validation data set. Now here we will get a different accuracy. After that, by doing this, this CV is equal to 3. Similarly, CV is equal to 4. And similarly CV is equal to 5. Okay. Let's say. Now my next validation data set is this. And finally my validation data set is this. And according to this, I will get accuracy 4 here and 5 here. Fifth accuracy means what accuracy I got according to this train and test. And if we combine all of this, let's take its mean. Let's take the mean of all of this. Okay. Mean and average. So this is our average accuracy. Right. Or whatever performance matrix you use. Okay. So what did I do with this? I have done a lot of cross validation. I have done a lot of hyper parameter tuning. With a lot of different parameters and models. And I have made sure that my train and validation data kept changing in every experiment. So in this way, you can use validation data set to do your hyper parameter tuning. Okay. So in short, if I talk about training and validation data, it helps you for training plus hyper parameter tuning. And test data basically helps you to check the accuracy of your model based on the performance matrix. Okay. This was a very simple difference between train, validation and test data. So whenever you have a data set, first of all train and test it. After that, you can split validation in training data only. By applying cross validation. And with a lot of algorithms, you can get accuracy by doing hyper parameter tuning. Okay. So I hope you liked this video. You have understood this clearly. A lot of people get confused. So I thought to make a video. This was it from my side. Please make sure that you subscribe to the channel. Share with all your friends. I will see you all in the next video. Bye-bye. Take care."
+}

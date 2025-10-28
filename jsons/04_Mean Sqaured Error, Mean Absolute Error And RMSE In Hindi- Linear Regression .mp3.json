@@ -1,0 +1,544 @@
+{
+    "chunks": [
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 0.0,
+            "end": 3.7600000000000002,
+            "text": " Hello all, my name is Krishnayak and welcome to Krishnayak Hindi YouTube channel."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 3.7600000000000002,
+            "end": 8.76,
+            "text": " So guys, we have started many playlists like Machine Learning, Stats, NLP."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 8.76,
+            "end": 16.36,
+            "text": " Now the effort will be that in the coming 3-4 months, I will upload the complete playlist with practical implementation."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 16.36,
+            "end": 23.36,
+            "text": " Please make sure to follow all the playlists because I will be continuously uploading videos."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 23.36,
+            "end": 29.96,
+            "text": " In today's video, we are going to discuss the differences between mean squared error, mean absolute error and root mean squared error."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 30.400000000000002,
+            "end": 37.96,
+            "text": " We have already seen how linear regression works, how multiple linear regression works."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 37.96,
+            "end": 47.96,
+            "text": " Now this mean squared error, mean absolute error, RMSE, cost functions of different types can be optimized for linear regression coefficient updation."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 47.96,
+            "end": 54.96,
+            "text": " So please make sure to watch this video till the end because all these videos are very important and are definitely asked in interview questions."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 55.96,
+            "end": 62.96,
+            "text": " So here I have taken an example. Let's say we have experience feature and salary output feature."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 62.96,
+            "end": 71.96000000000001,
+            "text": " So what is our main aim in linear regression? We have to create a best fit line so that the differences between the actual point and the predicted point should be less."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 71.96000000000001,
+            "end": 78.96000000000001,
+            "text": " So here you can see there is a best fit line and if I see the difference of both of them and if I do the summation of all of them, then the distance is minimal."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 78.96,
+            "end": 83.96,
+            "text": " Then we call it a best fit line. Now in this case, we also use cost function."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 83.96,
+            "end": 87.96,
+            "text": " The cost function that I have taken here is called mean squared error."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 87.96,
+            "end": 94.96,
+            "text": " Now this mean squared error formula is 1 by n, summation of i is equal to 1 to n, y of i minus y of i hat whole square."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 94.96,
+            "end": 102.96,
+            "text": " What is this? This is basically an error and we are squaring the error. After that, we are doing its summation and finding its mean squared error."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 103.96,
+            "end": 110.96,
+            "text": " Now this type of cost function that we saw in the previous explanation, it basically creates gradient descent."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 110.96,
+            "end": 115.96,
+            "text": " What happens in gradient descent? There is a global minima. We have to come here in global minima."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 115.96,
+            "end": 123.96,
+            "text": " When we are updating the coefficient, this coefficient is theta. Let's say my theta value is here and according to that my cost function comes here."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 124.96,
+            "end": 132.95999999999998,
+            "text": " So I have to make sure that I have to come to this global minima. Why? Because if we find the slope of this global minima, it is basically 0."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 132.95999999999998,
+            "end": 142.95999999999998,
+            "text": " So in that case, the coefficient update will not happen. Similarly, if my point is here, then we make sure that we do its global updation like this so that our global minima comes here."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 142.95999999999998,
+            "end": 147.95999999999998,
+            "text": " We have already seen this in simple linear regression. If you have not seen it, then please make sure."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 147.96,
+            "end": 157.96,
+            "text": " I have put the link in the description. Now is it just mean squared error? Is there any advantage or disadvantage of mean squared error?"
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 157.96,
+            "end": 162.96,
+            "text": " Apart from that, what is mean absolute error? What is the root mean squared error cost function? We will understand all that."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 162.96,
+            "end": 169.96,
+            "text": " So let's talk about mean squared error first. So first will be our mean squared error."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 169.96,
+            "end": 184.96,
+            "text": " Now what are its advantages and disadvantages in mean squared error? You need to know this. See how researchers bring new things in interviews."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 184.96,
+            "end": 194.96,
+            "text": " When there is a disadvantage, then only they will bring new things. So the first advantage of mean squared error is that it is differentiable."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 194.96,
+            "end": 202.96,
+            "text": " Whenever I say it is differentiable, it means this type of gradient descent. We specifically call it gradient descent."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 202.96,
+            "end": 211.96,
+            "text": " What does this cost function make? It makes gradient descent. And at any point of this gradient descent, we can easily find its derivative."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 211.96,
+            "end": 223.96,
+            "text": " Derivative or slope. Whenever I say derivative, it is differentiable. It means at any point, we can find its slope."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 223.96,
+            "end": 232.96,
+            "text": " And this is super important. Why it should be differentiable? Why this equation should be differentiable?"
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 233.96,
+            "end": 244.96,
+            "text": " Because we have to update this coefficient and bring it to the global minimum. So if you know the coefficient updation formula where we use learning rate."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 244.96,
+            "end": 253.96,
+            "text": " If you know simple linear regression. So for that, any equation, any cost function we are using, it is very important to be differentiable."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 254.96,
+            "end": 268.96000000000004,
+            "text": " Second point that we see is that it should have or it has only one local minima and global minima. This is also a super important point."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 268.96000000000004,
+            "end": 276.96000000000004,
+            "text": " What is local minima and global minima? Whenever gradient descent is made, I said that this point is global minima."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 276.96,
+            "end": 282.96,
+            "text": " Because we have to stop here. At this point, if I find out the derivative, the value of this derivative is 0."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 282.96,
+            "end": 289.96,
+            "text": " So if this value is 0, then theta will not be updated. It will stop there. Because theta will not know whether to go to positive or negative,"
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 289.96,
+            "end": 295.96,
+            "text": " subtract it or add it. If slope is 0, then learning rate multiplied by that slope will also be 0."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 295.96,
+            "end": 305.96,
+            "text": " So theta will be equal to the older weight of theta. You have to understand this much that this equation has one local minima and one global minima."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 305.96,
+            "end": 314.96,
+            "text": " If you use some other equations, then you will get such curves. So this is our local minima and this is our global minima."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 314.96,
+            "end": 325.96,
+            "text": " Very important point. Now let's talk about the disadvantage. The first disadvantage which is the most important is that it is not robust to outliers."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 325.96,
+            "end": 334.96,
+            "text": " Outliers. This is a very important point. It is not robust to outliers. This means, let's say I get some data points like this."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 334.96,
+            "end": 344.96,
+            "text": " Now I will make this specific data point as best fit line. Now let's say I get some outliers here. So what will happen?"
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 344.96,
+            "end": 354.96,
+            "text": " Now in cost function, you know that we are basically squaring the error. This is the formula of mean squared error."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 354.96,
+            "end": 362.96,
+            "text": " The formula of cost function of mean squared error is 1 by n, summation of i is equal to 1 to n, y of i minus y of i hat whole square."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 362.96,
+            "end": 369.96,
+            "text": " What is y of i? Actual point. y of i hat is predicted point. Now here this is specifically error and we are squaring the error."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 369.96,
+            "end": 376.96,
+            "text": " Now when I had this best fit line, let's say I get some outliers, then what will happen? Due to outliers, the error will also increase."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 376.96,
+            "end": 386.96,
+            "text": " So when the error is increasing, then what will happen? The movement of this line will increase. So instead, the movement of this line will try to fit outliers."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 386.96,
+            "end": 398.96,
+            "text": " So here you see, there is a drastic movement because of the outliers. Due to outliers, if our movement was very minimal, then we would have said that it is not robust to outliers."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 398.96,
+            "end": 407.96,
+            "text": " But here there is a maximum movement. Why? Because here our formula is like this. We are squaring the error. So this is the first disadvantage that it is not robust to outliers."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 407.96,
+            "end": 421.96,
+            "text": " And second point, it changes its units. I will tell you an example. This is y of i minus y of i hat. Let's say my y of i is salary."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 421.96,
+            "end": 430.96,
+            "text": " Now what is the unit of salary? INR. When I am doing y of i minus y of i hat whole square, then salary is squaring. INR is squaring."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 430.96,
+            "end": 440.96,
+            "text": " So here the unit is changing. So due to this also there is a major disadvantage. Because you are changing the unit of the output variable with respect to the cost function."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 440.96,
+            "end": 449.96,
+            "text": " So let's come to the second type. I hope you got the idea about mean squared error. The second type that we talk about is called mean absolute error."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 449.96,
+            "end": 463.96,
+            "text": " What is mean absolute error? Basically we call it MAE. Obviously there is some disadvantage in mean squared error. That is why mean absolute error has come."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 463.96,
+            "end": 478.96,
+            "text": " So the first advantage, first we will see the formula of cost function of mean absolute error. It is very simple. 1 by n, summation of i is equal to 1 to n, mod of y of i, y of i hat."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 478.96,
+            "end": 488.96,
+            "text": " That's it. Here we are not squaring. Now when we are not squaring, then obviously the first advantage will be it is robust to outliers."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 488.96,
+            "end": 506.96,
+            "text": " So here I will write it is robust to outliers. What does it mean? Let's say if I have some data points, and here I am creating a Westfield line."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 506.96,
+            "end": 515.96,
+            "text": " If I have an outlier somewhere here, then the movement of this line will be very minimal. Because I am not squaring."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 515.96,
+            "end": 525.96,
+            "text": " There will be a little effect, not much. So it is robust to outliers. This is a very important point that we have to know in mean absolute error."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 525.96,
+            "end": 537.96,
+            "text": " Is the unit changing? No, if the unit is not changing then it will be in the same unit. So the second point we write here, it will be in same unit."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 537.96,
+            "end": 554.96,
+            "text": " Now let's talk about the disadvantage. In case of disadvantage, the first thing is that in this convergence usually takes more time."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 554.96,
+            "end": 563.96,
+            "text": " Now why does this happen? Why does convergence take time? You have to understand this. The equation we are using specifically,"
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 563.96,
+            "end": 573.96,
+            "text": " if I talk about how its gradient descent will be, then it will be something like this. It does not have a parabolic curve like we had."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 573.96,
+            "end": 582.96,
+            "text": " Instead, it becomes something like this. Now in this scenario, you know that we cannot calculate the derivative of 0."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 582.96,
+            "end": 590.96,
+            "text": " So what does it specifically do? It uses the concept of sub-gradient to find out the derivative. So convergence usually takes more time"
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 590.96,
+            "end": 597.96,
+            "text": " because it is because of sub-gradient. And here you also understand that the derivative of 0 is not calculated."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 597.96,
+            "end": 606.96,
+            "text": " Part by part they divide the area and find out the derivative accordingly. The second point which is the most important thing to understand is optimization."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 606.96,
+            "end": 615.96,
+            "text": " Now in this case, the optimization process is also very complex. So I write here that optimization is a complex process."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 615.96,
+            "end": 624.96,
+            "text": " Now this is advantageous and disadvantageous. Let's move on to the third one. In mean absolute error, there is one amazing advantage."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 624.96,
+            "end": 631.96,
+            "text": " It is reverse to outlier because the error we were calculating in mean squared error is not being squared. Here it is absolute term."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 631.96,
+            "end": 644.96,
+            "text": " Now the third important thing is specifically RMSE. Now what is the formula in RMSE? It is very simple. RMSE is nothing but root of MSE."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 644.96,
+            "end": 655.96,
+            "text": " Now here I definitely want to give you an assignment. Please make sure to write a comment that just think about RMSE and explore what are the advantages and disadvantages."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 655.96,
+            "end": 663.96,
+            "text": " I will always bring this type of scenario in every video. I will give you some assignment so that you can understand based on the equation."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 663.96,
+            "end": 677.96,
+            "text": " Now what will happen in the root of MSE? Will it be impacted by the outlier? Will we get a parabola curve in this way? Will there be a single global minima or local minima in this?"
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 677.96,
+            "end": 686.96,
+            "text": " Think about all these things and write to me in the comment section. I will also make sure to give all the materials in the github so that you can refer it."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 686.96,
+            "end": 695.96,
+            "text": " So you can see all the information and the playlist in the description. So I hope you liked this video. This is the mean squared error, mean absolute error and root mean squared error."
+        },
+        {
+            "number": "04",
+            "title": "Mean Sqaured Error, Mean Absolute Error And RMSE In Hindi- Linear Regression ",
+            "start": 695.96,
+            "end": 698.96,
+            "text": " I will meet you in the next video. Thank you one doll. Take care. Bye Bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to Krishnayak Hindi YouTube channel. So guys, we have started many playlists like Machine Learning, Stats, NLP. Now the effort will be that in the coming 3-4 months, I will upload the complete playlist with practical implementation. Please make sure to follow all the playlists because I will be continuously uploading videos. In today's video, we are going to discuss the differences between mean squared error, mean absolute error and root mean squared error. We have already seen how linear regression works, how multiple linear regression works. Now this mean squared error, mean absolute error, RMSE, cost functions of different types can be optimized for linear regression coefficient updation. So please make sure to watch this video till the end because all these videos are very important and are definitely asked in interview questions. So here I have taken an example. Let's say we have experience feature and salary output feature. So what is our main aim in linear regression? We have to create a best fit line so that the differences between the actual point and the predicted point should be less. So here you can see there is a best fit line and if I see the difference of both of them and if I do the summation of all of them, then the distance is minimal. Then we call it a best fit line. Now in this case, we also use cost function. The cost function that I have taken here is called mean squared error. Now this mean squared error formula is 1 by n, summation of i is equal to 1 to n, y of i minus y of i hat whole square. What is this? This is basically an error and we are squaring the error. After that, we are doing its summation and finding its mean squared error. Now this type of cost function that we saw in the previous explanation, it basically creates gradient descent. What happens in gradient descent? There is a global minima. We have to come here in global minima. When we are updating the coefficient, this coefficient is theta. Let's say my theta value is here and according to that my cost function comes here. So I have to make sure that I have to come to this global minima. Why? Because if we find the slope of this global minima, it is basically 0. So in that case, the coefficient update will not happen. Similarly, if my point is here, then we make sure that we do its global updation like this so that our global minima comes here. We have already seen this in simple linear regression. If you have not seen it, then please make sure. I have put the link in the description. Now is it just mean squared error? Is there any advantage or disadvantage of mean squared error? Apart from that, what is mean absolute error? What is the root mean squared error cost function? We will understand all that. So let's talk about mean squared error first. So first will be our mean squared error. Now what are its advantages and disadvantages in mean squared error? You need to know this. See how researchers bring new things in interviews. When there is a disadvantage, then only they will bring new things. So the first advantage of mean squared error is that it is differentiable. Whenever I say it is differentiable, it means this type of gradient descent. We specifically call it gradient descent. What does this cost function make? It makes gradient descent. And at any point of this gradient descent, we can easily find its derivative. Derivative or slope. Whenever I say derivative, it is differentiable. It means at any point, we can find its slope. And this is super important. Why it should be differentiable? Why this equation should be differentiable? Because we have to update this coefficient and bring it to the global minimum. So if you know the coefficient updation formula where we use learning rate. If you know simple linear regression. So for that, any equation, any cost function we are using, it is very important to be differentiable. Second point that we see is that it should have or it has only one local minima and global minima. This is also a super important point. What is local minima and global minima? Whenever gradient descent is made, I said that this point is global minima. Because we have to stop here. At this point, if I find out the derivative, the value of this derivative is 0. So if this value is 0, then theta will not be updated. It will stop there. Because theta will not know whether to go to positive or negative, subtract it or add it. If slope is 0, then learning rate multiplied by that slope will also be 0. So theta will be equal to the older weight of theta. You have to understand this much that this equation has one local minima and one global minima. If you use some other equations, then you will get such curves. So this is our local minima and this is our global minima. Very important point. Now let's talk about the disadvantage. The first disadvantage which is the most important is that it is not robust to outliers. Outliers. This is a very important point. It is not robust to outliers. This means, let's say I get some data points like this. Now I will make this specific data point as best fit line. Now let's say I get some outliers here. So what will happen? Now in cost function, you know that we are basically squaring the error. This is the formula of mean squared error. The formula of cost function of mean squared error is 1 by n, summation of i is equal to 1 to n, y of i minus y of i hat whole square. What is y of i? Actual point. y of i hat is predicted point. Now here this is specifically error and we are squaring the error. Now when I had this best fit line, let's say I get some outliers, then what will happen? Due to outliers, the error will also increase. So when the error is increasing, then what will happen? The movement of this line will increase. So instead, the movement of this line will try to fit outliers. So here you see, there is a drastic movement because of the outliers. Due to outliers, if our movement was very minimal, then we would have said that it is not robust to outliers. But here there is a maximum movement. Why? Because here our formula is like this. We are squaring the error. So this is the first disadvantage that it is not robust to outliers. And second point, it changes its units. I will tell you an example. This is y of i minus y of i hat. Let's say my y of i is salary. Now what is the unit of salary? INR. When I am doing y of i minus y of i hat whole square, then salary is squaring. INR is squaring. So here the unit is changing. So due to this also there is a major disadvantage. Because you are changing the unit of the output variable with respect to the cost function. So let's come to the second type. I hope you got the idea about mean squared error. The second type that we talk about is called mean absolute error. What is mean absolute error? Basically we call it MAE. Obviously there is some disadvantage in mean squared error. That is why mean absolute error has come. So the first advantage, first we will see the formula of cost function of mean absolute error. It is very simple. 1 by n, summation of i is equal to 1 to n, mod of y of i, y of i hat. That's it. Here we are not squaring. Now when we are not squaring, then obviously the first advantage will be it is robust to outliers. So here I will write it is robust to outliers. What does it mean? Let's say if I have some data points, and here I am creating a Westfield line. If I have an outlier somewhere here, then the movement of this line will be very minimal. Because I am not squaring. There will be a little effect, not much. So it is robust to outliers. This is a very important point that we have to know in mean absolute error. Is the unit changing? No, if the unit is not changing then it will be in the same unit. So the second point we write here, it will be in same unit. Now let's talk about the disadvantage. In case of disadvantage, the first thing is that in this convergence usually takes more time. Now why does this happen? Why does convergence take time? You have to understand this. The equation we are using specifically, if I talk about how its gradient descent will be, then it will be something like this. It does not have a parabolic curve like we had. Instead, it becomes something like this. Now in this scenario, you know that we cannot calculate the derivative of 0. So what does it specifically do? It uses the concept of sub-gradient to find out the derivative. So convergence usually takes more time because it is because of sub-gradient. And here you also understand that the derivative of 0 is not calculated. Part by part they divide the area and find out the derivative accordingly. The second point which is the most important thing to understand is optimization. Now in this case, the optimization process is also very complex. So I write here that optimization is a complex process. Now this is advantageous and disadvantageous. Let's move on to the third one. In mean absolute error, there is one amazing advantage. It is reverse to outlier because the error we were calculating in mean squared error is not being squared. Here it is absolute term. Now the third important thing is specifically RMSE. Now what is the formula in RMSE? It is very simple. RMSE is nothing but root of MSE. Now here I definitely want to give you an assignment. Please make sure to write a comment that just think about RMSE and explore what are the advantages and disadvantages. I will always bring this type of scenario in every video. I will give you some assignment so that you can understand based on the equation. Now what will happen in the root of MSE? Will it be impacted by the outlier? Will we get a parabola curve in this way? Will there be a single global minima or local minima in this? Think about all these things and write to me in the comment section. I will also make sure to give all the materials in the github so that you can refer it. So you can see all the information and the playlist in the description. So I hope you liked this video. This is the mean squared error, mean absolute error and root mean squared error. I will meet you in the next video. Thank you one doll. Take care. Bye Bye."
+}

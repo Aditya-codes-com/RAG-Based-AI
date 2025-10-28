@@ -1,0 +1,264 @@
+{
+    "chunks": [
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 0.0,
+            "end": 17.7,
+            "text": " Hello guys, my name is Krishnayak and welcome to my YouTube channel.  So guys, in today's video, we are going to discuss about Support Vector Regression,  Machine Learning Algorithm.  In our previous video, we saw Support Vector Classification.  I have already put the link of all these playlists in the description of each video."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 17.7,
+            "end": 36.4,
+            "text": " And to understand today's algorithm,  First of all, it is very important to understand Support Vector Classification.  Because Support Vector Regression is the extension of this.  But I will try to revise it and explain it to you.  But try to watch the video of Support Vector Classification."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 36.4,
+            "end": 61.599999999999994,
+            "text": " Again, the link will be in the description.  So let me share the screen with you and quickly understand what we did in Support Vector Classifier.  We made a division line in combination of a marginal plane and a hyper plane.  So that we will get properly classified points.  And the cost function that we wrote, WO by 2 plus C."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 61.599999999999994,
+            "end": 78.6,
+            "text": " C will be a hyper parameter.  How many misclassifications we can avoid.  After that, summation of i is equal to 1 to n, Eta.  We call this Eta.  Eta is the summation of all the distance between all the wrong points till the marginal plane."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 78.6,
+            "end": 99.8,
+            "text": " This can be the marginal plane.  If the wrong point is here, then we can find the distance of the marginal plane.  If we make a mistake, then we can calculate the distance of the yellow point.  So we will call this hyper parameter.  Hyper parameter always controls how our line should be made."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 99.8,
+            "end": 118.0,
+            "text": " I hope you understood this.  I gave the complete explanation in the previous video.  There was one more thing here, Constraint.  Constraint is W of i multiplied by W transpose of X plus B should be always greater than or equal to 1.  This was our constraint."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 118.0,
+            "end": 139.2,
+            "text": " We have discussed this in the previous video.  Now, how does this work in case of support vector regression?  This is support vector regression.  Let's say I have a data set in which we have populated points of house size and price.  What do we do in support vectors?"
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 139.2,
+            "end": 163.39999999999998,
+            "text": " First thing we do is to create a best fit line like linear regression line.  The second thing that will be created in this is called marginal plane.  Let's say that for now, the marginal plane is like this.  This is my marginal plane.  This is my marginal plane."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 163.39999999999998,
+            "end": 180.39999999999998,
+            "text": " This is my marginal plane.  This is my marginal plane.  This is my marginal plane.  To specify this marginal plane, what extra parameters do we use?  You know that we can write this line as W transpose X plus B is equal to 0."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 180.39999999999998,
+            "end": 201.6,
+            "text": " Let's say that B is 0 and intercept is passing through 0.  Then we can define this line as W transpose X.  We can represent this line as an epsilon value.  Let's say that this point is populated here.  This is my main intercept point."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 201.6,
+            "end": 217.6,
+            "text": " For now, I can write B is equal to 0.  I can write it in a different way.  Let's say that we represent this line as W transpose X.  Now, we will write the next hyper plane distance as epsilon.  We will also write this distance as epsilon."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 217.79999999999998,
+            "end": 234.79999999999998,
+            "text": " Epsilon and epsilon are equal.  Whenever marginal planes are formed in SVC or SVR,  this marginal plane is always formed in equidistance.  We will call this distance of marginal plane as epsilon.  We can write the upper line as W transpose X plus epsilon."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 234.79999999999998,
+            "end": 251.0,
+            "text": " We can write the lower line as W transpose X minus epsilon.  We can definitely write it in this way.  Now, remember why I am writing this.  You can calculate the distance of both these lines later.  We will get the cost function again."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 251.0,
+            "end": 268.0,
+            "text": " The cost function will be the same as we did in SVC.  That is minimize by changing W comma B.  W by 2.  We have to minimize this distance.  When we minimize, that basically means we are having the maximum distance."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 268.0,
+            "end": 284.2,
+            "text": " Apart from this, we will write a constraint.  We had written a different constraint in SVC.  We had to find the classification for all the correct points.  For most of the accurate points,  means if you understand how the prediction will be in this."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 284.2,
+            "end": 298.2,
+            "text": " If you see the truth value is here.  But where will be the predicted value?  Let's say the predicted value is here or here or anywhere.  It comes in between both.  Let's say my predicted point is coming here."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 298.4,
+            "end": 312.4,
+            "text": " The distance of this should be.  How will we calculate the distance?  You can write it directly.  You can write Y minus W transpose X of I.  W transpose X of I is my predicted point."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 312.4,
+            "end": 325.4,
+            "text": " It should be less than or equal to epsilon.  I will explain it quickly.  What I have done here.  You will get the complete idea from this.  This is the complete algorithm of support vector machine."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 325.4,
+            "end": 340.59999999999997,
+            "text": " We are here.  I will write W of I minus W transpose X of I.  This is my Y hat.  The difference between these two should be less than or equal to epsilon.  It can be plus or minus epsilon."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 340.59999999999997,
+            "end": 361.8,
+            "text": " The distance is less than or equal to epsilon.  This means that the prediction is very good.  It is very good.  Whenever we talk about regression,  we discuss about mean squared error."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 361.8,
+            "end": 377.8,
+            "text": " We will talk about the loss function.  We will specifically call this constraint.  The constraint should be Y of I minus W transpose X of I.  We call it Y hat.  It should be less than epsilon."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 378.0,
+            "end": 398.0,
+            "text": " This is the constraint in cost function SVR.  This is a very important interview question.  Recently, this was asked in Amazon.  Next thing is that we have to understand  that all the points should be in plus or minus epsilon."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 398.0,
+            "end": 415.2,
+            "text": " But what about those points that are outside this?  How will you decide the cost function for them?  I will write the cost function again.  Now, our cost function will be modified.  We will write the points that exist outside."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 415.2,
+            "end": 433.2,
+            "text": " Minimize by changing W comma B.  W by 2 plus.  Do you remember that we used two parameters in the classification?  C and summation of I is equal to 1 to N.  Here, eta of I will be there."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 433.2,
+            "end": 452.4,
+            "text": " We can say mod of eta of I.  Because we calculate distance.  What is C of I and eta of I?  C means how many points we can adjust outside the marginal plane.  If I say 5 points, then these 5 points can be outside."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 452.4,
+            "end": 473.59999999999997,
+            "text": " I will say eta of I is the distance between the marginal plane and this particular point.  Its summation should be less than epsilon.  In short, these two are specifically hyper parameters.  We call these two hyper parameters.  If we talk about SVC, then we call it as hinge loss."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 476.59999999999997,
+            "end": 493.8,
+            "text": " But one important thing is that if I am writing this,  then its constraint will also change.  Because we have not taken eta of I in the constraint.  Because it is distance.  Distance from the marginal plane to this particular marginal plane."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 496.8,
+            "end": 512.8000000000001,
+            "text": " We have to add one more constraint here.  We will modify this constraint.  Earlier, we wrote Y of I minus W transpose X of I.  This should be less than or equal to epsilon.  We had written this earlier."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 513.0,
+            "end": 537.0,
+            "text": " When we get this value, eta, then it will be plus eta of I.  Whatever eta we get here, it will be plus eta of I.  If I plot these points and tell you where epsilon and eta are,  then you will get the complete idea.  The distance from here to here, we will call it epsilon."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 539.0,
+            "end": 555.2,
+            "text": " But this point is above the marginal plane.  We will add one more parameter with eta.  We call it eta of I.  Because eta of I is the distance from the marginal plane to this specific data point.  When we add these two,"
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 555.2,
+            "end": 576.4000000000001,
+            "text": " always remember that Y of I, W of I and X of I should be less than epsilon plus this.  So, this should be less than the distance.  We will call this as hyper parameter.  We will try to play with different C values.  If I draw it in a simpler way,"
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 576.4000000000001,
+            "end": 595.4000000000001,
+            "text": " Let's say that my data points are like this.  I have made a best fit line here.  I have made two marginal planes with the best fit line.  These two marginal planes will be defined from the intercept.  We will use the same cost function."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 595.6,
+            "end": 619.6,
+            "text": " The distance from here to this point is epsilon.  If there is any additional point above this,  then we will call it eta of I.  When we add these two,  then our prediction should be less than any data point."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 620.6,
+            "end": 634.8000000000001,
+            "text": " If I predict a data point from here,  then my prediction will be here.  We should always make sure that it is always less than epsilon plus eta of I.  This is the constraint.  We play with different C values."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 634.8000000000001,
+            "end": 651.8000000000001,
+            "text": " We can use hyper parameter and select the data points related to it.  I will tell you how to do support vector regression in GRIDS and CV.  I hope you liked this video.  You understood what I am trying to explain.  But to understand it properly,"
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 651.8000000000001,
+            "end": 660.0,
+            "text": " it is very important to understand support vector classifier.  I have put the link in the description.  I hope you liked this video.  I will see you all in the next video.  Have a great day."
+        },
+        {
+            "number": "16",
+            "title": "Support Vector Regression Indepth Maths Intuition In Hindi",
+            "start": 660.0,
+            "end": 662.0,
+            "text": " Thank you and all.  Bye-bye."
+        }
+    ],
+    "text": " Hello guys, my name is Krishnayak and welcome to my YouTube channel. So guys, in today's video, we are going to discuss about Support Vector Regression, Machine Learning Algorithm. In our previous video, we saw Support Vector Classification. I have already put the link of all these playlists in the description of each video. And to understand today's algorithm, First of all, it is very important to understand Support Vector Classification. Because Support Vector Regression is the extension of this. But I will try to revise it and explain it to you. But try to watch the video of Support Vector Classification. Again, the link will be in the description. So let me share the screen with you and quickly understand what we did in Support Vector Classifier. We made a division line in combination of a marginal plane and a hyper plane. So that we will get properly classified points. And the cost function that we wrote, WO by 2 plus C. C will be a hyper parameter. How many misclassifications we can avoid. After that, summation of i is equal to 1 to n, Eta. We call this Eta. Eta is the summation of all the distance between all the wrong points till the marginal plane. This can be the marginal plane. If the wrong point is here, then we can find the distance of the marginal plane. If we make a mistake, then we can calculate the distance of the yellow point. So we will call this hyper parameter. Hyper parameter always controls how our line should be made. I hope you understood this. I gave the complete explanation in the previous video. There was one more thing here, Constraint. Constraint is W of i multiplied by W transpose of X plus B should be always greater than or equal to 1. This was our constraint. We have discussed this in the previous video. Now, how does this work in case of support vector regression? This is support vector regression. Let's say I have a data set in which we have populated points of house size and price. What do we do in support vectors? First thing we do is to create a best fit line like linear regression line. The second thing that will be created in this is called marginal plane. Let's say that for now, the marginal plane is like this. This is my marginal plane. This is my marginal plane. This is my marginal plane. This is my marginal plane. This is my marginal plane. To specify this marginal plane, what extra parameters do we use? You know that we can write this line as W transpose X plus B is equal to 0. Let's say that B is 0 and intercept is passing through 0. Then we can define this line as W transpose X. We can represent this line as an epsilon value. Let's say that this point is populated here. This is my main intercept point. For now, I can write B is equal to 0. I can write it in a different way. Let's say that we represent this line as W transpose X. Now, we will write the next hyper plane distance as epsilon. We will also write this distance as epsilon. Epsilon and epsilon are equal. Whenever marginal planes are formed in SVC or SVR, this marginal plane is always formed in equidistance. We will call this distance of marginal plane as epsilon. We can write the upper line as W transpose X plus epsilon. We can write the lower line as W transpose X minus epsilon. We can definitely write it in this way. Now, remember why I am writing this. You can calculate the distance of both these lines later. We will get the cost function again. The cost function will be the same as we did in SVC. That is minimize by changing W comma B. W by 2. We have to minimize this distance. When we minimize, that basically means we are having the maximum distance. Apart from this, we will write a constraint. We had written a different constraint in SVC. We had to find the classification for all the correct points. For most of the accurate points, means if you understand how the prediction will be in this. If you see the truth value is here. But where will be the predicted value? Let's say the predicted value is here or here or anywhere. It comes in between both. Let's say my predicted point is coming here. The distance of this should be. How will we calculate the distance? You can write it directly. You can write Y minus W transpose X of I. W transpose X of I is my predicted point. It should be less than or equal to epsilon. I will explain it quickly. What I have done here. You will get the complete idea from this. This is the complete algorithm of support vector machine. We are here. I will write W of I minus W transpose X of I. This is my Y hat. The difference between these two should be less than or equal to epsilon. It can be plus or minus epsilon. The distance is less than or equal to epsilon. This means that the prediction is very good. It is very good. Whenever we talk about regression, we discuss about mean squared error. We will talk about the loss function. We will specifically call this constraint. The constraint should be Y of I minus W transpose X of I. We call it Y hat. It should be less than epsilon. This is the constraint in cost function SVR. This is a very important interview question. Recently, this was asked in Amazon. Next thing is that we have to understand that all the points should be in plus or minus epsilon. But what about those points that are outside this? How will you decide the cost function for them? I will write the cost function again. Now, our cost function will be modified. We will write the points that exist outside. Minimize by changing W comma B. W by 2 plus. Do you remember that we used two parameters in the classification? C and summation of I is equal to 1 to N. Here, eta of I will be there. We can say mod of eta of I. Because we calculate distance. What is C of I and eta of I? C means how many points we can adjust outside the marginal plane. If I say 5 points, then these 5 points can be outside. I will say eta of I is the distance between the marginal plane and this particular point. Its summation should be less than epsilon. In short, these two are specifically hyper parameters. We call these two hyper parameters. If we talk about SVC, then we call it as hinge loss. But one important thing is that if I am writing this, then its constraint will also change. Because we have not taken eta of I in the constraint. Because it is distance. Distance from the marginal plane to this particular marginal plane. We have to add one more constraint here. We will modify this constraint. Earlier, we wrote Y of I minus W transpose X of I. This should be less than or equal to epsilon. We had written this earlier. When we get this value, eta, then it will be plus eta of I. Whatever eta we get here, it will be plus eta of I. If I plot these points and tell you where epsilon and eta are, then you will get the complete idea. The distance from here to here, we will call it epsilon. But this point is above the marginal plane. We will add one more parameter with eta. We call it eta of I. Because eta of I is the distance from the marginal plane to this specific data point. When we add these two, always remember that Y of I, W of I and X of I should be less than epsilon plus this. So, this should be less than the distance. We will call this as hyper parameter. We will try to play with different C values. If I draw it in a simpler way, Let's say that my data points are like this. I have made a best fit line here. I have made two marginal planes with the best fit line. These two marginal planes will be defined from the intercept. We will use the same cost function. The distance from here to this point is epsilon. If there is any additional point above this, then we will call it eta of I. When we add these two, then our prediction should be less than any data point. If I predict a data point from here, then my prediction will be here. We should always make sure that it is always less than epsilon plus eta of I. This is the constraint. We play with different C values. We can use hyper parameter and select the data points related to it. I will tell you how to do support vector regression in GRIDS and CV. I hope you liked this video. You understood what I am trying to explain. But to understand it properly, it is very important to understand support vector classifier. I have put the link in the description. I hope you liked this video. I will see you all in the next video. Have a great day. Thank you and all. Bye-bye."
+}

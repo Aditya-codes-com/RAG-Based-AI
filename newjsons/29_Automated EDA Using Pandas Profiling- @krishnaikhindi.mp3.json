@@ -1,0 +1,187 @@
+{
+    "chunks": [
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 0.0,
+            "end": 27.64,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, today we are going to talk about automated exploratory data analysis.  Now see, I have already uploaded many videos where I have done exploratory data analysis specifically using Python,  Pandas, NumPy, using some of the visualization tools like Matplotlib.  And you also saw that I used Seaborn and we made many visualization diagrams to do EDA."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 27.88,
+            "end": 52.68,
+            "text": " But understand that the main purpose of EDA is to gain maximum information about the data.  Now, the process of EDA is quite long.  If you are starting initially, then the process should be such that you should know in-depth how to do EDA,  how to find out the differences in the category numerical features,  which visualization plots can be used related to the category features,"
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 52.68,
+            "end": 79.64,
+            "text": " which visualization plots can be used according to the numerical features,  how you can find out the relation between a variable and another variable, you should do this manually.  But if you know how to do EDA and you want to speed up this process,  then you can use automated EDA.  So guys, to do automated exploratory data analysis, you have many libraries."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 79.88,
+            "end": 103.8,
+            "text": " But today in this specific video, I would definitely like to show you a library  which will make your work very easy.  So if you are in the industry, if you are an expert and already know how to do EDA,  then we will see how EDA is profiled using Pandas.  You will be able to create and complete the entire EDA in just 3 line code"
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 103.8,
+            "end": 125.47999999999999,
+            "text": " and you will also be able to create reports through it.  All the automated EDA libraries I have seen till now, I have liked it very much  because it also creates specifically dedicated reports for you.  So let's go without wasting any time, I will share my screen  and let's see how it is done through Pandas profiling."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 125.47999999999999,
+            "end": 146.92,
+            "text": " So first of all, you have to install Pandas profiling.  It can be in your Jupyter notebook or it can be in your Google collab.  So if you do exclamation pip install pandas profiling,  then you will get the entire library installed.  Now the next step, always remember that it is very important to know about any library in detail."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 146.92,
+            "end": 166.68,
+            "text": " Like you can see here what Pandas profiling does.  It will probably give you analysis of every type.  Like type inference, detector type of columns and data frame,  essential type, unique values, indication of missing values, quantile statistics.  You can do all this manually through Python and I have already shown that."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 166.68,
+            "end": 184.68,
+            "text": " Most frequent and extreme value, histogram, correlation, missing values  and it will tell you everything.  And here are some examples also given.  And if you want to use its GitHub, then you can definitely go to its GitHub.  Like I go here in Pandas profiling, then you will get the complete information of GitHub here."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 184.68,
+            "end": 203.23999999999998,
+            "text": " So let's install it once, like I have installed it here.  So the next step, you have to import Cbon as SNMS,  take any dataset like TIPS dataset or Titanic dataset.  Titanic dataset is also good because in that,  I am saying from the point of view of EDA because there are all types of features."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 203.23999999999998,
+            "end": 223.4,
+            "text": " Now in this case, I am taking TIPS dataset and after that I will do Pandas profiling with profile report.  So how do I import?  From Pandas profiling, import profile report.  And after that I have to use profile report where I will give my BF  and I have to assign true to explorative here."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 223.4,
+            "end": 237.24,
+            "text": " So if you see the feature here by doing shift tab,  then you have to give data frame here,  keep explorative true.  If you keep explorative true, then you will get maximum information.  And if you want to make dark mode true, then make dark mode true also."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 237.24,
+            "end": 255.88,
+            "text": " So I will write here dark mode true just for look and feel.  And you can definitely play with many parameters.  Now once the profile will come, then we will convert it to file.  And here I am making HTML file.  So from this HTML file, we can share this report to any stakeholders."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 255.88,
+            "end": 274.68,
+            "text": " And at the end of the day, we are giving a good option for decision making skill stakeholder.  So here I will execute.  See how quickly it executes.  I will also talk about one disadvantage of this.  If your dataset is huge, then you definitely need a powerful system to execute all this."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 274.76,
+            "end": 289.32,
+            "text": " So here you can see, it's done quickly.  Now it will create an output.html in our folder location.  So here is the output.html.  I will open it.  Now see how detailed this HTML file is made here."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 289.32,
+            "end": 306.59999999999997,
+            "text": " So you can see, first of all, we will go according to the overview.  Alerts have also been given that how many duplicates are there.  How to open it highly.  The important EDA we have to find out, this is the thing to find out.  So here you can see, total bill is highly correlated with tips and one other field."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 306.59999999999997,
+            "end": 321.4,
+            "text": " High correlation is getting.  Tips is highly correlated.  High correlation is telling about variables.  And it is giving all the information where you have missing percentage.  But we will go step by step and we will understand."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 321.4,
+            "end": 332.6,
+            "text": " Now let's go to the overview.  First thing, if you describe df.  Then you basically get 25 percentile, 50 percentile.  So here is the statistics of your dataset.  How many variables are there?"
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 332.6,
+            "end": 339.16,
+            "text": " How many observations are there?  How many missing cells are there?  How many duplicate rows are there?  How much is the total size in the memory?  How much is the average record in the size in the memory?"
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 339.16,
+            "end": 352.36,
+            "text": " How many numerical and category features are there?  You will see all the information here.  After that, all this is according to the correlation.  And if you know all this information, then you will know.  So let's say you want to see missing values."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 352.36,
+            "end": 362.6,
+            "text": " So here are the missing values I have.  Now there are no missing values.  You will also see from the point of view of the matrix.  You will also see from the point of view of the sample.  You will also see from the point of view of the duplicate record."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 362.6,
+            "end": 373.72,
+            "text": " All this information is made very well.  So here, this thing,  Now see in the case of interaction,  If I take tip and total bill,  Why are they highly correlated?"
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 373.72,
+            "end": 384.76000000000005,
+            "text": " Because you can see here,  When tip's value is increasing,  Then the value of total bill is also increasing.  So all this information is so clearly visible to you.  And this is what we do specifically in EDM."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 384.76000000000005,
+            "end": 396.04,
+            "text": " And here you can see,  We have implemented all this in just three line code.  So you definitely try this.  If you are an expert in EDM,  And understand, you don't even understand EDM."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 396.04,
+            "end": 406.04,
+            "text": " So what should be the step of EDM?  That also gives you this specific idea.  Okay?  So I hope you liked this video.  I will put all this material in my github."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 406.04,
+            "end": 414.04,
+            "text": " So this was it from my side.  If you are new to my channel,  Please make sure that you subscribe the channel.  Press the bell notification icon.  I will see you in the next video."
+        },
+        {
+            "number": "29",
+            "title": "Automated EDA Using Pandas Profiling- @krishnaikhindi",
+            "start": 414.04,
+            "end": 417.24,
+            "text": " Have a great day.  Thank you, Wanda.  Bye-bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, today we are going to talk about automated exploratory data analysis. Now see, I have already uploaded many videos where I have done exploratory data analysis specifically using Python, Pandas, NumPy, using some of the visualization tools like Matplotlib. And you also saw that I used Seaborn and we made many visualization diagrams to do EDA. But understand that the main purpose of EDA is to gain maximum information about the data. Now, the process of EDA is quite long. If you are starting initially, then the process should be such that you should know in-depth how to do EDA, how to find out the differences in the category numerical features, which visualization plots can be used related to the category features, which visualization plots can be used according to the numerical features, how you can find out the relation between a variable and another variable, you should do this manually. But if you know how to do EDA and you want to speed up this process, then you can use automated EDA. So guys, to do automated exploratory data analysis, you have many libraries. But today in this specific video, I would definitely like to show you a library which will make your work very easy. So if you are in the industry, if you are an expert and already know how to do EDA, then we will see how EDA is profiled using Pandas. You will be able to create and complete the entire EDA in just 3 line code and you will also be able to create reports through it. All the automated EDA libraries I have seen till now, I have liked it very much because it also creates specifically dedicated reports for you. So let's go without wasting any time, I will share my screen and let's see how it is done through Pandas profiling. So first of all, you have to install Pandas profiling. It can be in your Jupyter notebook or it can be in your Google collab. So if you do exclamation pip install pandas profiling, then you will get the entire library installed. Now the next step, always remember that it is very important to know about any library in detail. Like you can see here what Pandas profiling does. It will probably give you analysis of every type. Like type inference, detector type of columns and data frame, essential type, unique values, indication of missing values, quantile statistics. You can do all this manually through Python and I have already shown that. Most frequent and extreme value, histogram, correlation, missing values and it will tell you everything. And here are some examples also given. And if you want to use its GitHub, then you can definitely go to its GitHub. Like I go here in Pandas profiling, then you will get the complete information of GitHub here. So let's install it once, like I have installed it here. So the next step, you have to import Cbon as SNMS, take any dataset like TIPS dataset or Titanic dataset. Titanic dataset is also good because in that, I am saying from the point of view of EDA because there are all types of features. Now in this case, I am taking TIPS dataset and after that I will do Pandas profiling with profile report. So how do I import? From Pandas profiling, import profile report. And after that I have to use profile report where I will give my BF and I have to assign true to explorative here. So if you see the feature here by doing shift tab, then you have to give data frame here, keep explorative true. If you keep explorative true, then you will get maximum information. And if you want to make dark mode true, then make dark mode true also. So I will write here dark mode true just for look and feel. And you can definitely play with many parameters. Now once the profile will come, then we will convert it to file. And here I am making HTML file. So from this HTML file, we can share this report to any stakeholders. And at the end of the day, we are giving a good option for decision making skill stakeholder. So here I will execute. See how quickly it executes. I will also talk about one disadvantage of this. If your dataset is huge, then you definitely need a powerful system to execute all this. So here you can see, it's done quickly. Now it will create an output.html in our folder location. So here is the output.html. I will open it. Now see how detailed this HTML file is made here. So you can see, first of all, we will go according to the overview. Alerts have also been given that how many duplicates are there. How to open it highly. The important EDA we have to find out, this is the thing to find out. So here you can see, total bill is highly correlated with tips and one other field. High correlation is getting. Tips is highly correlated. High correlation is telling about variables. And it is giving all the information where you have missing percentage. But we will go step by step and we will understand. Now let's go to the overview. First thing, if you describe df. Then you basically get 25 percentile, 50 percentile. So here is the statistics of your dataset. How many variables are there? How many observations are there? How many missing cells are there? How many duplicate rows are there? How much is the total size in the memory? How much is the average record in the size in the memory? How many numerical and category features are there? You will see all the information here. After that, all this is according to the correlation. And if you know all this information, then you will know. So let's say you want to see missing values. So here are the missing values I have. Now there are no missing values. You will also see from the point of view of the matrix. You will also see from the point of view of the sample. You will also see from the point of view of the duplicate record. All this information is made very well. So here, this thing, Now see in the case of interaction, If I take tip and total bill, Why are they highly correlated? Because you can see here, When tip's value is increasing, Then the value of total bill is also increasing. So all this information is so clearly visible to you. And this is what we do specifically in EDM. And here you can see, We have implemented all this in just three line code. So you definitely try this. If you are an expert in EDM, And understand, you don't even understand EDM. So what should be the step of EDM? That also gives you this specific idea. Okay? So I hope you liked this video. I will put all this material in my github. So this was it from my side. If you are new to my channel, Please make sure that you subscribe the channel. Press the bell notification icon. I will see you in the next video. Have a great day. Thank you, Wanda. Bye-bye."
+}

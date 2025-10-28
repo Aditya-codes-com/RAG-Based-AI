@@ -1,0 +1,817 @@
+{
+    "chunks": [
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 0.0,
+            "end": 24.0,
+            "text": " Hello all my name is krishnayak and welcome to my youtube channel  So guys this is the second tutorial logistic regression  We will learn its math intuition and I will explain it in full in Hindi  Already we have seen our previous machine learning playlist in krishnayak hindi channel  Obviously linear regression there I have explained it very well mathematically"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 24.0,
+            "end": 55.0,
+            "text": " So our aim is that if we have some data points in linear regression  These data points can be anything like this is my age and this is my weight  Suppose we have to make a model where our model takes input age and output weight  So according to that I can make a best fit line and we give the equation of best fit line  h theta of x is equal to theta 0 plus theta 1 x1"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 55.0,
+            "end": 86.0,
+            "text": " So with this equation we can definitely create the best fit line  And the most important thing which we had to know in linear regression is cost function  So here the cost function which we define is j of theta comma theta 1  And we write it as 1 by 2m summation of i is equal to 1 to m  And here we write it as h theta of x of i minus y of i whole square"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 86.0,
+            "end": 112.0,
+            "text": " So this was our cost function and always remember that we used to do gradient descent  This cost function basically creates gradient descent type of curve  And our main aim is that we have to minimize theta till it is updated  When will it be minimized? When our global minima point meets  So we have seen so many things in linear regression"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 112.0,
+            "end": 136.0,
+            "text": " And with the help of linear regression we solve regression problem statement  So in today's video we will know that for classification problem statement  What is the math intuition of Logistic regression machine learning algorithm  So let's see  So first of all I will write logistic regression here"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 136.0,
+            "end": 158.0,
+            "text": " So our main aim is that if I have a data set  Let's say this is my feature x1,y  Let's say I can write something here  I will write pass here  Let's say I have two features"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 158.0,
+            "end": 180.0,
+            "text": " One feature I can write study hours  And here I can write pass or fail  Now here this is my output feature  And logistic regression is used for classification problem statement  Whenever I say classification problem statement"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 180.0,
+            "end": 198.0,
+            "text": " That basically means that if my study hours is 4 then the child will pass  Or anybody will pass  If study hours is 2 then the child will fail  Let's say it will fail  If the study hours is 0 then the person will fail"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 198.0,
+            "end": 218.0,
+            "text": " If it is 1 then it will fail  If it is 2.5 then it will pass  So this is my data set  I have taken just one example of data set  You can take anything but always remember that my output feature is a classification problem"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 218.0,
+            "end": 234.0,
+            "text": " Because I have two outputs  And specifically I will call this binary classification  So here I will write binary classification  Now how will I solve this problem  Suppose this axis is my study hours"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 234.0,
+            "end": 246.0,
+            "text": " And I know that my output is 2  Pass or fail  So I can indicate this in 0 and 1  And this will be my y value  And this will be my x value"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 246.0,
+            "end": 260.0,
+            "text": " Now according to this  These will be my study hours  Let's say that I make my points according to all these study hours  When my study hours is 0 then obviously it will fail  If it is 1 then it will fail"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 260.0,
+            "end": 272.0,
+            "text": " If it is 2 then it will fail  And from 2.5 it will pass  So to show pass I will put my second feature from here  Which will match with 1  And this is this and this is this"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 272.0,
+            "end": 284.0,
+            "text": " And it will continue like this  Now suppose this is the problem statement  Classification problem statement  So the first thing we have to understand is  Whether we can solve this problem with linear regression"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 284.0,
+            "end": 296.0,
+            "text": " So if we have to solve this with linear regression  First of all we will make a best fit line  Let's say that this is my best fit line  I will make it like this  So this is my best fit line"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 296.0,
+            "end": 308.0,
+            "text": " Obviously you know how we denote this best fit line  h theta of x is equal to  Theta 0 plus theta 1 x 1  We have already discussed this in linear regression  Now what is the problem here"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 308.0,
+            "end": 320.0,
+            "text": " See when this value  Probably from here  If I see its central element  This value is 0.5  So here we can definitely see two things"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 320.0,
+            "end": 332.0,
+            "text": " If I use linear regression  So here you can see one thing in linear regression  That we have to create a straight line here  And according to that I will definitely say  If according to my point"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 332.0,
+            "end": 346.0,
+            "text": " Suppose I have to check the output of this point  So according to this my point will be  And here we have got 0.7  Now we know about two conditions  See this point is greater than 0.5"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 346.0,
+            "end": 358.0,
+            "text": " So we can definitely say this is 1  So according to that if my point comes here  Then I can say that this study hour is a fail  Because my value is less than 0.5  So because here it is 0.1"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 358.0,
+            "end": 368.0,
+            "text": " So it is less than 0.5  So definitely I can say that this point is a fail  So it is less than 0.5  So definitely I can say that this point is a fail  And I can say that this person is a pass"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 368.0,
+            "end": 384.0,
+            "text": " But there are two problems in this  One problem is that  Suppose I have an outlier added here  Let's say that I have an outlier added here  So I add an outlier here"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 384.0,
+            "end": 398.0,
+            "text": " If this outlier is added in my training data set  Which is according to this study hours  So what will happen is that my best fit line will change again  So now my new best fit line will be created like this  So now my new best fit line will be created like this"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 398.0,
+            "end": 408.0,
+            "text": " It will be created like this  I can change it a little more  I will create it like this  So due to linear regression  Now what is happening is that"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 408.0,
+            "end": 418.0,
+            "text": " Due to one point my best fit line is changing  So here you can see  If I now point this green point  Which was 1 earlier  If I now point it"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 418.0,
+            "end": 434.0,
+            "text": " It is less than 0.5  So even though the study hour is good  Still the output result is that this person is a fail  So here there is a major problem due to linear regression  Due to linear regression you definitely cannot solve a classification problem"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 434.0,
+            "end": 444.0,
+            "text": " You cannot solve  You cannot solve  I am saying this in a very simple way  If you are thinking that we can solve it by using linear regression  Then the answer is no"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 444.0,
+            "end": 454.0,
+            "text": " Now the second problem  The first problem is outlier  If it is outlier then my best fit line will change completely  Due to this  This will be a very big problem"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 454.0,
+            "end": 464.0,
+            "text": " Because now you can see  The old points are definitely showing no  But the new points  Which are here  The green color points whose value was 1 earlier"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 464.0,
+            "end": 474.0,
+            "text": " Now its value is less than 0.5  If it is less than 0.5 then I will definitely say 0  This is the first reason  Now the second reason is  Now see here"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 474.0,
+            "end": 484.0,
+            "text": " We have always said that this is a binary classification  So either your answer should be 0 or 1  But in some scenarios  If I make a point here  According to this if I plot here"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 484.0,
+            "end": 494.0,
+            "text": " Then it comes greater than 1  It comes greater than 1  Obviously we can say that greater than 1 means 1  And this negative value can also come  If I make a point here"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 494.0,
+            "end": 504.0,
+            "text": " And if I plot from here then this negative value can also come  That is less than 0  But we have always said that the value should be 0 to 1  So to do this  We will call this squash"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 504.0,
+            "end": 514.0,
+            "text": " We have to squash this  And this squash is not there in linear regression  That's why we will use logistic regression  So the second reason I will say here  The output is greater than 1"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 514.0,
+            "end": 524.0,
+            "text": " Or less than 1 also  In this specific case  Sorry  Less than 0  There is a scenario where we will say"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 524.0,
+            "end": 534.0,
+            "text": " According to these two conditions  That linear regression is not suitable  So now what happens in logistic regression  In logistic regression we have to make a line  Which squashes and also"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 534.0,
+            "end": 544.0,
+            "text": " Which gives output like this  So to overcome that  We do logistic regression  Now in logistic regression it is very simple  There are two things in this"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 544.0,
+            "end": 554.0,
+            "text": " In this obviously you have to take your best fit line  H theta of x  Where we will write theta 0 plus theta 1 x1  Other than this  How can we do this squashing"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 554.0,
+            "end": 564.0,
+            "text": " Understanding this squashing is very important  And we will do this squashing  We will do this squashing in best fit line  If we want to make it straight  We use sigmoid function"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 564.0,
+            "end": 574.0,
+            "text": " Now sigmoid function is  Its equation 1 e to the power of minus x  So how will we  Combine these two  I will show you now"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 574.0,
+            "end": 584.0,
+            "text": " So assume I have my  Z value  How did we write in linear regression  H theta of x is equal to  Theta 0 plus theta 1 x1"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 584.0,
+            "end": 594.0,
+            "text": " Now instead of writing like this  What I will say  I will write H theta of x  You know  I have to make a sigmoid activation function"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 594.0,
+            "end": 604.0,
+            "text": " Because see  First of all this is the equation  Above this I have to make sigmoid activation function  So let's say that I have written  Sigmoid activation function like g"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 604.0,
+            "end": 614.0,
+            "text": " And here I will write theta 0 plus theta 1 x1  That basically means  This equation will make a straight line  And to squash it  To squash it"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 614.0,
+            "end": 624.0,
+            "text": " To squash it  To squash it  This g activation function will be made  And this g function we will call  Sigmoid function whose equation is like this"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 624.0,
+            "end": 634.0,
+            "text": " 1 power e to the power of minus  Z  Where z is nothing but  Z is theta 0 plus theta 1 x  So in short"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 634.0,
+            "end": 644.0,
+            "text": " In short  If I tell you  How should be its entire equation  So I can write here  H theta of x is equal to"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 644.0,
+            "end": 654.0,
+            "text": " 1 plus  1 e to the power of minus z  So this z  Will basically be replaced by  Theta 0 plus theta 1 x1"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 654.0,
+            "end": 664.0,
+            "text": " So in short  My entire equation will be like this  1 plus e to the power of minus  Theta 0 plus theta 1 x1  So this"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 664.0,
+            "end": 674.0,
+            "text": " Is our hypothesis in case of logistic regression  It is very simple guys  See what I did in the first thing  First thing I said  G value is 1 plus e to the power of minus"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 674.0,
+            "end": 684.0,
+            "text": " Z. This z is nothing but  This value. Okay  I am indicating this as z  And after that I am replacing g with this  After that finally you see"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 684.0,
+            "end": 694.0,
+            "text": " I am replacing it again and this is my  Hypothesis of logistic  This is my  Hypothesis function of logistic  Okay. You have to understand it in a very simple way"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 694.0,
+            "end": 704.0,
+            "text": " How was it in linear?  It was like this in linear. Right  Theta 0 plus theta 1 x1  Now see this is the difference between linear and logistic  We are applying this but above this"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 704.0,
+            "end": 714.0,
+            "text": " We are adding sigmoid  Now this sigmoid activation function  Which I am writing here. What is its feature?  This sigmoid activation function  The graph of this sigmoid function"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 714.0,
+            "end": 726.0,
+            "text": " Is something like this  Let me write it again. Sigmoid  So g is equal to  1 plus e to the power of  Minus z. Okay"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 726.0,
+            "end": 738.0,
+            "text": " Now the graph of this sigmoid activation function  Is something like this  Okay. I will make it like this  So the graph of this will be something like this  Okay. If this is my"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 738.0,
+            "end": 748.0,
+            "text": " z value and this is my  Sigmoid which is g value  And I will  Don't get confused. I am  Specifying a sigmoid function in g"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 748.0,
+            "end": 758.0,
+            "text": " Okay. H  Z will come here. So when  We will assign this  Then this function will be  Formed. So"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 758.0,
+            "end": 768.0,
+            "text": " What happens here? Here value is 0 and 1  And the middle one is 0.5  So always remember two things  If z is greater than or equal to 0  Then your sigmoid activation function"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 768.0,
+            "end": 778.0,
+            "text": " Which gives you value  It will always give greater than 0.5  Okay. So here  If I write it is always greater than or equal to  0.5 in the case of greater than or equal to 0"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 778.0,
+            "end": 788.0,
+            "text": " Okay. Or  It is always not near to 1  It is not always near to 0  Maximum value of this thing goes to 0 to 1  If z is less than or equal to 0"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 788.0,
+            "end": 798.0,
+            "text": " Then g of z is always  Less than or equal to 0.5  You will always have to remember this  So these two conditions  Wait. I will write it again"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 798.0,
+            "end": 808.0,
+            "text": " Here I will put one more condition  That if your z value  Is less than or equal to 0  Then g of z will always be less than or equal to 0.5  This is very"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 808.0,
+            "end": 818.0,
+            "text": " Important. Okay  I will make it less than 0  Less than 0.5  Okay. So till here I hope  You understood. Let's"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 818.0,
+            "end": 828.0,
+            "text": " Write the whole problem statement again  Usually I write everything in the book  You can see the book here  So I will see it again  What is the problem statement"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 828.0,
+            "end": 838.0,
+            "text": " Let's see the problem statement  So I hope till now  You understood everything. Two things mainly  Why we cannot use linear regression  And for logistic regression"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 838.0,
+            "end": 848.0,
+            "text": " We will have a hypothesis  Where we have to  Apply sigmoid function on top of it  Always remember  This will give us the best fit line"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 848.0,
+            "end": 858.0,
+            "text": " This will give us the sigmoid curve  Which will handle squashing  And outlier  Okay. Now I will  Discuss here. Let's consider"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 858.0,
+            "end": 872.0,
+            "text": " That this is my training set  This is the training set data set  And I will write the data set here  X1, Y1  Okay"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 872.0,
+            "end": 882.0,
+            "text": " Let's see  I will write it properly  And after that I have  X2  X2"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 882.0,
+            "end": 892.0,
+            "text": " Y2  Okay  And I can write different training sets  Like this  And finally it will be Xm, Ym"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 892.0,
+            "end": 902.0,
+            "text": " This is my training data set  And in this  Remember that X  Belongs to X0, X1  X2 like this up till"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 902.0,
+            "end": 912.0,
+            "text": " Xm  Okay  And Y value will always be 0 and 1  So this will belong to 0 to 1  And finally"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 912.0,
+            "end": 922.0,
+            "text": " Your H theta of X  Which I am making here  Will basically be 1 minus  Sorry 1 plus e to the power of minus  Theta 0 plus theta 1"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 922.0,
+            "end": 932.0,
+            "text": " X1  Always remember whenever we write  Okay. Let's say I have a function Z  Which we write like this  Theta 0"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 932.0,
+            "end": 942.0,
+            "text": " Plus theta 1  X, right. Now in this particular  Case, this will not be X1  X. In this particular case  I can write the equation like this"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 942.0,
+            "end": 952.0,
+            "text": " Theta transpose X  Okay. So to make it shorter  I will do 1 plus e to the power of minus  Theta transpose X  So this is your H theta of X"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 952.0,
+            "end": 962.0,
+            "text": " This much is clear  This is my hypothesis. Hypothesis for  Logistic regression  At the end of the day, all my data  Points will pass in this"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 962.0,
+            "end": 972.0,
+            "text": " Will pass in this equation  Now always remember  Let's go back to linear regression  Because what we used to do in linear regression  First thing is"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 972.0,
+            "end": 982.0,
+            "text": " We used to do hypothesis testing and according to that  Cost function used to be there. And you know  What is the cost function of linear regression?  I have written it again  And you also write it because it is good"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 982.0,
+            "end": 992.0,
+            "text": " You should write it. Okay.  So here I write the cost function like this  1 by 2m  Summation of i is equal to 1 to m  H theta of X of i"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 992.0,
+            "end": 1002.0,
+            "text": " Minus Y of i  Whole square. Okay.  In this case, if I  Change the  Cost function of"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1002.0,
+            "end": 1012.0,
+            "text": " Logistic regression  See, what will be the changes in the cost function  If I write  J of theta 0  Comma theta 1. Okay."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1012.0,
+            "end": 1022.0,
+            "text": " And here I write 1 by m  You know about linear regression. Okay.  And here I write 1 by 2m  Sorry. Summation of i is equal to  1 to m. I write in another color"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1022.0,
+            "end": 1032.0,
+            "text": " So that you can distinguish it  Let me write it again.  So from here  I am giving cross tal  Let me write J of theta 0"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1032.0,
+            "end": 1042.0,
+            "text": " Comma theta 1  1 by 2m. Okay.  Summation of i is equal to  1 to m. The cost function  Will remain the same. Right."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1042.0,
+            "end": 1052.0,
+            "text": " Y of i  Whole square. Okay.  i i whole square.  Now I have written this much. But  Always remember in logistic regression"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1052.0,
+            "end": 1062.0,
+            "text": " What is H theta of X?  So in logistic regression  If I specify this here  Here. Okay.  H theta of X is nothing but"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1062.0,
+            "end": 1072.0,
+            "text": " 1 by 1 plus e to the power of minus  theta transpose X.  You know this.  You know this. So at the end of the day  Here in linear regression"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1072.0,
+            "end": 1082.0,
+            "text": " What was H theta of X?  H theta of X is equal to  Theta transpose X. Right.  We can write it as theta 0 plus theta 1  X. Okay. Both are same."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1082.0,
+            "end": 1092.0,
+            "text": " Here this thing used to be replaced.  Now here this thing will be replaced.  Okay. Here this thing will be replaced.  Okay.  Now this is"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1092.0,
+            "end": 1102.0,
+            "text": " Your cost function entirely  Which is of logistic regression and linear regression  I have written the cost function next to it.  Almost same. Okay. But  In this cost function where we"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1102.0,
+            "end": 1112.0,
+            "text": " 1 divided by 1 plus  e to the power of minus theta  transpose X. We can say  It is a non-convex function.  Mom, I will explain"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1112.0,
+            "end": 1122.0,
+            "text": " What is non-convex function?  Now it is very important for you to understand  What is non-convex function?  Always remember that from linear regression  I will write here"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1122.0,
+            "end": 1132.0,
+            "text": " Non-convex  And here I will write  Convex function. Okay. We will understand in this.  Always remember  The non-convex function"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1132.0,
+            "end": 1142.0,
+            "text": " We have obviously seen  In linear regression  Our cost function  How was it made? It was made as gradient descent  With this curve. Right."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1142.0,
+            "end": 1152.0,
+            "text": " If you have not seen  The previous video, then you will not understand.  Always remember  The cost function for linear regression  The cost function used for linear regression"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1152.0,
+            "end": 1162.0,
+            "text": " It used to create  Always a convex function.  Means  It always  Made a convex function."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1162.0,
+            "end": 1172.0,
+            "text": " In convex function, this is a type of slope  And your main motto is to come here  Which is your global minima.  Global minima.  Okay. This is a very important thing."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1172.0,
+            "end": 1182.0,
+            "text": " As a part of a convex function  You should be coming towards this global minima.  Global minima. Okay.  But, now why am I saying this?  This equation is a non-convex function."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1182.0,
+            "end": 1192.0,
+            "text": " First reason is that we are applying  The sigmoid activation curve here.  We also call it as sigmoid curve or sigmoid function.  This non-convex curve  Is called function because"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1192.0,
+            "end": 1206.0,
+            "text": " Your graph  Will always be of this type.  Okay. There will be so many curves.  And what is the problem in this curve?  Your global minima is here."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1206.0,
+            "end": 1218.0,
+            "text": " Okay. This is global minima.  And this point that you are seeing  This point that you are seeing  We call it as local minima.  Local minima."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1218.0,
+            "end": 1228.0,
+            "text": " And always remember that when in local minima  A gradient descent comes  Like when you are updating  The value of theta  If one value comes here"
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1228.0,
+            "end": 1238.0,
+            "text": " After that it will be stuck there  Because the slope here is always 0.  And when the slope is 0  Then your theta value will never be updated.  And you will not be able to come to this point."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1238.0,
+            "end": 1248.0,
+            "text": " If your point comes here  Then it will be stuck here and here.  So, all these points we call  Local minima.  This is called global minima."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1248.0,
+            "end": 1258.0,
+            "text": " Okay. Whereas in the case of convex function  Our curve will always be  Such that there will be no local minima.  No local minima.  Only global minima will be there."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1258.0,
+            "end": 1268.0,
+            "text": " Okay.  So, in this case what we do?  We say that logistic regression has a different type of cost function.  We say that logistic regression has a different type of cost function.  So, guys, I hope you know this cost function."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1268.0,
+            "end": 1278.0,
+            "text": " And what we are trying to do.  And you also know the difference  Between non-convex and convex function.  So, let's go and write the logistic regression's  Cost function again."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1278.0,
+            "end": 1295.0,
+            "text": " And this time we will write in a different representation format.  And this time we will write in a different representation format.  And before that I will write the same cost function here.  You can see.  If I write it in green color, J theta 0 theta 1 is equal to 1 by 2m, summation of i is equal to 1 to m."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1295.0,
+            "end": 1360.0,
+            "text": " And here we had h theta of x minus y of i of i whole square.  Now let's do one thing, let's represent this.  This is basically my cost function, so we will represent it as cost of h theta of x of i minus y, sorry I will write it as comma y because I am doing representation.  Now let's say that we represent this, because you know what is h theta of x of i, you know what is 1 plus e to the power of minus z, your z is theta 0 plus theta 1 x.  So we will replace this thing here, now we will write this cost function in a different way because we have an issue of non-convex, we have to make it convex."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1360.0,
+            "end": 1451.0,
+            "text": " So I can write this thing in two representations, we will try some other cost function, one is minus log h theta of x if y is equal to 1 and here we will write minus log of 1 minus h theta of x if y is equal to 0.  So if we use this cost function and represent it here, then we will see that our gradient descent curve will be of this type, it will not bring a non-convex curve, it will bring a convex curve.  So we will use this cost function, it will be difficult to prove it now but if you plot it with these values then you will see that a gradient descent curve is created.  Still I will show you, if y is equal to 1 and let's say that we are taking y equal to 1 and in x-axis, h theta of x will come, its value will be between 0 to 1 and here in y-axis, I am plotting minus log h theta of x.  So if I plot minus log h theta of x here, then the curve that you are considering will be created like this."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1451.0,
+            "end": 1513.0,
+            "text": " This means that you can see clearly that this is your cost, if y is equal to 1 and h theta of x is equal to 1 then your cost is 0. This is the representation of this curve.  Whenever you will make curve with these values, whenever y is equal to 1 and h theta of x is equal to 1, then your cost, the value of this cost will come here.  Now if y is equal to 0, then what type of curve will be created? Let's say that I have one more curve here, if y is equal to 0, then its curve h theta of x will look like this.  Here I will write minus log 1 minus h theta of x which is nothing but cost. If I see its curve, then its curve will look like this.  So in this curve, what can we prove? If y is equal to 0 and h theta of x is equal to 0, then your cost function is going to be 0."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1513.0,
+            "end": 1612.0,
+            "text": " So we can prove these three things from this. So considering this cost, we are going to use this cost function as a cost function and this will be included in J of theta because we are going to replace it in this equation.  Let's see one more representation. Now you will see that we can write cos theta of x like this. Now if I have to write mathematically in another way, then I will write like this.  Now you must be thinking that what is this? Guys, this is the second representation of this cost function. Why am I saying this?  Because if you put y equal to 1 value, then it will become 0 and you will have only log h theta of x. If I write here if y is equal to 1, then your equation will be minus log h theta of x because here y is equal to 1.  And if your value y is equal to 0, then your value will be 0, then your value will be minus log 1 minus h theta of x. These two things are same."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1612.0,
+            "end": 1700.0,
+            "text": " This is the same cost function that we discussed. So we can do this kind of representation which is our cost function. So finally we will replace this whole thing in this equation J theta of 0,1.  So here we can finally write J theta of 0,1 is equal to 1 by 2m summation of i is equal to 1 to m. And here we will write y of i log h theta of x of i minus, sorry plus, let's say plus,  here it will be minus, plus 1 minus y of i log of 1 minus h theta of x of i. See this is the thing, right? I have replaced the whole cost function here.  Earlier my value was like this, now I have replaced it and put this one. Minus is taken out, so here plus is in between and here minus is here. And till when I have to repeat this?  So this is my cost function and my convergence, I have to write an algorithm which is convergence theorem. Here I have to update which value? I will write convergence repeat."
+        },
+        {
+            "number": "08",
+            "title": "Logistic Regression Indepth Maths Intuition In Hindi",
+            "start": 1700.0,
+            "end": 1772.0,
+            "text": " Here my values will be repeat theta of j is equal to theta of j minus learning rate derivative of theta j and here my J of theta 0, theta 1. So this will be my convergence algorithm which will tell when we will reach the global minima point in the curve.  So this was the whole maths intuition of logistic regression. Very important thing you have to know is what is the cost function and what is its optimizer. Finally, your optimizer will be cost function.  You have to minimize all these values and how to minimize it till your theta of j is not updated and it is not near the global minima. Till then you have to update it.  I have taught this in linear regression also. I hope you liked this video. It is all maths intuition. I know sometimes it is difficult when we see maths equation.  I hope you have understood. If you still have confusion then watch my English and Hindi videos. Thank you one and all. I will see you in the next video. Bye."
+        }
+    ],
+    "text": " Hello all my name is krishnayak and welcome to my youtube channel So guys this is the second tutorial logistic regression We will learn its math intuition and I will explain it in full in Hindi Already we have seen our previous machine learning playlist in krishnayak hindi channel Obviously linear regression there I have explained it very well mathematically So our aim is that if we have some data points in linear regression These data points can be anything like this is my age and this is my weight Suppose we have to make a model where our model takes input age and output weight So according to that I can make a best fit line and we give the equation of best fit line h theta of x is equal to theta 0 plus theta 1 x1 So with this equation we can definitely create the best fit line And the most important thing which we had to know in linear regression is cost function So here the cost function which we define is j of theta comma theta 1 And we write it as 1 by 2m summation of i is equal to 1 to m And here we write it as h theta of x of i minus y of i whole square So this was our cost function and always remember that we used to do gradient descent This cost function basically creates gradient descent type of curve And our main aim is that we have to minimize theta till it is updated When will it be minimized? When our global minima point meets So we have seen so many things in linear regression And with the help of linear regression we solve regression problem statement So in today's video we will know that for classification problem statement What is the math intuition of Logistic regression machine learning algorithm So let's see So first of all I will write logistic regression here So our main aim is that if I have a data set Let's say this is my feature x1,y Let's say I can write something here I will write pass here Let's say I have two features One feature I can write study hours And here I can write pass or fail Now here this is my output feature And logistic regression is used for classification problem statement Whenever I say classification problem statement That basically means that if my study hours is 4 then the child will pass Or anybody will pass If study hours is 2 then the child will fail Let's say it will fail If the study hours is 0 then the person will fail If it is 1 then it will fail If it is 2.5 then it will pass So this is my data set I have taken just one example of data set You can take anything but always remember that my output feature is a classification problem Because I have two outputs And specifically I will call this binary classification So here I will write binary classification Now how will I solve this problem Suppose this axis is my study hours And I know that my output is 2 Pass or fail So I can indicate this in 0 and 1 And this will be my y value And this will be my x value Now according to this These will be my study hours Let's say that I make my points according to all these study hours When my study hours is 0 then obviously it will fail If it is 1 then it will fail If it is 2 then it will fail And from 2.5 it will pass So to show pass I will put my second feature from here Which will match with 1 And this is this and this is this And it will continue like this Now suppose this is the problem statement Classification problem statement So the first thing we have to understand is Whether we can solve this problem with linear regression So if we have to solve this with linear regression First of all we will make a best fit line Let's say that this is my best fit line I will make it like this So this is my best fit line Obviously you know how we denote this best fit line h theta of x is equal to Theta 0 plus theta 1 x 1 We have already discussed this in linear regression Now what is the problem here See when this value Probably from here If I see its central element This value is 0.5 So here we can definitely see two things If I use linear regression So here you can see one thing in linear regression That we have to create a straight line here And according to that I will definitely say If according to my point Suppose I have to check the output of this point So according to this my point will be And here we have got 0.7 Now we know about two conditions See this point is greater than 0.5 So we can definitely say this is 1 So according to that if my point comes here Then I can say that this study hour is a fail Because my value is less than 0.5 So because here it is 0.1 So it is less than 0.5 So definitely I can say that this point is a fail So it is less than 0.5 So definitely I can say that this point is a fail And I can say that this person is a pass But there are two problems in this One problem is that Suppose I have an outlier added here Let's say that I have an outlier added here So I add an outlier here If this outlier is added in my training data set Which is according to this study hours So what will happen is that my best fit line will change again So now my new best fit line will be created like this So now my new best fit line will be created like this It will be created like this I can change it a little more I will create it like this So due to linear regression Now what is happening is that Due to one point my best fit line is changing So here you can see If I now point this green point Which was 1 earlier If I now point it It is less than 0.5 So even though the study hour is good Still the output result is that this person is a fail So here there is a major problem due to linear regression Due to linear regression you definitely cannot solve a classification problem You cannot solve You cannot solve I am saying this in a very simple way If you are thinking that we can solve it by using linear regression Then the answer is no Now the second problem The first problem is outlier If it is outlier then my best fit line will change completely Due to this This will be a very big problem Because now you can see The old points are definitely showing no But the new points Which are here The green color points whose value was 1 earlier Now its value is less than 0.5 If it is less than 0.5 then I will definitely say 0 This is the first reason Now the second reason is Now see here We have always said that this is a binary classification So either your answer should be 0 or 1 But in some scenarios If I make a point here According to this if I plot here Then it comes greater than 1 It comes greater than 1 Obviously we can say that greater than 1 means 1 And this negative value can also come If I make a point here And if I plot from here then this negative value can also come That is less than 0 But we have always said that the value should be 0 to 1 So to do this We will call this squash We have to squash this And this squash is not there in linear regression That's why we will use logistic regression So the second reason I will say here The output is greater than 1 Or less than 1 also In this specific case Sorry Less than 0 There is a scenario where we will say According to these two conditions That linear regression is not suitable So now what happens in logistic regression In logistic regression we have to make a line Which squashes and also Which gives output like this So to overcome that We do logistic regression Now in logistic regression it is very simple There are two things in this In this obviously you have to take your best fit line H theta of x Where we will write theta 0 plus theta 1 x1 Other than this How can we do this squashing Understanding this squashing is very important And we will do this squashing We will do this squashing in best fit line If we want to make it straight We use sigmoid function Now sigmoid function is Its equation 1 e to the power of minus x So how will we Combine these two I will show you now So assume I have my Z value How did we write in linear regression H theta of x is equal to Theta 0 plus theta 1 x1 Now instead of writing like this What I will say I will write H theta of x You know I have to make a sigmoid activation function Because see First of all this is the equation Above this I have to make sigmoid activation function So let's say that I have written Sigmoid activation function like g And here I will write theta 0 plus theta 1 x1 That basically means This equation will make a straight line And to squash it To squash it To squash it To squash it This g activation function will be made And this g function we will call Sigmoid function whose equation is like this 1 power e to the power of minus Z Where z is nothing but Z is theta 0 plus theta 1 x So in short In short If I tell you How should be its entire equation So I can write here H theta of x is equal to 1 plus 1 e to the power of minus z So this z Will basically be replaced by Theta 0 plus theta 1 x1 So in short My entire equation will be like this 1 plus e to the power of minus Theta 0 plus theta 1 x1 So this Is our hypothesis in case of logistic regression It is very simple guys See what I did in the first thing First thing I said G value is 1 plus e to the power of minus Z. This z is nothing but This value. Okay I am indicating this as z And after that I am replacing g with this After that finally you see I am replacing it again and this is my Hypothesis of logistic This is my Hypothesis function of logistic Okay. You have to understand it in a very simple way How was it in linear? It was like this in linear. Right Theta 0 plus theta 1 x1 Now see this is the difference between linear and logistic We are applying this but above this We are adding sigmoid Now this sigmoid activation function Which I am writing here. What is its feature? This sigmoid activation function The graph of this sigmoid function Is something like this Let me write it again. Sigmoid So g is equal to 1 plus e to the power of Minus z. Okay Now the graph of this sigmoid activation function Is something like this Okay. I will make it like this So the graph of this will be something like this Okay. If this is my z value and this is my Sigmoid which is g value And I will Don't get confused. I am Specifying a sigmoid function in g Okay. H Z will come here. So when We will assign this Then this function will be Formed. So What happens here? Here value is 0 and 1 And the middle one is 0.5 So always remember two things If z is greater than or equal to 0 Then your sigmoid activation function Which gives you value It will always give greater than 0.5 Okay. So here If I write it is always greater than or equal to 0.5 in the case of greater than or equal to 0 Okay. Or It is always not near to 1 It is not always near to 0 Maximum value of this thing goes to 0 to 1 If z is less than or equal to 0 Then g of z is always Less than or equal to 0.5 You will always have to remember this So these two conditions Wait. I will write it again Here I will put one more condition That if your z value Is less than or equal to 0 Then g of z will always be less than or equal to 0.5 This is very Important. Okay I will make it less than 0 Less than 0.5 Okay. So till here I hope You understood. Let's Write the whole problem statement again Usually I write everything in the book You can see the book here So I will see it again What is the problem statement Let's see the problem statement So I hope till now You understood everything. Two things mainly Why we cannot use linear regression And for logistic regression We will have a hypothesis Where we have to Apply sigmoid function on top of it Always remember This will give us the best fit line This will give us the sigmoid curve Which will handle squashing And outlier Okay. Now I will Discuss here. Let's consider That this is my training set This is the training set data set And I will write the data set here X1, Y1 Okay Let's see I will write it properly And after that I have X2 X2 Y2 Okay And I can write different training sets Like this And finally it will be Xm, Ym This is my training data set And in this Remember that X Belongs to X0, X1 X2 like this up till Xm Okay And Y value will always be 0 and 1 So this will belong to 0 to 1 And finally Your H theta of X Which I am making here Will basically be 1 minus Sorry 1 plus e to the power of minus Theta 0 plus theta 1 X1 Always remember whenever we write Okay. Let's say I have a function Z Which we write like this Theta 0 Plus theta 1 X, right. Now in this particular Case, this will not be X1 X. In this particular case I can write the equation like this Theta transpose X Okay. So to make it shorter I will do 1 plus e to the power of minus Theta transpose X So this is your H theta of X This much is clear This is my hypothesis. Hypothesis for Logistic regression At the end of the day, all my data Points will pass in this Will pass in this equation Now always remember Let's go back to linear regression Because what we used to do in linear regression First thing is We used to do hypothesis testing and according to that Cost function used to be there. And you know What is the cost function of linear regression? I have written it again And you also write it because it is good You should write it. Okay. So here I write the cost function like this 1 by 2m Summation of i is equal to 1 to m H theta of X of i Minus Y of i Whole square. Okay. In this case, if I Change the Cost function of Logistic regression See, what will be the changes in the cost function If I write J of theta 0 Comma theta 1. Okay. And here I write 1 by m You know about linear regression. Okay. And here I write 1 by 2m Sorry. Summation of i is equal to 1 to m. I write in another color So that you can distinguish it Let me write it again. So from here I am giving cross tal Let me write J of theta 0 Comma theta 1 1 by 2m. Okay. Summation of i is equal to 1 to m. The cost function Will remain the same. Right. Y of i Whole square. Okay. i i whole square. Now I have written this much. But Always remember in logistic regression What is H theta of X? So in logistic regression If I specify this here Here. Okay. H theta of X is nothing but 1 by 1 plus e to the power of minus theta transpose X. You know this. You know this. So at the end of the day Here in linear regression What was H theta of X? H theta of X is equal to Theta transpose X. Right. We can write it as theta 0 plus theta 1 X. Okay. Both are same. Here this thing used to be replaced. Now here this thing will be replaced. Okay. Here this thing will be replaced. Okay. Now this is Your cost function entirely Which is of logistic regression and linear regression I have written the cost function next to it. Almost same. Okay. But In this cost function where we 1 divided by 1 plus e to the power of minus theta transpose X. We can say It is a non-convex function. Mom, I will explain What is non-convex function? Now it is very important for you to understand What is non-convex function? Always remember that from linear regression I will write here Non-convex And here I will write Convex function. Okay. We will understand in this. Always remember The non-convex function We have obviously seen In linear regression Our cost function How was it made? It was made as gradient descent With this curve. Right. If you have not seen The previous video, then you will not understand. Always remember The cost function for linear regression The cost function used for linear regression It used to create Always a convex function. Means It always Made a convex function. In convex function, this is a type of slope And your main motto is to come here Which is your global minima. Global minima. Okay. This is a very important thing. As a part of a convex function You should be coming towards this global minima. Global minima. Okay. But, now why am I saying this? This equation is a non-convex function. First reason is that we are applying The sigmoid activation curve here. We also call it as sigmoid curve or sigmoid function. This non-convex curve Is called function because Your graph Will always be of this type. Okay. There will be so many curves. And what is the problem in this curve? Your global minima is here. Okay. This is global minima. And this point that you are seeing This point that you are seeing We call it as local minima. Local minima. And always remember that when in local minima A gradient descent comes Like when you are updating The value of theta If one value comes here After that it will be stuck there Because the slope here is always 0. And when the slope is 0 Then your theta value will never be updated. And you will not be able to come to this point. If your point comes here Then it will be stuck here and here. So, all these points we call Local minima. This is called global minima. Okay. Whereas in the case of convex function Our curve will always be Such that there will be no local minima. No local minima. Only global minima will be there. Okay. So, in this case what we do? We say that logistic regression has a different type of cost function. We say that logistic regression has a different type of cost function. So, guys, I hope you know this cost function. And what we are trying to do. And you also know the difference Between non-convex and convex function. So, let's go and write the logistic regression's Cost function again. And this time we will write in a different representation format. And this time we will write in a different representation format. And before that I will write the same cost function here. You can see. If I write it in green color, J theta 0 theta 1 is equal to 1 by 2m, summation of i is equal to 1 to m. And here we had h theta of x minus y of i of i whole square. Now let's do one thing, let's represent this. This is basically my cost function, so we will represent it as cost of h theta of x of i minus y, sorry I will write it as comma y because I am doing representation. Now let's say that we represent this, because you know what is h theta of x of i, you know what is 1 plus e to the power of minus z, your z is theta 0 plus theta 1 x. So we will replace this thing here, now we will write this cost function in a different way because we have an issue of non-convex, we have to make it convex. So I can write this thing in two representations, we will try some other cost function, one is minus log h theta of x if y is equal to 1 and here we will write minus log of 1 minus h theta of x if y is equal to 0. So if we use this cost function and represent it here, then we will see that our gradient descent curve will be of this type, it will not bring a non-convex curve, it will bring a convex curve. So we will use this cost function, it will be difficult to prove it now but if you plot it with these values then you will see that a gradient descent curve is created. Still I will show you, if y is equal to 1 and let's say that we are taking y equal to 1 and in x-axis, h theta of x will come, its value will be between 0 to 1 and here in y-axis, I am plotting minus log h theta of x. So if I plot minus log h theta of x here, then the curve that you are considering will be created like this. This means that you can see clearly that this is your cost, if y is equal to 1 and h theta of x is equal to 1 then your cost is 0. This is the representation of this curve. Whenever you will make curve with these values, whenever y is equal to 1 and h theta of x is equal to 1, then your cost, the value of this cost will come here. Now if y is equal to 0, then what type of curve will be created? Let's say that I have one more curve here, if y is equal to 0, then its curve h theta of x will look like this. Here I will write minus log 1 minus h theta of x which is nothing but cost. If I see its curve, then its curve will look like this. So in this curve, what can we prove? If y is equal to 0 and h theta of x is equal to 0, then your cost function is going to be 0. So we can prove these three things from this. So considering this cost, we are going to use this cost function as a cost function and this will be included in J of theta because we are going to replace it in this equation. Let's see one more representation. Now you will see that we can write cos theta of x like this. Now if I have to write mathematically in another way, then I will write like this. Now you must be thinking that what is this? Guys, this is the second representation of this cost function. Why am I saying this? Because if you put y equal to 1 value, then it will become 0 and you will have only log h theta of x. If I write here if y is equal to 1, then your equation will be minus log h theta of x because here y is equal to 1. And if your value y is equal to 0, then your value will be 0, then your value will be minus log 1 minus h theta of x. These two things are same. This is the same cost function that we discussed. So we can do this kind of representation which is our cost function. So finally we will replace this whole thing in this equation J theta of 0,1. So here we can finally write J theta of 0,1 is equal to 1 by 2m summation of i is equal to 1 to m. And here we will write y of i log h theta of x of i minus, sorry plus, let's say plus, here it will be minus, plus 1 minus y of i log of 1 minus h theta of x of i. See this is the thing, right? I have replaced the whole cost function here. Earlier my value was like this, now I have replaced it and put this one. Minus is taken out, so here plus is in between and here minus is here. And till when I have to repeat this? So this is my cost function and my convergence, I have to write an algorithm which is convergence theorem. Here I have to update which value? I will write convergence repeat. Here my values will be repeat theta of j is equal to theta of j minus learning rate derivative of theta j and here my J of theta 0, theta 1. So this will be my convergence algorithm which will tell when we will reach the global minima point in the curve. So this was the whole maths intuition of logistic regression. Very important thing you have to know is what is the cost function and what is its optimizer. Finally, your optimizer will be cost function. You have to minimize all these values and how to minimize it till your theta of j is not updated and it is not near the global minima. Till then you have to update it. I have taught this in linear regression also. I hope you liked this video. It is all maths intuition. I know sometimes it is difficult when we see maths equation. I hope you have understood. If you still have confusion then watch my English and Hindi videos. Thank you one and all. I will see you in the next video. Bye."
+}

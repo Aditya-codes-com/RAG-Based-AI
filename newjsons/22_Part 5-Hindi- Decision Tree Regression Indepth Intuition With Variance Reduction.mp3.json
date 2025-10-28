@@ -1,0 +1,705 @@
+{
+    "chunks": [
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 0.0,
+            "end": 22.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning and in today's video we will see  the in-depth intuition of decision tree regression.  In our previous videos, we saw decision tree classifier, we understood about entropy, information gain,  even how to do post pruning, pre pruning practically, we understood that too."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 22.0,
+            "end": 45.8,
+            "text": " So now we will go and see decision tree regressor which solves regression type problem statement.  And this is a very important video because both classification and regression can solve problem statement  from decision tree.  So let's see, there are some changes in the intuition of maths when compared to classification,  that's why it is important to know everything."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 45.8,
+            "end": 77.8,
+            "text": " If you are new on my channel, please make sure that you subscribe, press the bell notification icon  and share this video with all your friends because I am making data science videos in Hindi.  So without wasting any time, let me share my screen, so we are going to see decision tree regressor.  Let's take a problem statement of regression, here we have three features, one is experience  and this is career gap and we have to predict what should be the salary of that candidate."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 77.8,
+            "end": 110.8,
+            "text": " So this is our problem statement, so if I talk from these, these are two specific things,  these are my independent features and this is my output feature.  Now these input features will give this to our model and this will predict the output.  So till now we have seen decision tree classifier, we used to construct nodes,  so decision tree used to be made, and there you used to see many binary splits."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 110.8,
+            "end": 142.8,
+            "text": " And specifically if I talk about classification problem statement,  so in classification problem statement we used to use some concepts to check purity and impure,  which we call entropy and one more was Gini impurity.  And apart from that, we used to calculate the gain of overall decision tree, information gain.  So we used to use all these concepts and this was specifically for classification problem statement."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 142.8,
+            "end": 172.8,
+            "text": " Now in regression problem statement, you have to remember one thing that your output will be continuous value.  This specific output is continuous output, so that's why we call it regression problem.  Now in this case, obviously we can't use entropy or Gini impurity, so we have to use something else.  So that's what we call as math's in-depth intuition.  Now let's make a simple decision tree and then I will tell you all the math's that how it is implemented."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 172.8,
+            "end": 197.8,
+            "text": " Please make sure you watch till the end, it is very important.  So what I do now is I take experience as root node and according to that,  in which feature, in which root node you have to split, how you will verify,  we can find out all that.  And you know that if I can split this feature with root node, I can split this gap with root node."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 197.8,
+            "end": 215.8,
+            "text": " Let's say I take this feature experience.  Now in experience, you have many values, so here we will study two things.  In our previous video, we had done classification with such categorical feature,  but we didn't do classification with continuous feature.  We didn't do decision tree split with continuous feature."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 215.8,
+            "end": 243.8,
+            "text": " So here I will cover that thing also, how you can split with continuous feature.  Now whenever you get any continuous feature, input feature, always remember that this is our input feature.  Now when continuous feature is there in input feature, then how you will do binary splits with decision tree.  Because whenever we discuss about cart, and here we see that it can solve both classification and regression problem.  And our splits should be binary."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 243.8,
+            "end": 264.8,
+            "text": " If I take this feature, then first step of decision tree is to sort it.  For now, I have kept it in sorted order for our ease.  So we can do first split with this first feature.  So what I will do in this row, here I will take root node first.  And I will say that this is less than or equal to 2."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 264.8,
+            "end": 286.8,
+            "text": " And according to that, I will split here.  Now less than or equal to 2 means this feature.  Whenever my experience is less than or equal to 2, it means how many output features should come from left hand.  So I will make one feature in left hand.  Because according to less than or equal to 2, I should have only one output feature."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 286.8,
+            "end": 305.8,
+            "text": " And that output feature is basically 40k.  So here I will write 40k.  So I will use small block for this, so that I can save space.  So here is my 40k. Perfect.  Now whatever is greater than or equal to 2, you can see here."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 305.8,
+            "end": 324.8,
+            "text": " Greater than 2, all these features are there.  All these features are there, 2.5, 3, 4, 4.5.  And I will write specific output here, 42, 52, 60, 56.  Okay.  One split can be like this."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 324.8,
+            "end": 346.8,
+            "text": " What can I do by using the same feature?  I can take one more split where I will go to the next record and select my root node.  I will select my root node, which will be less than or equal to 2.5.  So here also my binary split will be there.  And here specifically one node will be mine, which will be 40, 52."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 346.8,
+            "end": 361.8,
+            "text": " Because these two records are less than or equal to 2.5.  So 40 and 42.  So my two output features are here and my remaining three output features are here.  Which we will call 52, 60, 56.  Okay."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 361.8,
+            "end": 379.8,
+            "text": " I will take one example.  Because we can split like this and like this.  And usually when we do classification problem,  Basically, we have to validate which split should I prefer.  How will this decision tree find out?"
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 379.8,
+            "end": 398.8,
+            "text": " So if I talk about binary, classification,  Then we used to use entropy and information gain or Gini impurity.  We used to use all these things.  But in regression problem statement, you obviously cannot use entropy.  Because in regression, there is a continuous output."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 398.8,
+            "end": 422.8,
+            "text": " In the case of entropy, the output can be binary or multiclass.  Now how will I know that I have to use this split or this split?  So for this, we basically use a concept which we call variance reduction.  So in regression problem statement, we specifically use something called variance reduction.  Now what is this variance reduction?"
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 422.8,
+            "end": 438.8,
+            "text": " We will do one thing.  In this scenario, if you have to capture variance reduction  And which one is best to find out from these two splits for this problem statement.  So first of all, let's take this split.  And here we capture variance of every node."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 438.8,
+            "end": 462.8,
+            "text": " Now to capture variance, we will use a simple formula for every node.  Here I will write 1 by n, summation of i is equal to 1 to n, y minus y hat whole square.  y of i minus y hat whole square.  Now what is this y hat?  Y hat is nothing but the average output."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 462.8,
+            "end": 487.8,
+            "text": " What is average output? I will tell you now.  So this formula, if you know regression, any regression like linear regression,  We call it mean squared error.  So we basically use this formula of mean squared error to calculate variance.  So now let's go and capture variance of every node."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 487.8,
+            "end": 502.8,
+            "text": " We have to capture variance of this split and this split.  And out of these two, the one who has more variance reduction,  The one who has more variance reduction,  Now I have not said the formula of variance reduction.  But let's first capture variance."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 502.8,
+            "end": 520.8,
+            "text": " How to calculate variance?  Now for the first time, we will capture variance of the root node.  Now in this case, how many outputs do we have?  See, how many outputs do we have?  If we see here, then all the outputs like 40k, 42k, 52k, 60 and 56,"
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 520.8,
+            "end": 535.8,
+            "text": " All these outputs come here in the root node.  If I calculate its average, because I have to calculate y hat,  Let's say if I calculate the average, you can use a calculator,  Its average will be 50k first of all.  How to find the average?"
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 535.8,
+            "end": 552.8,
+            "text": " You sum everything and then divide it by that number of elements.  So here are 5 elements, so whatever total comes,  Divide by 5, then you will get 50k.  So there is nothing of this, 250 divided by 50 will be there.  So this is your y hat in the case of root node."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 552.8,
+            "end": 573.8,
+            "text": " Now let's calculate the variance of the root node.  So I write here variance for root node.  Now if we have to use this formula, then what we will do?  1 by 5, summation of i is equal to 1 to n.  And I will start here, you know what y hat is."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 573.8,
+            "end": 596.8,
+            "text": " Your y hat is 50.  Now we will take every element and subtract it from y hat.  After that we will do summation and find out the whole square.  So the first element is 40k, so I will write here 40 minus 50 whole square.  Now we write the second element, so our second element is 42 minus 50 whole square."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 596.8,
+            "end": 617.8,
+            "text": " So you can see here that our second element is 42.  After that let's go to the third element.  In the third element, we have 52 minus 50 whole square.  Plus what is your fourth element? 60 and then 56.  So here I write 60 minus 50 whole square plus 56 minus 50 whole square."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 617.8,
+            "end": 628.8,
+            "text": " So this is my variance root.  I am going to write 1 by 5 here.  This will be my 10 whole square 100.  After that this will be my 864.  After that this will be my 4."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 628.8,
+            "end": 646.8,
+            "text": " This will be my 60 minus 51.  9 whole square, so from 9 whole square will be 81.  Very simple way.  After that I will go to the next step 56 minus 50.  So this will be my 36."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 647.8,
+            "end": 659.8,
+            "text": " Now I will do the summation.  For that I will have to open the calculator again.  So here is my calculator.  I will make it exit full screen so that I can use the calculator.  You will see till the end guys."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 659.8,
+            "end": 670.8,
+            "text": " I am explaining it very well.  So I hope I have written it correctly.  50 to 60 minus 51.  60 is my value.  Minus 51, sorry minus 50 whole square should have been."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 670.8,
+            "end": 683.8,
+            "text": " Sorry, minus 50 whole square should have been.  My mistake.  So I will make it plus 4 plus 100 plus 36.  Okay.  So I will make it full screen again."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 684.8,
+            "end": 695.8,
+            "text": " So here is your complete calculation with respect to the root node.  Okay.  So 100 plus 64 plus 4.  So here 8 square is done.  After that 2 square is done."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 695.8,
+            "end": 717.8,
+            "text": " After that 10 square is done.  After that 6 square is done.  Now I will exit full screen and calculate it.  100 plus 64 plus 4 plus 100 plus 36.  And this will be divided by 5."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 717.8,
+            "end": 730.8,
+            "text": " Okay.  So the output I am getting here is basically 60.8.  So whenever I have to calculate the variance of root,  you will see that this will also have the same value.  Right."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 730.8,
+            "end": 743.8,
+            "text": " This will also have 60.8 and this will also have 60.8.  So if I write the variance of R, then I will get 60.8.  If I write the variance of R, then I will get 60.8.  Okay.  So R means root."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 743.8,
+            "end": 757.8,
+            "text": " Okay.  Now let's calculate the variance of this which we will call child 1, child 2.  So variance of child 1.  For now, we are in this split and we are computing the variance.  Okay."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 757.8,
+            "end": 772.8,
+            "text": " Now in the next step, I will write variance of child 1.  And what is the formula in variance of child 1?  You know that there is only one element here, right.  40k.  Okay."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 772.8,
+            "end": 782.8,
+            "text": " And if this is 40k, then how will I calculate?  1 by n.  How many elements are there?  n is equal to 1.  And here I will write the summation of 40 minus 50 whole square."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 782.8,
+            "end": 789.8,
+            "text": " Because this is the formula, right.  So this will be 100.  Okay.  Now let's calculate the variance of child 2.  Child 2."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 789.8,
+            "end": 797.8,
+            "text": " Now to calculate the variance of child 2, I will again write 1 by n.  How many n are there here?  1, 2, 3, 4.  Right.  There are 4 elements."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 797.8,
+            "end": 808.8,
+            "text": " So I will write 1 by 4 here.  After that, I will start from here.  The first element will be 42.  42 minus 50 whole square.  This means 64."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 808.8,
+            "end": 822.8,
+            "text": " Okay.  After that, if I see, this will be the thing.  Because the next element is 52.  So 52 minus 50 whole square.  So this will be 4."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 822.8,
+            "end": 839.8,
+            "text": " Okay.  After that, my next element 60 minus 50 whole square.  This will be my 100.  After that, 50 minus, if I see its next element,  so here I have 56 specifically."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 839.8,
+            "end": 848.8,
+            "text": " This is 56.  56 minus 50 whole square.  This will be my 36.  Okay.  Now I will again open the calculator."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 848.8,
+            "end": 864.8,
+            "text": " After that, we will compute here.  64 plus 4 plus 100 plus 36 divided by 4.  Okay.  So this is my 51.  Okay."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 864.8,
+            "end": 875.8,
+            "text": " So you see, the variance of this, which we have calculated,  variance of child 1, I will write here C1.  I will write C1.  And this is my variance of C2.  Okay."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 875.8,
+            "end": 885.8,
+            "text": " Now the variance of C1 is 100.  Right.  So 100.  And what have we got for variance of child 2?  Here, specifically, we have got 51."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 885.8,
+            "end": 895.8,
+            "text": " Right.  So we will write 51.  Perfect.  I hope you have understood very clearly till now  how I have done the calculation."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 895.8,
+            "end": 923.8,
+            "text": " Now the question arises that how to calculate variance reduction?  Because first of all, I have calculated the variance of all the root nodes and child nodes.  Now the formula for variance reduction will be very simple.  It is nothing but variance of root minus, minus.  And here I have to use one term, which is summation of weights of i multiplied by variance of child."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 923.8,
+            "end": 933.8,
+            "text": " Okay.  Now I will explain what is W of i.  Okay.  Now what is variance of root for this statement?  Here you can see that the variance of root is 60.8."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 933.8,
+            "end": 943.8,
+            "text": " Okay.  So I will write here 60.8 minus summation of.  Okay.  First of all, W of i comes.  What does W of i say?"
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 943.8,
+            "end": 957.8,
+            "text": " W of i says that after splitting, how much is the node in the child when compared to the root node.  Now here you can see that one value is coming here, output.  Right.  1 divided by 5 should be there.  You can see the probability of this."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 957.8,
+            "end": 974.8,
+            "text": " Here is 1 and here is 5.  So whenever we write the weight of the first child here, we will write 1 by 5.  Because there is only one node in the left child and the total number of elements in the root node was 5.  1 by 5 multiplied by variance of child.  What is the variance of child here?"
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 974.8,
+            "end": 984.8,
+            "text": " You can see here that the variance of child is 100.  Okay.  So I write 100 specifically here.  This is done.  After that, plus W of i."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 984.8,
+            "end": 994.8,
+            "text": " In the next node, you see there are 4 elements.  So I will write 4 by 5 here.  And what is the variance of child of the right node?  You see here, it is 51.  Okay."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 994.8,
+            "end": 1008.8,
+            "text": " So I write 51.  Okay.  Now what will be the next step?  I will write 60.8 minus and this will be 20.  So minus 20 plus 4 by 5 multiplied by 51."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1008.8,
+            "end": 1022.8,
+            "text": " So I open the calculator.  So this will be my 4 divided by 5 multiplied by 51.  So this will be 40.8.  Okay.  Now I am calculating 40.8 here."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1022.8,
+            "end": 1045.8,
+            "text": " So probably guess how much value I should get.  Sorry, this should be minus.  Because minus into plus will be minus.  So here my value is 0.  So in short, when I take one element from here and find its variance reduction,"
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1045.8,
+            "end": 1055.8,
+            "text": " Okay, of this split, then I basically get 0.  Okay.  So this node is done.  Now we will do the same step of this node.  Okay."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1055.8,
+            "end": 1072.8,
+            "text": " We will basically find the variance reduction of this node.  After that, we will decide the one whose variance reduction is the highest.  We will basically use that split for splitting our decision tree.  Okay.  Now let's take this one and I will calculate it quickly in front of you."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1072.8,
+            "end": 1081.8,
+            "text": " So variance of child 1, do you know what it is?  So I will write quickly.  There are two elements here.  So I will write 1 by 2.  Okay."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1081.8,
+            "end": 1091.8,
+            "text": " 40 minus 50 whole square.  So what will be 100?  42 minus 50 whole square, 64.  Okay.  So this will be 164 by 2."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1091.8,
+            "end": 1101.8,
+            "text": " This is nothing but 82.  Okay.  82 is my variance of child 2, child 1.  Now what will be the variance of child 2?  Here I will write it in a very simple way again."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1101.8,
+            "end": 1117.8,
+            "text": " 1 by 3 because there are 3 elements.  And this is my first.  It will be 4 plus because 52 minus 50 is nothing but 2.  2 square is nothing but 4.  Similarly, if I talk, remember how I am using the formula."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1117.8,
+            "end": 1131.8,
+            "text": " 60 minus 50 is 10.  10 square is nothing but 100.  And here 50 minus 56 is 6.  6 square is 36.  So here it is 104, 140."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1131.8,
+            "end": 1143.8,
+            "text": " I will open the calculator again here.  And we will compute.  This is our 140 divided by 3.  Okay.  So this is our 46.66."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1143.8,
+            "end": 1163.8,
+            "text": " Now we will calculate again in a very simple way.  We will do the variance reduction here.  So variance reduction for this split.  For this split.  We will basically use this 60.8 minus summation of."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1163.8,
+            "end": 1171.8,
+            "text": " What should be the weight here?  There are 2 nodes here.  Right.  There were 5 nodes here.  So this will be my 2 by 5 multiplied by 82."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1171.8,
+            "end": 1181.8,
+            "text": " Okay.  And plus will be.  There are 3 nodes here.  So 3 by 5 multiplied by.  Your total value which has come is 46.66."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1181.8,
+            "end": 1194.8,
+            "text": " Now you do the calculation.  Obviously, I think that this will come more.  If you don't believe, then use the calculator.  So this is my 2 divided by 5.  Multiplied by 82."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1194.8,
+            "end": 1207.8,
+            "text": " 32.8.  So its output is coming to you.  32.8.  And its output will be.  3 divided by 5."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1208.8,
+            "end": 1223.8,
+            "text": " Multiplied by 46.66.  So this is your 27.996.  Okay.  And you add both of them.  Plus 32.8."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1224.8,
+            "end": 1234.8,
+            "text": " Or minus.  60.8.  So you should not get minus here.  You should get plus here.  Because 60.8 is big."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1234.8,
+            "end": 1243.8,
+            "text": " So if you see this variance reduction total.  Then this will be 0.304.  Okay.  Now you see here.  Its variance reduction was 0."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1243.8,
+            "end": 1254.8,
+            "text": " And its was 0.304.  So if I have to choose.  Whether from this split should I select or this split.  Answer should be that.  Wherever your variance reduction is more."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1254.8,
+            "end": 1260.8,
+            "text": " Whatever is more of the split.  You have to use that split.  That means.  Instead of this split.  You will select this split."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1260.8,
+            "end": 1268.8,
+            "text": " Because your variance reduction.  For the second split.  Is greater than the variance reduction of split.  Okay.  So in this way."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1268.8,
+            "end": 1277.8,
+            "text": " You will determine.  By using mean squared error.  To which we have given the formula of variance.  And from that you will decide.  Which split you have to take."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1277.8,
+            "end": 1285.8,
+            "text": " Okay.  And you will continue like this.  The next split will continue like this.  The next split will continue like this.  And in that way."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1285.8,
+            "end": 1291.8,
+            "text": " You can do basically.  But.  A very important point.  Which I.  It is very important to tell."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1291.8,
+            "end": 1300.8,
+            "text": " If suppose I have such a split.  Less than or equal to 2.5.  So here.  Let's say I have two nodes.  Let's say this is my leaf node."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1300.8,
+            "end": 1306.8,
+            "text": " One is 40, 42.  And one is.  Your.  52.  And what else was there."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1306.8,
+            "end": 1314.8,
+            "text": " In the right side of the node.  I saw 52, 60 and 56.  60 and 56.  Now any new test data.  Comes."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1314.8,
+            "end": 1321.8,
+            "text": " With less than 2.5.  So what will happen.  It will come here.  And here.  You have specifically two nodes."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1321.8,
+            "end": 1327.8,
+            "text": " 40, 42.  Let's say this is our leaf node.  Let's say.  Okay.  I am saying this is my leaf node."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1327.8,
+            "end": 1334.8,
+            "text": " Let's say after post pruning.  Or pre pruning.  I got this leaf node.  But what should be its output.  If I get a new data."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1334.8,
+            "end": 1341.8,
+            "text": " Where it is less than 2.5.  If it goes to the left.  Then what should be the output.  Here you are obviously seeing two values.  So that's why."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1341.8,
+            "end": 1348.8,
+            "text": " What do we do in the case of regression.  We have to calculate the average.  Let's get the average.  Okay.  So this is my 82 by 2."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1348.8,
+            "end": 1354.8,
+            "text": " So this should be my output.  41.  Okay.  Whenever you have.  Two leaf nodes."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1354.8,
+            "end": 1362.8,
+            "text": " Means there are three values.  So if we come in this case.  So what do we do at the end of the day.  In decision tree regressor.  Okay."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1362.8,
+            "end": 1369.8,
+            "text": " Average output is calculated.  Okay.  Average output will be here.  50 plus 60 plus 56.  Divide by 3."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1369.8,
+            "end": 1377.8,
+            "text": " Okay.  So this will be my specific output.  For any new test data.  Okay.  So I hope you have understood."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1377.8,
+            "end": 1386.8,
+            "text": " You also understand.  How we use mean squared error.  Recognize a split.  According to decision tree regressor.  And how."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1386.8,
+            "end": 1394.8,
+            "text": " This decision tree splits to the whole leaf node.  Okay.  Here we use mean squared error.  In the use case of classification.  We use."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1394.8,
+            "end": 1401.8,
+            "text": " Entropy.  Gini impurity.  And information gain.  So I hope you liked this video.  You understood the whole thing."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1401.8,
+            "end": 1409.8,
+            "text": " If you have come to this video.  This was it from my side.  Please make sure.  You subscribe to the channel.  Press the bell notification icon."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1409.8,
+            "end": 1416.8,
+            "text": " Now in the next video.  I will show you a practical implementation of decision tree regressor.  Okay.  This was it from my side.  Thank you one dot."
+        },
+        {
+            "number": "22",
+            "title": "Part 5-Hindi- Decision Tree Regression Indepth Intuition With Variance Reduction",
+            "start": 1416.8,
+            "end": 1418.8,
+            "text": " Bye.  Bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning and in today's video we will see the in-depth intuition of decision tree regression. In our previous videos, we saw decision tree classifier, we understood about entropy, information gain, even how to do post pruning, pre pruning practically, we understood that too. So now we will go and see decision tree regressor which solves regression type problem statement. And this is a very important video because both classification and regression can solve problem statement from decision tree. So let's see, there are some changes in the intuition of maths when compared to classification, that's why it is important to know everything. If you are new on my channel, please make sure that you subscribe, press the bell notification icon and share this video with all your friends because I am making data science videos in Hindi. So without wasting any time, let me share my screen, so we are going to see decision tree regressor. Let's take a problem statement of regression, here we have three features, one is experience and this is career gap and we have to predict what should be the salary of that candidate. So this is our problem statement, so if I talk from these, these are two specific things, these are my independent features and this is my output feature. Now these input features will give this to our model and this will predict the output. So till now we have seen decision tree classifier, we used to construct nodes, so decision tree used to be made, and there you used to see many binary splits. And specifically if I talk about classification problem statement, so in classification problem statement we used to use some concepts to check purity and impure, which we call entropy and one more was Gini impurity. And apart from that, we used to calculate the gain of overall decision tree, information gain. So we used to use all these concepts and this was specifically for classification problem statement. Now in regression problem statement, you have to remember one thing that your output will be continuous value. This specific output is continuous output, so that's why we call it regression problem. Now in this case, obviously we can't use entropy or Gini impurity, so we have to use something else. So that's what we call as math's in-depth intuition. Now let's make a simple decision tree and then I will tell you all the math's that how it is implemented. Please make sure you watch till the end, it is very important. So what I do now is I take experience as root node and according to that, in which feature, in which root node you have to split, how you will verify, we can find out all that. And you know that if I can split this feature with root node, I can split this gap with root node. Let's say I take this feature experience. Now in experience, you have many values, so here we will study two things. In our previous video, we had done classification with such categorical feature, but we didn't do classification with continuous feature. We didn't do decision tree split with continuous feature. So here I will cover that thing also, how you can split with continuous feature. Now whenever you get any continuous feature, input feature, always remember that this is our input feature. Now when continuous feature is there in input feature, then how you will do binary splits with decision tree. Because whenever we discuss about cart, and here we see that it can solve both classification and regression problem. And our splits should be binary. If I take this feature, then first step of decision tree is to sort it. For now, I have kept it in sorted order for our ease. So we can do first split with this first feature. So what I will do in this row, here I will take root node first. And I will say that this is less than or equal to 2. And according to that, I will split here. Now less than or equal to 2 means this feature. Whenever my experience is less than or equal to 2, it means how many output features should come from left hand. So I will make one feature in left hand. Because according to less than or equal to 2, I should have only one output feature. And that output feature is basically 40k. So here I will write 40k. So I will use small block for this, so that I can save space. So here is my 40k. Perfect. Now whatever is greater than or equal to 2, you can see here. Greater than 2, all these features are there. All these features are there, 2.5, 3, 4, 4.5. And I will write specific output here, 42, 52, 60, 56. Okay. One split can be like this. What can I do by using the same feature? I can take one more split where I will go to the next record and select my root node. I will select my root node, which will be less than or equal to 2.5. So here also my binary split will be there. And here specifically one node will be mine, which will be 40, 52. Because these two records are less than or equal to 2.5. So 40 and 42. So my two output features are here and my remaining three output features are here. Which we will call 52, 60, 56. Okay. I will take one example. Because we can split like this and like this. And usually when we do classification problem, Basically, we have to validate which split should I prefer. How will this decision tree find out? So if I talk about binary, classification, Then we used to use entropy and information gain or Gini impurity. We used to use all these things. But in regression problem statement, you obviously cannot use entropy. Because in regression, there is a continuous output. In the case of entropy, the output can be binary or multiclass. Now how will I know that I have to use this split or this split? So for this, we basically use a concept which we call variance reduction. So in regression problem statement, we specifically use something called variance reduction. Now what is this variance reduction? We will do one thing. In this scenario, if you have to capture variance reduction And which one is best to find out from these two splits for this problem statement. So first of all, let's take this split. And here we capture variance of every node. Now to capture variance, we will use a simple formula for every node. Here I will write 1 by n, summation of i is equal to 1 to n, y minus y hat whole square. y of i minus y hat whole square. Now what is this y hat? Y hat is nothing but the average output. What is average output? I will tell you now. So this formula, if you know regression, any regression like linear regression, We call it mean squared error. So we basically use this formula of mean squared error to calculate variance. So now let's go and capture variance of every node. We have to capture variance of this split and this split. And out of these two, the one who has more variance reduction, The one who has more variance reduction, Now I have not said the formula of variance reduction. But let's first capture variance. How to calculate variance? Now for the first time, we will capture variance of the root node. Now in this case, how many outputs do we have? See, how many outputs do we have? If we see here, then all the outputs like 40k, 42k, 52k, 60 and 56, All these outputs come here in the root node. If I calculate its average, because I have to calculate y hat, Let's say if I calculate the average, you can use a calculator, Its average will be 50k first of all. How to find the average? You sum everything and then divide it by that number of elements. So here are 5 elements, so whatever total comes, Divide by 5, then you will get 50k. So there is nothing of this, 250 divided by 50 will be there. So this is your y hat in the case of root node. Now let's calculate the variance of the root node. So I write here variance for root node. Now if we have to use this formula, then what we will do? 1 by 5, summation of i is equal to 1 to n. And I will start here, you know what y hat is. Your y hat is 50. Now we will take every element and subtract it from y hat. After that we will do summation and find out the whole square. So the first element is 40k, so I will write here 40 minus 50 whole square. Now we write the second element, so our second element is 42 minus 50 whole square. So you can see here that our second element is 42. After that let's go to the third element. In the third element, we have 52 minus 50 whole square. Plus what is your fourth element? 60 and then 56. So here I write 60 minus 50 whole square plus 56 minus 50 whole square. So this is my variance root. I am going to write 1 by 5 here. This will be my 10 whole square 100. After that this will be my 864. After that this will be my 4. This will be my 60 minus 51. 9 whole square, so from 9 whole square will be 81. Very simple way. After that I will go to the next step 56 minus 50. So this will be my 36. Now I will do the summation. For that I will have to open the calculator again. So here is my calculator. I will make it exit full screen so that I can use the calculator. You will see till the end guys. I am explaining it very well. So I hope I have written it correctly. 50 to 60 minus 51. 60 is my value. Minus 51, sorry minus 50 whole square should have been. Sorry, minus 50 whole square should have been. My mistake. So I will make it plus 4 plus 100 plus 36. Okay. So I will make it full screen again. So here is your complete calculation with respect to the root node. Okay. So 100 plus 64 plus 4. So here 8 square is done. After that 2 square is done. After that 10 square is done. After that 6 square is done. Now I will exit full screen and calculate it. 100 plus 64 plus 4 plus 100 plus 36. And this will be divided by 5. Okay. So the output I am getting here is basically 60.8. So whenever I have to calculate the variance of root, you will see that this will also have the same value. Right. This will also have 60.8 and this will also have 60.8. So if I write the variance of R, then I will get 60.8. If I write the variance of R, then I will get 60.8. Okay. So R means root. Okay. Now let's calculate the variance of this which we will call child 1, child 2. So variance of child 1. For now, we are in this split and we are computing the variance. Okay. Now in the next step, I will write variance of child 1. And what is the formula in variance of child 1? You know that there is only one element here, right. 40k. Okay. And if this is 40k, then how will I calculate? 1 by n. How many elements are there? n is equal to 1. And here I will write the summation of 40 minus 50 whole square. Because this is the formula, right. So this will be 100. Okay. Now let's calculate the variance of child 2. Child 2. Now to calculate the variance of child 2, I will again write 1 by n. How many n are there here? 1, 2, 3, 4. Right. There are 4 elements. So I will write 1 by 4 here. After that, I will start from here. The first element will be 42. 42 minus 50 whole square. This means 64. Okay. After that, if I see, this will be the thing. Because the next element is 52. So 52 minus 50 whole square. So this will be 4. Okay. After that, my next element 60 minus 50 whole square. This will be my 100. After that, 50 minus, if I see its next element, so here I have 56 specifically. This is 56. 56 minus 50 whole square. This will be my 36. Okay. Now I will again open the calculator. After that, we will compute here. 64 plus 4 plus 100 plus 36 divided by 4. Okay. So this is my 51. Okay. So you see, the variance of this, which we have calculated, variance of child 1, I will write here C1. I will write C1. And this is my variance of C2. Okay. Now the variance of C1 is 100. Right. So 100. And what have we got for variance of child 2? Here, specifically, we have got 51. Right. So we will write 51. Perfect. I hope you have understood very clearly till now how I have done the calculation. Now the question arises that how to calculate variance reduction? Because first of all, I have calculated the variance of all the root nodes and child nodes. Now the formula for variance reduction will be very simple. It is nothing but variance of root minus, minus. And here I have to use one term, which is summation of weights of i multiplied by variance of child. Okay. Now I will explain what is W of i. Okay. Now what is variance of root for this statement? Here you can see that the variance of root is 60.8. Okay. So I will write here 60.8 minus summation of. Okay. First of all, W of i comes. What does W of i say? W of i says that after splitting, how much is the node in the child when compared to the root node. Now here you can see that one value is coming here, output. Right. 1 divided by 5 should be there. You can see the probability of this. Here is 1 and here is 5. So whenever we write the weight of the first child here, we will write 1 by 5. Because there is only one node in the left child and the total number of elements in the root node was 5. 1 by 5 multiplied by variance of child. What is the variance of child here? You can see here that the variance of child is 100. Okay. So I write 100 specifically here. This is done. After that, plus W of i. In the next node, you see there are 4 elements. So I will write 4 by 5 here. And what is the variance of child of the right node? You see here, it is 51. Okay. So I write 51. Okay. Now what will be the next step? I will write 60.8 minus and this will be 20. So minus 20 plus 4 by 5 multiplied by 51. So I open the calculator. So this will be my 4 divided by 5 multiplied by 51. So this will be 40.8. Okay. Now I am calculating 40.8 here. So probably guess how much value I should get. Sorry, this should be minus. Because minus into plus will be minus. So here my value is 0. So in short, when I take one element from here and find its variance reduction, Okay, of this split, then I basically get 0. Okay. So this node is done. Now we will do the same step of this node. Okay. We will basically find the variance reduction of this node. After that, we will decide the one whose variance reduction is the highest. We will basically use that split for splitting our decision tree. Okay. Now let's take this one and I will calculate it quickly in front of you. So variance of child 1, do you know what it is? So I will write quickly. There are two elements here. So I will write 1 by 2. Okay. 40 minus 50 whole square. So what will be 100? 42 minus 50 whole square, 64. Okay. So this will be 164 by 2. This is nothing but 82. Okay. 82 is my variance of child 2, child 1. Now what will be the variance of child 2? Here I will write it in a very simple way again. 1 by 3 because there are 3 elements. And this is my first. It will be 4 plus because 52 minus 50 is nothing but 2. 2 square is nothing but 4. Similarly, if I talk, remember how I am using the formula. 60 minus 50 is 10. 10 square is nothing but 100. And here 50 minus 56 is 6. 6 square is 36. So here it is 104, 140. I will open the calculator again here. And we will compute. This is our 140 divided by 3. Okay. So this is our 46.66. Now we will calculate again in a very simple way. We will do the variance reduction here. So variance reduction for this split. For this split. We will basically use this 60.8 minus summation of. What should be the weight here? There are 2 nodes here. Right. There were 5 nodes here. So this will be my 2 by 5 multiplied by 82. Okay. And plus will be. There are 3 nodes here. So 3 by 5 multiplied by. Your total value which has come is 46.66. Now you do the calculation. Obviously, I think that this will come more. If you don't believe, then use the calculator. So this is my 2 divided by 5. Multiplied by 82. 32.8. So its output is coming to you. 32.8. And its output will be. 3 divided by 5. Multiplied by 46.66. So this is your 27.996. Okay. And you add both of them. Plus 32.8. Or minus. 60.8. So you should not get minus here. You should get plus here. Because 60.8 is big. So if you see this variance reduction total. Then this will be 0.304. Okay. Now you see here. Its variance reduction was 0. And its was 0.304. So if I have to choose. Whether from this split should I select or this split. Answer should be that. Wherever your variance reduction is more. Whatever is more of the split. You have to use that split. That means. Instead of this split. You will select this split. Because your variance reduction. For the second split. Is greater than the variance reduction of split. Okay. So in this way. You will determine. By using mean squared error. To which we have given the formula of variance. And from that you will decide. Which split you have to take. Okay. And you will continue like this. The next split will continue like this. The next split will continue like this. And in that way. You can do basically. But. A very important point. Which I. It is very important to tell. If suppose I have such a split. Less than or equal to 2.5. So here. Let's say I have two nodes. Let's say this is my leaf node. One is 40, 42. And one is. Your. 52. And what else was there. In the right side of the node. I saw 52, 60 and 56. 60 and 56. Now any new test data. Comes. With less than 2.5. So what will happen. It will come here. And here. You have specifically two nodes. 40, 42. Let's say this is our leaf node. Let's say. Okay. I am saying this is my leaf node. Let's say after post pruning. Or pre pruning. I got this leaf node. But what should be its output. If I get a new data. Where it is less than 2.5. If it goes to the left. Then what should be the output. Here you are obviously seeing two values. So that's why. What do we do in the case of regression. We have to calculate the average. Let's get the average. Okay. So this is my 82 by 2. So this should be my output. 41. Okay. Whenever you have. Two leaf nodes. Means there are three values. So if we come in this case. So what do we do at the end of the day. In decision tree regressor. Okay. Average output is calculated. Okay. Average output will be here. 50 plus 60 plus 56. Divide by 3. Okay. So this will be my specific output. For any new test data. Okay. So I hope you have understood. You also understand. How we use mean squared error. Recognize a split. According to decision tree regressor. And how. This decision tree splits to the whole leaf node. Okay. Here we use mean squared error. In the use case of classification. We use. Entropy. Gini impurity. And information gain. So I hope you liked this video. You understood the whole thing. If you have come to this video. This was it from my side. Please make sure. You subscribe to the channel. Press the bell notification icon. Now in the next video. I will show you a practical implementation of decision tree regressor. Okay. This was it from my side. Thank you one dot. Bye. Bye."
+}

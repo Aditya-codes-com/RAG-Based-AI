@@ -1,0 +1,250 @@
+{
+    "chunks": [
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 0.0,
+            "end": 26.0,
+            "text": " Hello all, my name is Krishnayak and welcome to Krishnayak Hindi YouTube channel.  So guys, in this video we are going to talk about performance metrics, R-square and adjusted R-square.  We use these performance metrics in linear regression and any regression problem.  So probably if you are solving any regression problem,  then if you want to know whether the model is performing better or not,"
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 26.0,
+            "end": 51.0,
+            "text": " then you can easily find out the model's performance according to these two parameters.  So what are we going to talk about R-square and adjusted R-square in this video?  We will basically understand about it, what is its formula and how model's performance is determined.  If I talk about R-square, then the first one is basically R-square.  So the formula of R-square is very simple."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 51.0,
+            "end": 87.0,
+            "text": " Its formula is nothing but 1 minus sum of square of residual divided by sum of square of total.  So what is this? First of all, we understand what is sum of square residual and sum of square total.  Let's say guys I have a regression problem and I have solved this problem with simple linear regression.  Let's say I have some data points here.  These are specific data points and our main aim in linear regression is to create a best fit line."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 87.0,
+            "end": 122.0,
+            "text": " Now whenever I talk about sum of square residual, then what happens is that we have to find out the differences  from the actual point and the predicted point and we will basically submission all these differences.  So if I talk about how we can write sum of square residual, we will write it with a simple mathematical equation  1 minus summation of i is equal to 1 to n, y of i minus y of i hat whole square.  It is a very simple definition of sum of square residual."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 122.0,
+            "end": 152.0,
+            "text": " After that, what is sum of square total?  Now let's say this is my x and y coordinate and obviously we have to predict y coordinate.  So the points which are coming in this line, we will call it y hat.  So the actual points of y, we will basically calculate an average of it.  So if we calculate the average, then what will happen is that the average will come here."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 153.0,
+            "end": 184.0,
+            "text": " So this average line is basically the average of y.  So the formula of sum of square total will be, if I write it here, then it will be summation of i is equal to 1 to n,  y of i minus y of i dash whole square.  So this line will be y of i dash, which means average of y.  So these two formulas are basically sum of square residual,"
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 184.0,
+            "end": 203.0,
+            "text": " summation of i is equal to 1 to n, y minus y hat whole square,  divided by summation of i is equal to 1 to n, y of i minus y dash whole square,  which is nothing but mean of y.  This y of i dash means mean of y.  It is very simple and I will also remove i from here because we can call it y dash."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 203.0,
+            "end": 227.0,
+            "text": " It will be enough because this is the average of y.  Now always remember guys, if your line, if your best fit line,  which is the best fit line, if it is made very well,  means we have trained a good model and we have made the best fit line very well,  then always remember that the difference of error,"
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 227.0,
+            "end": 247.0,
+            "text": " this difference will obviously be small when compared to the difference between y of i and the average.  Obviously, because this is the mean line,  you have made a line like this in the mean, in the average.  The best fit line will obviously be performing better than this line.  This is the first condition in R squared."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 247.0,
+            "end": 266.0,
+            "text": " If your model performance is very bad, let's say my best fit line is made like this,  let's say my best fit line is made like this, it is made here,  then obviously the error here will be very high with all the other points.  So this means SSRES will be very high.  So if your model performance is better, your model is made very well,"
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 266.0,
+            "end": 285.0,
+            "text": " always remember that this value will be very small when compared to this value.  This value will be big.  If your model is not good, then this value will be very big and this value will be very small.  So if I talk, if you want to see from the point of view of accuracy,  how accurate your model is,"
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 286.0,
+            "end": 314.0,
+            "text": " when I do 1-small number by big number here,  because it will give me a big number only if my model is trained well when compared to the numerator.  So the division of these two will also be small number.  And if I subtract from 1, then it can be approximately equal to 1.  Because I am subtracting it from a smaller number."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 314.0,
+            "end": 334.0,
+            "text": " Let's say that I can get accuracy like this 0.70.  What does it mean? 70% of accuracy.  Let's say that my difference 1-small number is 0.85,  so it means 85% accuracy.  So in this way, it basically defines accuracy for us and defines the model's performance in R squared."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 334.0,
+            "end": 353.0,
+            "text": " Let's say that the division of the upper value and the lower value,  we get somewhere around 0.25.  So what will be my accuracy? 0.75.  So my model is able to give accurate results in 75%.  So this is used a lot in the case of R squared."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 353.0,
+            "end": 372.0,
+            "text": " Always remember that it should not be 100%.  If it is 100%, then we call it overfitting.  So in a generalized model, 80-90% accuracy is a very good thing.  So guys, I hope you have understood R squared.  Now next we are going to see in the performance matrix,"
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 372.0,
+            "end": 392.0,
+            "text": " what is adjusted R squared and we will also understand its importance.  So the second point is adjusted R squared.  Now why is adjusted R squared used?  Why can't we see the performance of the whole model from R squared?  We will discuss that."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 392.0,
+            "end": 409.0,
+            "text": " Let's say we have a dataset.  But it is important guys, you have to understand this.  When you will do practical implementation, you will see this clearly.  But it is very important to understand before that.  Let's say I have a dataset."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 409.0,
+            "end": 433.0,
+            "text": " I have some features in the dataset.  Size of the house, number of bedrooms, and my final output is the price of the house.  Now we have to predict the price of the house with the help of these two features.  So obviously we have seen what happens in R squared.  We get accuracy from R squared."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 433.0,
+            "end": 456.0,
+            "text": " Let's say in this case, I am assuming that we have got accuracy of 76%.  Now let's say I have added another feature.  I have added an important feature like location.  Now you know that location is an important feature and it directly correlates the price of the house.  So definitely the performance of the model will increase."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 456.0,
+            "end": 475.0,
+            "text": " So when the performance of the model increases, then definitely our scenario will be that our R squared becomes 80%.  It means it is increasing.  Why? Because it is an important feature.  So definitely accuracy increased by 4%.  Now this is fine."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 475.0,
+            "end": 495.0,
+            "text": " Let's say I have added another feature which we call gender.  Now gender is such a feature.  Gender means who all live there, how many male and female live there, which gender lives there.  Obviously you know that this feature is not that important.  It will definitely not correlate the price of the house."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 495.0,
+            "end": 524.0,
+            "text": " And by being gender, it does not matter whether a boy or girl lives there or a man or woman or a grandmother or grandfather.  It does not matter whether the price of the house will increase or not.  So what happens in this scenario, obviously when it is not correlated,  then you will be able to see this in R squared when you make the model and when we put all this equation in R squared and see its performance.  So you will be able to see that R squared will still increase but it will increase by a smaller number."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 524.0,
+            "end": 540.0,
+            "text": " Let's say it is 81% even though the feature was not that important.  But understand the problem here.  The problem with R squared is that if my feature is not important, but according to that also,  R squared is increasing due to the formula we are using.  Although it should not have increased."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 540.0,
+            "end": 558.0,
+            "text": " And since we are adding another feature, it means that the model will have to be trained more unnecessarily.  So there should be a mechanism to penalize this.  So we call that penalized mechanism as adjusted R squared.  So what is the formula of adjusted R squared?  I will talk about it now."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 558.0,
+            "end": 586.0,
+            "text": " In adjusted R squared, its formula is 1 minus 1 minus R squared multiplied by n minus 1.  After that n minus p minus 1.  Now when you see this formula, here R, I will talk about all the values.  Here n is our number of data points.  Here is our number of data points."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 586.0,
+            "end": 606.0,
+            "text": " And p is the number of independent features.  Now see, in this equation, it is very important to understand.  This R squared is obviously R squared value.  We will use R squared here.  So R squared is written here."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 606.0,
+            "end": 625.0,
+            "text": " Now let's say that in my initial case, R squared came 76%.  And when I will use the same thing in this formula,  I will use this same formula.  Since we have taken the number of independent features in the denominator.  n minus p minus 1."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 625.0,
+            "end": 639.0,
+            "text": " So the value of p will increase.  Let's say that the value of p was 2 here.  It means I had only two features.  Now see, the adjusted R squared will reduce when compared to R squared.  So let's say that my adjusted R squared is 72%."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 639.0,
+            "end": 655.0,
+            "text": " Why? Because we are doing n minus p minus 1.  We are taking the number of predictors in the denominator.  So when we will take in the denominator, the value will keep decreasing.  So in comparison to R squared, adjusted R squared will decrease.  Let's say that I have made p equal to 3."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 655.0,
+            "end": 672.0,
+            "text": " Now let's say that the feature I have added is gender feature.  And it is not directly correlated with the output feature.  So in this case, let's say that my R squared is 78%.  But the adjusted R squared that will remain,  because in the denominator we are dividing 3, right?"
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 672.0,
+            "end": 694.0,
+            "text": " So you see there, the accuracy of adjusted R squared will keep decreasing.  Instead of becoming 74, it will become 70%.  Now what are we able to do with this thing?  We are able to do a generalized model.  And we are always making sure that if any feature is added in your dataset,"
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 694.0,
+            "end": 709.0,
+            "text": " which is not important,  and because of this feature, the R squared that was increasing,  that adjusted R squared is making sure,  is penalizing it and reducing its error.  So in this way, we will be able to see the performance of a model."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 709.0,
+            "end": 722.0,
+            "text": " Obviously, the model will not be over-fit.  Because whatever additional feature we are bringing here,  we are making sure that we are penalizing it.  And the feature which is not very important,  if let's say this feature was important,"
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 722.0,
+            "end": 739.0,
+            "text": " then our adjusted R squared would have become 74%.  But it is not important here, that's why it is decreasing.  So I hope you got this understanding of R squared and adjusted R squared.  This was it. I will see you all in the next video.  Please make sure that you subscribe the channel."
+        },
+        {
+            "number": "33",
+            "title": "R sqaured And Adjusted R squared Machine Learning In Hindi",
+            "start": 739.0,
+            "end": 740.0,
+            "text": " Bye-bye. Take care."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to Krishnayak Hindi YouTube channel. So guys, in this video we are going to talk about performance metrics, R-square and adjusted R-square. We use these performance metrics in linear regression and any regression problem. So probably if you are solving any regression problem, then if you want to know whether the model is performing better or not, then you can easily find out the model's performance according to these two parameters. So what are we going to talk about R-square and adjusted R-square in this video? We will basically understand about it, what is its formula and how model's performance is determined. If I talk about R-square, then the first one is basically R-square. So the formula of R-square is very simple. Its formula is nothing but 1 minus sum of square of residual divided by sum of square of total. So what is this? First of all, we understand what is sum of square residual and sum of square total. Let's say guys I have a regression problem and I have solved this problem with simple linear regression. Let's say I have some data points here. These are specific data points and our main aim in linear regression is to create a best fit line. Now whenever I talk about sum of square residual, then what happens is that we have to find out the differences from the actual point and the predicted point and we will basically submission all these differences. So if I talk about how we can write sum of square residual, we will write it with a simple mathematical equation 1 minus summation of i is equal to 1 to n, y of i minus y of i hat whole square. It is a very simple definition of sum of square residual. After that, what is sum of square total? Now let's say this is my x and y coordinate and obviously we have to predict y coordinate. So the points which are coming in this line, we will call it y hat. So the actual points of y, we will basically calculate an average of it. So if we calculate the average, then what will happen is that the average will come here. So this average line is basically the average of y. So the formula of sum of square total will be, if I write it here, then it will be summation of i is equal to 1 to n, y of i minus y of i dash whole square. So this line will be y of i dash, which means average of y. So these two formulas are basically sum of square residual, summation of i is equal to 1 to n, y minus y hat whole square, divided by summation of i is equal to 1 to n, y of i minus y dash whole square, which is nothing but mean of y. This y of i dash means mean of y. It is very simple and I will also remove i from here because we can call it y dash. It will be enough because this is the average of y. Now always remember guys, if your line, if your best fit line, which is the best fit line, if it is made very well, means we have trained a good model and we have made the best fit line very well, then always remember that the difference of error, this difference will obviously be small when compared to the difference between y of i and the average. Obviously, because this is the mean line, you have made a line like this in the mean, in the average. The best fit line will obviously be performing better than this line. This is the first condition in R squared. If your model performance is very bad, let's say my best fit line is made like this, let's say my best fit line is made like this, it is made here, then obviously the error here will be very high with all the other points. So this means SSRES will be very high. So if your model performance is better, your model is made very well, always remember that this value will be very small when compared to this value. This value will be big. If your model is not good, then this value will be very big and this value will be very small. So if I talk, if you want to see from the point of view of accuracy, how accurate your model is, when I do 1-small number by big number here, because it will give me a big number only if my model is trained well when compared to the numerator. So the division of these two will also be small number. And if I subtract from 1, then it can be approximately equal to 1. Because I am subtracting it from a smaller number. Let's say that I can get accuracy like this 0.70. What does it mean? 70% of accuracy. Let's say that my difference 1-small number is 0.85, so it means 85% accuracy. So in this way, it basically defines accuracy for us and defines the model's performance in R squared. Let's say that the division of the upper value and the lower value, we get somewhere around 0.25. So what will be my accuracy? 0.75. So my model is able to give accurate results in 75%. So this is used a lot in the case of R squared. Always remember that it should not be 100%. If it is 100%, then we call it overfitting. So in a generalized model, 80-90% accuracy is a very good thing. So guys, I hope you have understood R squared. Now next we are going to see in the performance matrix, what is adjusted R squared and we will also understand its importance. So the second point is adjusted R squared. Now why is adjusted R squared used? Why can't we see the performance of the whole model from R squared? We will discuss that. Let's say we have a dataset. But it is important guys, you have to understand this. When you will do practical implementation, you will see this clearly. But it is very important to understand before that. Let's say I have a dataset. I have some features in the dataset. Size of the house, number of bedrooms, and my final output is the price of the house. Now we have to predict the price of the house with the help of these two features. So obviously we have seen what happens in R squared. We get accuracy from R squared. Let's say in this case, I am assuming that we have got accuracy of 76%. Now let's say I have added another feature. I have added an important feature like location. Now you know that location is an important feature and it directly correlates the price of the house. So definitely the performance of the model will increase. So when the performance of the model increases, then definitely our scenario will be that our R squared becomes 80%. It means it is increasing. Why? Because it is an important feature. So definitely accuracy increased by 4%. Now this is fine. Let's say I have added another feature which we call gender. Now gender is such a feature. Gender means who all live there, how many male and female live there, which gender lives there. Obviously you know that this feature is not that important. It will definitely not correlate the price of the house. And by being gender, it does not matter whether a boy or girl lives there or a man or woman or a grandmother or grandfather. It does not matter whether the price of the house will increase or not. So what happens in this scenario, obviously when it is not correlated, then you will be able to see this in R squared when you make the model and when we put all this equation in R squared and see its performance. So you will be able to see that R squared will still increase but it will increase by a smaller number. Let's say it is 81% even though the feature was not that important. But understand the problem here. The problem with R squared is that if my feature is not important, but according to that also, R squared is increasing due to the formula we are using. Although it should not have increased. And since we are adding another feature, it means that the model will have to be trained more unnecessarily. So there should be a mechanism to penalize this. So we call that penalized mechanism as adjusted R squared. So what is the formula of adjusted R squared? I will talk about it now. In adjusted R squared, its formula is 1 minus 1 minus R squared multiplied by n minus 1. After that n minus p minus 1. Now when you see this formula, here R, I will talk about all the values. Here n is our number of data points. Here is our number of data points. And p is the number of independent features. Now see, in this equation, it is very important to understand. This R squared is obviously R squared value. We will use R squared here. So R squared is written here. Now let's say that in my initial case, R squared came 76%. And when I will use the same thing in this formula, I will use this same formula. Since we have taken the number of independent features in the denominator. n minus p minus 1. So the value of p will increase. Let's say that the value of p was 2 here. It means I had only two features. Now see, the adjusted R squared will reduce when compared to R squared. So let's say that my adjusted R squared is 72%. Why? Because we are doing n minus p minus 1. We are taking the number of predictors in the denominator. So when we will take in the denominator, the value will keep decreasing. So in comparison to R squared, adjusted R squared will decrease. Let's say that I have made p equal to 3. Now let's say that the feature I have added is gender feature. And it is not directly correlated with the output feature. So in this case, let's say that my R squared is 78%. But the adjusted R squared that will remain, because in the denominator we are dividing 3, right? So you see there, the accuracy of adjusted R squared will keep decreasing. Instead of becoming 74, it will become 70%. Now what are we able to do with this thing? We are able to do a generalized model. And we are always making sure that if any feature is added in your dataset, which is not important, and because of this feature, the R squared that was increasing, that adjusted R squared is making sure, is penalizing it and reducing its error. So in this way, we will be able to see the performance of a model. Obviously, the model will not be over-fit. Because whatever additional feature we are bringing here, we are making sure that we are penalizing it. And the feature which is not very important, if let's say this feature was important, then our adjusted R squared would have become 74%. But it is not important here, that's why it is decreasing. So I hope you got this understanding of R squared and adjusted R squared. This was it. I will see you all in the next video. Please make sure that you subscribe the channel. Bye-bye. Take care."
+}

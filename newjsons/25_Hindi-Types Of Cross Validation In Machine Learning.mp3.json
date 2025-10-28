@@ -1,0 +1,586 @@
+{
+    "chunks": [
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 0.0,
+            "end": 24.0,
+            "text": " Hello all, my name is Krishna Iq and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning.  In our previous video, we saw how to perform cross validation with the help of Python.  Now we will focus to understand what are the different types of cross validation.  So this is a very important thing for us to know because there are many best practices."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 24.0,
+            "end": 48.0,
+            "text": " Whenever you do data science or train any machine learning algorithm, you should know all this.  Different types of cross validation can also be a very good interview question for you.  So without wasting any time, let's discuss this topic.  And I would like to say one thing, please make sure that you subscribe the channel.  Press the bell notification icon and watch the video till the end."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 48.0,
+            "end": 65.0,
+            "text": " Because of this, many people have cleared the interview.  And now I am focusing on putting data science videos in Hindi.  And the aim is to put around 500 plus videos this year.  So let's start, I am going to share my screen quickly.  So here you can see the screen."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 65.0,
+            "end": 96.0,
+            "text": " So if I say the main important types of cross validation,  So one is live one out cross validation, hold out cross validation, k-fold cross validation, stratified k-fold cross validation, and time series cross validation.  So I will take an example of each of them and explain to you about each of them.  I will put all the materials in the GitHub, you can definitely see in the description.  So let's go to the first one, LOOCV."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 96.0,
+            "end": 114.0,
+            "text": " So we will see the first one, LOOCV.  Its fill form is live one out cross validation.  What does this mean?  See, the first thing is when we have a data set,  You know that this data set has two types of division."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 114.0,
+            "end": 128.0,
+            "text": " One is train and one is test.  So here I write train and one is test.  We usually use training data to train the model.  Test data is only for prediction.  And why do these two separate in the initial stage?"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 128.0,
+            "end": 147.0,
+            "text": " There is an important concept which we call data leakage.  The model should not know any information about the test data.  Now, all these validations I am going to do in cross validation,  I will do it specifically using train data.  And why do you use cross validation specifically?"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 147.0,
+            "end": 170.0,
+            "text": " Because you have to do hyper parameter tuning.  So this is a super important point.  Please remember this.  Now, when I split this training data further into train data and validation data.  So here are two parts, train data and validation data."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 170.0,
+            "end": 188.0,
+            "text": " I will split it into these two.  Now when I am splitting here,  The first thing is leave one out of cross validation.  What does this mean?  Let's say I have a data set of 1300 records."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 188.0,
+            "end": 210.0,
+            "text": " Initially, I have divided 1300 records into 1000 records and 300 records here.  Now I am not going to touch these 300 records.  I will use it only for prediction.  Now I will create train and validation data in these 1000 records.  Now leave one out cross validation means,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 210.0,
+            "end": 229.0,
+            "text": " We will create multiple experiments.  Now let's say I have 1000 records.  Leave one out, always remember what is leave one out.  Leave one out means,  In the first experiment, when I am training my model,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 229.0,
+            "end": 245.0,
+            "text": " My first record will always be my validation data.  And the remaining records,  The first record means,  I am saying that one record in this training data set.  Because in the training data set, there are 1000 records."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 245.0,
+            "end": 261.0,
+            "text": " And from that, I will put one data in validation and the remaining data in train.  So this is my specifically train.  And this will be my first experiment.  So here I will put cross validation equal to 1.  Now what will I do in cross validation 2?"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 261.0,
+            "end": 279.0,
+            "text": " Now I will put my next record in validation data.  So this is my validation data and this is my train data.  By doing this, whenever I am training a model,  I am going to take out one record.  And the remaining training data,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 279.0,
+            "end": 294.0,
+            "text": " I will use it like training data.  And the data that I am taking out in every experiment,  We will call it validation data.  Now to perform all these experiments,  It completely depends on the number of records here."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 294.0,
+            "end": 310.0,
+            "text": " If you have 1000 records,  To cover all these records,  I will have to do 1000 experiments.  So here you can definitely see a disadvantage that,  This is a very time consuming task."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 310.0,
+            "end": 323.0,
+            "text": " And apart from that,  The second problem, the second major disadvantage,  The second major disadvantage is that,  It will always over fit.  Because you are making only one validation data,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 323.0,
+            "end": 337.0,
+            "text": " And making the rest of the training.  So it will always over fit more than 95% of the time.  Over fitting means low bias.  Low bias and high variance.  So this is the scenario."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 337.0,
+            "end": 348.0,
+            "text": " Earlier we used to use, now we don't use.  You also don't use it.  But I have to show what types are there.  So it is always good if you know all this.  Now the second thing,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 348.0,
+            "end": 366.0,
+            "text": " The second type that we have here,  That is holdout cross validation.  Now what do we do in holdout cross validation?  Holdout cross validation.  Now what specifically will we do in holdout cross validation?"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 366.0,
+            "end": 375.0,
+            "text": " And what will we actually focus on?  Let's see that.  Now in holdout cross validation,  Let's say I have taken this training data.  I will take it from here."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 375.0,
+            "end": 385.0,
+            "text": " I will not say that I am going to split train and test paper.  First we always split this.  Let's say I have taken this train data.  And in train data,  What will I do?"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 385.0,
+            "end": 400.0,
+            "text": " Let's say this is my 1000 records.  This total count is my 1000 records.  I will specifically split this into two things.  One is my training part.  One is my training part."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 400.0,
+            "end": 414.0,
+            "text": " And one is my validation part.  And the second part is specifically my validation part.  And usually the ratio that we can use,  That is 70% 30%.  This means 70% will go to my training."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 414.0,
+            "end": 430.0,
+            "text": " 30% will go to validation.  So in this case, what am I going to do?  I am going to put holdout.  Holdout means I am always going to put a small percentage of records in validation and training.  And always remember that the records we are going to put in training,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 430.0,
+            "end": 444.0,
+            "text": " It will always be greater than validation data set.  It will always be greater.  So you must have understood very clearly what I am trying to explain here.  Now let's get into other things.  Now here is our training and validation."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 444.0,
+            "end": 457.0,
+            "text": " And always remember that training will always be greater than validation.  Here when we split this,  We specifically take it in random state.  Now this random state value,  According to the other random states,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 457.0,
+            "end": 470.0,
+            "text": " The records that have to go to training and validation,  What can happen?  It can be selected randomly.  So always assume that let's say I did training and validation from a random state.  I trained my model."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 470.0,
+            "end": 489.0,
+            "text": " Let's say I have 87% accuracy.  If I select random state again and split this training and validation data again,  And probably do it with another random state,  My accuracy can increase or decrease.  So these types of scenarios will come from holdout cross validation."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 489.0,
+            "end": 508.0,
+            "text": " Because here you are seeing that I have split it here.  And I am making training and validation data from random state values.  There is a major disadvantage.  It will probably not be able to work well with imbalanced data.  With an imbalanced data set."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 508.0,
+            "end": 523.0,
+            "text": " Just imagine that if you have an imbalanced data set,  And you are making training and validation data by mistake.  And the whole class of your second category,  Where a specific category has existed many times,  If it comes in validation only,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 523.0,
+            "end": 540.0,
+            "text": " Then also your model will be able to overfit.  Or in such a case, underfitting can also come.  Because it has the output of the same type of categories.  So this is the second type of holdout cross validation.  Many people use this to split with such a percentage."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 540.0,
+            "end": 552.0,
+            "text": " So this is your second type.  Now coming to the third type.  The third type is called K-fold cross validation.  It is an amazing way.  Which I have told in the old classes also."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 552.0,
+            "end": 564.0,
+            "text": " K-fold cross validation.  Here you will initialize a specific value K.  Let's say your K value is 10.  K value is 10.  Now what I will do is,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 564.0,
+            "end": 582.0,
+            "text": " I will not even touch the test data from the training data.  Test data is used only to predict the model.  And later on, we will consider test data as a new data.  So the first split is training and test.  After that, we split validation from train."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 582.0,
+            "end": 596.0,
+            "text": " Now let's say that I have train data here.  I have 1000 records.  Now my K value is 10.  So if I divide 1000 by 10,  then my K value will be 100."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 596.0,
+            "end": 611.0,
+            "text": " If I am taking K equal to 10.  Now what is K equal to 10?  We will call this specifically as experiments.  That basically means we are going to perform 10 different kinds of experiments.  Now what will happen in the first experiment?"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 611.0,
+            "end": 621.0,
+            "text": " Let's say.  What will happen in the first experiment?  Here you can see when CV is equal to 1.  CV means cross validation is equal to 1.  The first experiment."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 621.0,
+            "end": 638.0,
+            "text": " The 100 records of the starting will become validation data.  Validation data.  And the remaining 900 records will become train data.  Training data.  Now when the model will be trained,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 638.0,
+            "end": 651.0,
+            "text": " then obviously you will get an accuracy.  So let's say that my accuracy is 1.  What I will do by doing this?  I will go to the next cross validation 2.  And here I will make the second cross validation like this."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 651.0,
+            "end": 668.0,
+            "text": " And my next 100 records.  By doing this, I will iterate till the end.  And make sure that I make every data set a validation data set and test it.  By doing this, I will have to complete 10 experiments.  When I will complete 10 experiments,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 668.0,
+            "end": 677.0,
+            "text": " then my validation data will be made here.  And all these accuracy.  Accuracy 2.  Accuracy 3.  Accuracy 4."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 677.0,
+            "end": 696.0,
+            "text": " I will finally average out all these accuracy.  Accuracy K.  So I will find out the average accuracy of all these accuracy.  And this will be my final output of the model.  So usually in the real world scenario,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 696.0,
+            "end": 707.0,
+            "text": " we definitely follow this strategy a lot.  Why do we follow this?  Because you will not be able to say the exact accuracy.  As much as you have a data set.  And this is a good way."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 707.0,
+            "end": 723.0,
+            "text": " Now when I do the average accuracy in this,  then I will say that whenever you talk to someone in the data science industry,  you will say that I have done K fold cross validation.  I am getting an average accuracy of 87%.  Maximum accuracy in this whole experiment,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 723.0,
+            "end": 738.0,
+            "text": " let's say that 97% is coming.  And minimum accuracy is actually coming to 82%.  If you say all this information,  then they will see how much accuracy of variation you are getting.  And this is the way to communicate."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 738.0,
+            "end": 752.0,
+            "text": " And always remember that here you use validation and training data.  Split like this, single by single, one by one.  So what will happen through this?  You can do this by using all the data separately,  training separately, validation separately."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 752.0,
+            "end": 770.0,
+            "text": " But there is a major disadvantage in this.  Still if I talk,  Number one, this will not work for an imbalanced data set.  It will not work for an imbalanced data set.  This is super important guys."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 770.0,
+            "end": 782.0,
+            "text": " You always have to remember this.  That it will not work with an imbalanced data set.  Do anything, it will not work.  Because with an imbalanced data set,  let's say that in validation data only,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 782.0,
+            "end": 794.0,
+            "text": " your most major categories have come.  Only one type of category has come.  Let's say that out of my 1000 records,  900 records are of class A and 100 records are of class B.  These are the two outputs."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 794.0,
+            "end": 813.0,
+            "text": " Now let's say that all the records of class B have come in this 100 record.  Or if 90% of the validation data comes here from 100 records,  then the remaining will be 10 only.  So in this way, you will not be able to apply K fold cross validation  if you have an imbalanced data set."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 813.0,
+            "end": 823.0,
+            "text": " You can find out different ways to fix imbalance.  After that you can definitely apply.  Okay.  So I hope you understood this.  But it is very simple to implement."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 823.0,
+            "end": 833.0,
+            "text": " I will tell you in the coming video,  I will implement it with Python and tell you  what is its practical implementation.  Now let's go to the next one.  Because it has a disadvantage."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 833.0,
+            "end": 850.0,
+            "text": " We will see our fourth type of imbalance data set.  Which we call stratified K fold cross validation.  So this is my fourth type.  So I will write this as stratified K fold cross validation.  This is a super important technique."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 850.0,
+            "end": 876.0,
+            "text": " It will work almost like K fold cross validation.  But always remember that when train and validation data will be made,  it will make sure that there is an equal proportion in the validation data.  More approximately equal proportion will always be of all the categories.  All the categories of the output."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 876.0,
+            "end": 884.0,
+            "text": " Okay.  Of output.  Now what I am trying to explain.  Let's say I take this example.  You have a total of 900."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 884.0,
+            "end": 891.0,
+            "text": " Yes.  100.  Like this is in class A and this is in class B.  This is my output.  So when I am taking this 100,"
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 891.0,
+            "end": 906.0,
+            "text": " So in test data, you will see this.  Equal proportion of a category.  Always understand that you can take 900 as 50 here.  Or from 900, you can take 50 category of A.  And from this, you can take category of 50."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 906.0,
+            "end": 918.0,
+            "text": " Okay.  So it is almost equal.  So in validation data, I will be able to perform it well with models.  And I will also be able to validate.  There can also be a scenario that we take 70 of category A."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 918.0,
+            "end": 931.0,
+            "text": " And take 30 of category B.  We will not say that it is completely imbalanced.  If I say 75, 25.  75 is A and 25 is B.  Then a little proportion of imbalancedness is seen."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 931.0,
+            "end": 942.0,
+            "text": " But around that, if I say 60, 40.  This will also not be considered imbalanced.  So this in validation and training.  Will show you by taking equal proportion.  Okay."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 942.0,
+            "end": 954.0,
+            "text": " And obviously if your dataset is completely imbalanced.  Then it is very difficult.  Even with the help of stratified k fold cross validation.  So you have to make it in equal proportion.  So this is a very important thing."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 954.0,
+            "end": 962.0,
+            "text": " But always remember.  When you are using stratified.  Some records can be repeated.  Okay.  Some records can be repeated."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 962.0,
+            "end": 972.0,
+            "text": " But this will work with imbalanced dataset.  Up to some extent.  I am saying again.  Up to some extent.  Okay."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 972.0,
+            "end": 982.0,
+            "text": " If you have completely imbalanced.  Then it is difficult.  But you can definitely create validation in this way.  But always remember validation.  It is used for hyper parameter tuning."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 982.0,
+            "end": 991.0,
+            "text": " Right.  Hyper parameter is used for tuning.  So according to that we get accuracy.  And we can basically do.  The last type that we talk about."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 991.0,
+            "end": 1004.0,
+            "text": " Time series cross validation.  This is super important guys.  Time series cross validation.  This is super super important.  This technique which we will say."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1004.0,
+            "end": 1013.0,
+            "text": " Time series cross validation.  Here time series is a very important factor.  See the data of time series.  It is according to days.  Let's say I launched a product."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1013.0,
+            "end": 1022.0,
+            "text": " Okay.  And initially my product.  The feedback was very good.  But as we go with time.  I brought some changes in the product."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1022.0,
+            "end": 1029.0,
+            "text": " After that the feedback got a little bad.  Right.  So when the time series is split.  It will be very difficult to split.  Okay."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1029.0,
+            "end": 1036.0,
+            "text": " Let's say I have.  3 days of data for now.  This is day 1.  This is day 2.  Day 3."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1036.0,
+            "end": 1042.0,
+            "text": " Day 4.  Let's say.  Now how will I split these two.  What can I do?  I can put training on day 1, day 2, day 3."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1042.0,
+            "end": 1054.0,
+            "text": " And I will put validation on this.  When I will get more data later.  So what will I do specifically.  Day 1, day 2, day 3, day 4, day 5, day 6, day 7, day 8.  Let's say that this much has come."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1054.0,
+            "end": 1061.0,
+            "text": " What can I do with this again.  This specific part.  I can put in training.  And the next part.  Which I can put in the test."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1061.0,
+            "end": 1070.0,
+            "text": " You can't pick up any data randomly like this.  In the case of time series.  In the case of this time series.  You will have to split sequentially.  Based on time."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1070.0,
+            "end": 1079.0,
+            "text": " Based on time.  So whenever.  Whatever new recent information is there.  You put it in validation.  And the old data."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1079.0,
+            "end": 1087.0,
+            "text": " You put it specifically in training.  So this is the concept.  Basically time series cross validation.  So we.  We will see a lot of examples later."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1087.0,
+            "end": 1096.0,
+            "text": " Like time series forecasting.  All this is there.  When we do cross validation in it.  We will only pick up the data ahead.  And according to the data ahead."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1096.0,
+            "end": 1103.0,
+            "text": " We will basically validate.  We will do hyper parameter tuning.  Okay.  So this is all the types.  Very important types."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1103.0,
+            "end": 1112.0,
+            "text": " Which a lot of people use in industries.  This is the most important.  You probably always remember this.  Whenever you implement.  Whenever you get a chance."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1112.0,
+            "end": 1121.0,
+            "text": " You will definitely implement this thing.  So I hope you liked this video.  Please make sure.  Subscribe to the channel.  Share with all your friends."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1121.0,
+            "end": 1129.0,
+            "text": " And I will come more.  In the next video we will see.  How do they do practical implementation of all these things.  Okay.  This was it from my side."
+        },
+        {
+            "number": "25",
+            "title": "Hindi-Types Of Cross Validation In Machine Learning",
+            "start": 1129.0,
+            "end": 1133.0,
+            "text": " I will see you all in the next video.  Have a great day.  Thank you one dot.  Bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishna Iq and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning. In our previous video, we saw how to perform cross validation with the help of Python. Now we will focus to understand what are the different types of cross validation. So this is a very important thing for us to know because there are many best practices. Whenever you do data science or train any machine learning algorithm, you should know all this. Different types of cross validation can also be a very good interview question for you. So without wasting any time, let's discuss this topic. And I would like to say one thing, please make sure that you subscribe the channel. Press the bell notification icon and watch the video till the end. Because of this, many people have cleared the interview. And now I am focusing on putting data science videos in Hindi. And the aim is to put around 500 plus videos this year. So let's start, I am going to share my screen quickly. So here you can see the screen. So if I say the main important types of cross validation, So one is live one out cross validation, hold out cross validation, k-fold cross validation, stratified k-fold cross validation, and time series cross validation. So I will take an example of each of them and explain to you about each of them. I will put all the materials in the GitHub, you can definitely see in the description. So let's go to the first one, LOOCV. So we will see the first one, LOOCV. Its fill form is live one out cross validation. What does this mean? See, the first thing is when we have a data set, You know that this data set has two types of division. One is train and one is test. So here I write train and one is test. We usually use training data to train the model. Test data is only for prediction. And why do these two separate in the initial stage? There is an important concept which we call data leakage. The model should not know any information about the test data. Now, all these validations I am going to do in cross validation, I will do it specifically using train data. And why do you use cross validation specifically? Because you have to do hyper parameter tuning. So this is a super important point. Please remember this. Now, when I split this training data further into train data and validation data. So here are two parts, train data and validation data. I will split it into these two. Now when I am splitting here, The first thing is leave one out of cross validation. What does this mean? Let's say I have a data set of 1300 records. Initially, I have divided 1300 records into 1000 records and 300 records here. Now I am not going to touch these 300 records. I will use it only for prediction. Now I will create train and validation data in these 1000 records. Now leave one out cross validation means, We will create multiple experiments. Now let's say I have 1000 records. Leave one out, always remember what is leave one out. Leave one out means, In the first experiment, when I am training my model, My first record will always be my validation data. And the remaining records, The first record means, I am saying that one record in this training data set. Because in the training data set, there are 1000 records. And from that, I will put one data in validation and the remaining data in train. So this is my specifically train. And this will be my first experiment. So here I will put cross validation equal to 1. Now what will I do in cross validation 2? Now I will put my next record in validation data. So this is my validation data and this is my train data. By doing this, whenever I am training a model, I am going to take out one record. And the remaining training data, I will use it like training data. And the data that I am taking out in every experiment, We will call it validation data. Now to perform all these experiments, It completely depends on the number of records here. If you have 1000 records, To cover all these records, I will have to do 1000 experiments. So here you can definitely see a disadvantage that, This is a very time consuming task. And apart from that, The second problem, the second major disadvantage, The second major disadvantage is that, It will always over fit. Because you are making only one validation data, And making the rest of the training. So it will always over fit more than 95% of the time. Over fitting means low bias. Low bias and high variance. So this is the scenario. Earlier we used to use, now we don't use. You also don't use it. But I have to show what types are there. So it is always good if you know all this. Now the second thing, The second type that we have here, That is holdout cross validation. Now what do we do in holdout cross validation? Holdout cross validation. Now what specifically will we do in holdout cross validation? And what will we actually focus on? Let's see that. Now in holdout cross validation, Let's say I have taken this training data. I will take it from here. I will not say that I am going to split train and test paper. First we always split this. Let's say I have taken this train data. And in train data, What will I do? Let's say this is my 1000 records. This total count is my 1000 records. I will specifically split this into two things. One is my training part. One is my training part. And one is my validation part. And the second part is specifically my validation part. And usually the ratio that we can use, That is 70% 30%. This means 70% will go to my training. 30% will go to validation. So in this case, what am I going to do? I am going to put holdout. Holdout means I am always going to put a small percentage of records in validation and training. And always remember that the records we are going to put in training, It will always be greater than validation data set. It will always be greater. So you must have understood very clearly what I am trying to explain here. Now let's get into other things. Now here is our training and validation. And always remember that training will always be greater than validation. Here when we split this, We specifically take it in random state. Now this random state value, According to the other random states, The records that have to go to training and validation, What can happen? It can be selected randomly. So always assume that let's say I did training and validation from a random state. I trained my model. Let's say I have 87% accuracy. If I select random state again and split this training and validation data again, And probably do it with another random state, My accuracy can increase or decrease. So these types of scenarios will come from holdout cross validation. Because here you are seeing that I have split it here. And I am making training and validation data from random state values. There is a major disadvantage. It will probably not be able to work well with imbalanced data. With an imbalanced data set. Just imagine that if you have an imbalanced data set, And you are making training and validation data by mistake. And the whole class of your second category, Where a specific category has existed many times, If it comes in validation only, Then also your model will be able to overfit. Or in such a case, underfitting can also come. Because it has the output of the same type of categories. So this is the second type of holdout cross validation. Many people use this to split with such a percentage. So this is your second type. Now coming to the third type. The third type is called K-fold cross validation. It is an amazing way. Which I have told in the old classes also. K-fold cross validation. Here you will initialize a specific value K. Let's say your K value is 10. K value is 10. Now what I will do is, I will not even touch the test data from the training data. Test data is used only to predict the model. And later on, we will consider test data as a new data. So the first split is training and test. After that, we split validation from train. Now let's say that I have train data here. I have 1000 records. Now my K value is 10. So if I divide 1000 by 10, then my K value will be 100. If I am taking K equal to 10. Now what is K equal to 10? We will call this specifically as experiments. That basically means we are going to perform 10 different kinds of experiments. Now what will happen in the first experiment? Let's say. What will happen in the first experiment? Here you can see when CV is equal to 1. CV means cross validation is equal to 1. The first experiment. The 100 records of the starting will become validation data. Validation data. And the remaining 900 records will become train data. Training data. Now when the model will be trained, then obviously you will get an accuracy. So let's say that my accuracy is 1. What I will do by doing this? I will go to the next cross validation 2. And here I will make the second cross validation like this. And my next 100 records. By doing this, I will iterate till the end. And make sure that I make every data set a validation data set and test it. By doing this, I will have to complete 10 experiments. When I will complete 10 experiments, then my validation data will be made here. And all these accuracy. Accuracy 2. Accuracy 3. Accuracy 4. I will finally average out all these accuracy. Accuracy K. So I will find out the average accuracy of all these accuracy. And this will be my final output of the model. So usually in the real world scenario, we definitely follow this strategy a lot. Why do we follow this? Because you will not be able to say the exact accuracy. As much as you have a data set. And this is a good way. Now when I do the average accuracy in this, then I will say that whenever you talk to someone in the data science industry, you will say that I have done K fold cross validation. I am getting an average accuracy of 87%. Maximum accuracy in this whole experiment, let's say that 97% is coming. And minimum accuracy is actually coming to 82%. If you say all this information, then they will see how much accuracy of variation you are getting. And this is the way to communicate. And always remember that here you use validation and training data. Split like this, single by single, one by one. So what will happen through this? You can do this by using all the data separately, training separately, validation separately. But there is a major disadvantage in this. Still if I talk, Number one, this will not work for an imbalanced data set. It will not work for an imbalanced data set. This is super important guys. You always have to remember this. That it will not work with an imbalanced data set. Do anything, it will not work. Because with an imbalanced data set, let's say that in validation data only, your most major categories have come. Only one type of category has come. Let's say that out of my 1000 records, 900 records are of class A and 100 records are of class B. These are the two outputs. Now let's say that all the records of class B have come in this 100 record. Or if 90% of the validation data comes here from 100 records, then the remaining will be 10 only. So in this way, you will not be able to apply K fold cross validation if you have an imbalanced data set. You can find out different ways to fix imbalance. After that you can definitely apply. Okay. So I hope you understood this. But it is very simple to implement. I will tell you in the coming video, I will implement it with Python and tell you what is its practical implementation. Now let's go to the next one. Because it has a disadvantage. We will see our fourth type of imbalance data set. Which we call stratified K fold cross validation. So this is my fourth type. So I will write this as stratified K fold cross validation. This is a super important technique. It will work almost like K fold cross validation. But always remember that when train and validation data will be made, it will make sure that there is an equal proportion in the validation data. More approximately equal proportion will always be of all the categories. All the categories of the output. Okay. Of output. Now what I am trying to explain. Let's say I take this example. You have a total of 900. Yes. 100. Like this is in class A and this is in class B. This is my output. So when I am taking this 100, So in test data, you will see this. Equal proportion of a category. Always understand that you can take 900 as 50 here. Or from 900, you can take 50 category of A. And from this, you can take category of 50. Okay. So it is almost equal. So in validation data, I will be able to perform it well with models. And I will also be able to validate. There can also be a scenario that we take 70 of category A. And take 30 of category B. We will not say that it is completely imbalanced. If I say 75, 25. 75 is A and 25 is B. Then a little proportion of imbalancedness is seen. But around that, if I say 60, 40. This will also not be considered imbalanced. So this in validation and training. Will show you by taking equal proportion. Okay. And obviously if your dataset is completely imbalanced. Then it is very difficult. Even with the help of stratified k fold cross validation. So you have to make it in equal proportion. So this is a very important thing. But always remember. When you are using stratified. Some records can be repeated. Okay. Some records can be repeated. But this will work with imbalanced dataset. Up to some extent. I am saying again. Up to some extent. Okay. If you have completely imbalanced. Then it is difficult. But you can definitely create validation in this way. But always remember validation. It is used for hyper parameter tuning. Right. Hyper parameter is used for tuning. So according to that we get accuracy. And we can basically do. The last type that we talk about. Time series cross validation. This is super important guys. Time series cross validation. This is super super important. This technique which we will say. Time series cross validation. Here time series is a very important factor. See the data of time series. It is according to days. Let's say I launched a product. Okay. And initially my product. The feedback was very good. But as we go with time. I brought some changes in the product. After that the feedback got a little bad. Right. So when the time series is split. It will be very difficult to split. Okay. Let's say I have. 3 days of data for now. This is day 1. This is day 2. Day 3. Day 4. Let's say. Now how will I split these two. What can I do? I can put training on day 1, day 2, day 3. And I will put validation on this. When I will get more data later. So what will I do specifically. Day 1, day 2, day 3, day 4, day 5, day 6, day 7, day 8. Let's say that this much has come. What can I do with this again. This specific part. I can put in training. And the next part. Which I can put in the test. You can't pick up any data randomly like this. In the case of time series. In the case of this time series. You will have to split sequentially. Based on time. Based on time. So whenever. Whatever new recent information is there. You put it in validation. And the old data. You put it specifically in training. So this is the concept. Basically time series cross validation. So we. We will see a lot of examples later. Like time series forecasting. All this is there. When we do cross validation in it. We will only pick up the data ahead. And according to the data ahead. We will basically validate. We will do hyper parameter tuning. Okay. So this is all the types. Very important types. Which a lot of people use in industries. This is the most important. You probably always remember this. Whenever you implement. Whenever you get a chance. You will definitely implement this thing. So I hope you liked this video. Please make sure. Subscribe to the channel. Share with all your friends. And I will come more. In the next video we will see. How do they do practical implementation of all these things. Okay. This was it from my side. I will see you all in the next video. Have a great day. Thank you one dot. Bye."
+}

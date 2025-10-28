@@ -1,0 +1,789 @@
+{
+    "chunks": [
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 0.0,
+            "end": 31.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning and in today's video we will discuss about performance metrics.  Now you have read so many machine learning algorithms like linear regression, logistic regression.  If I talk about logistic regression, it solves a specific binary classification problem statement.  Now let's say you have a dataset, you have applied logistic regression, you have got a model according to good performance."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 31.0,
+            "end": 57.0,
+            "text": " Now to verify that model, how can you apply performance metrics in it?  So we will cover all that in this video.  So please make sure that you subscribe the channel, press the bell notification icon and watch the video till the end.  So that you can understand many things.  So what all we will cover in today's agenda?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 57.0,
+            "end": 81.0,
+            "text": " We will cover what is confusion matrix, why we use it, how accuracy is calculated, why precision is used, why recall is used and why F beta score is used.  We will discuss all these topics.  Now I am showing you the dataset on the right side.  So here I have this feature x1 and x2.  And this is my output feature and this is my predicted feature."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 81.0,
+            "end": 108.0,
+            "text": " Let's say I have made a model and model has predicted this feature based on this input.  Now the real output is denoted by y, y hat means predicted.  This is my predicted value.  Now let's see how confusion matrix is calculated in this.  Now whenever I talk about confusion matrix, it is a 2x2 matrix."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 108.0,
+            "end": 132.0,
+            "text": " Like this, 2x2 matrix.  Now in this 2x2, you write 1,0 above and here you write 1,0.  Whenever I am talking about 1,0, I am talking about my actual value.  Actual means y.  And whatever values are there on this side, I will consider them as predicted values."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 132.0,
+            "end": 157.0,
+            "text": " Now you see how I make confusion matrix.  Now you can see that this is my actual and this is my predicted.  Now when there was 0 in actual, my model has predicted 1.  Means according to this input data, my output was 0 but model has predicted 1.  Now whenever such a scenario will happen, then where will I increase this count."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 157.0,
+            "end": 172.0,
+            "text": " Because I have got one such scenario, then where will I increase.  So you see when there is 0 in actual, then your predicted is 1.  So you are basically talking about this cell.  So I increment such a count here.  Now let's move to the next row."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 172.0,
+            "end": 184.0,
+            "text": " Here you see 1,1.  1,1 means when actual was 1, my model has also predicted 1.  Means this is correct prediction.  This is wrong prediction.  So where is this 1,1 scenario?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 184.0,
+            "end": 196.0,
+            "text": " When actual is 1 here, then here is 1.  So I increase it here.  Similarly, I see 0,0.  So 0 and 0 indicates on this number, in this block.  So I increase its count to 1."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 196.0,
+            "end": 206.0,
+            "text": " Now again 1,1 has come.  Now where is 1,1?  It considers this block only.  So I increase its count here.  So I write 2 instead of 1."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 206.0,
+            "end": 215.0,
+            "text": " So this is also done.  Again 1,1 is there.  Now I write 3 instead of 2.  Because here the increase is happening.  We have got such a scenario."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 215.0,
+            "end": 226.0,
+            "text": " So I will keep counting there.  After that, you can see here 0,1.  When is the scenario of 0,1?  When there is 0 in actual and 1 in predicted.  So this row will consider."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 226.0,
+            "end": 238.0,
+            "text": " So I rub this and write 2 here.  And finally I get 1,0.  What is 1,0?  1 in actual and 0 in predicted.  So here I didn't have any value."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 238.0,
+            "end": 250.0,
+            "text": " So I got 1 from this.  Now we call this confusion matrix.  We call this confusion matrix.  That your model is basically determining.  And which are the correct scenarios?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 250.0,
+            "end": 258.0,
+            "text": " This is the correct scenario.  This is the correct scenario.  This means when your actual output is 1,  Then your predicted output is also 1.  So this is true."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 258.0,
+            "end": 266.0,
+            "text": " If your actual output is 0,  Then your predicted output is also true.  And this is also true.  Rest all are false.  Means wrong prediction has happened."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 266.0,
+            "end": 274.0,
+            "text": " Okay.  So this is my confusion matrix.  But we can also write this confusion matrix  With different terminology.  Now you will see this."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 274.0,
+            "end": 285.0,
+            "text": " This is a very important thing.  So I will go here and basically what I will do?  Here I will make confusion matrix again.  And here I have told you what is there.  Okay."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 285.0,
+            "end": 297.0,
+            "text": " Here is 1,0.  And this will be my actual value.  And this will be my predicted value.  Okay.  And what is the value here?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 297.0,
+            "end": 305.0,
+            "text": " 1,0.  Okay.  Now whenever 1 and 1 are there,  We call that cell true positive.  Okay."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 305.0,
+            "end": 315.0,
+            "text": " Very simple.  See guys.  I will show you by writing it very well here.  Whenever my 1 and 1 are there,  This means this is correct prediction."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 315.0,
+            "end": 326.0,
+            "text": " So we will call this true positive.  And whenever 0 and 0 are there,  We will call this true negative.  Okay.  And whenever 1 is there in predicted here and 1 is there here,"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 326.0,
+            "end": 334.0,
+            "text": " We call this false negative.  And we call this false positive.  Okay.  So remember these terminologies.  Whenever 1 and 1 are there,"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 334.0,
+            "end": 342.0,
+            "text": " Then true positive.  Whenever 0 and 0 are there,  Then true negative.  Otherwise false negative and false positive.  Now what is the most accurate result among these?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 342.0,
+            "end": 355.0,
+            "text": " If I combine both of these,  Then I get this accurate result.  If I combine TP and TN,  This is my accurate result.  If I want to find accuracy,"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 355.0,
+            "end": 369.0,
+            "text": " Then what will I do?  ** Coughing **  So if I want to find accuracy,  Then I will write the formula here.  Accuracy is equal to"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 369.0,
+            "end": 385.0,
+            "text": " TP plus TN divided by  TP plus FP plus FN plus TN.  Okay.  So this is my formula.  Now my TP plus TN is 3 plus 1"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 385.0,
+            "end": 405.0,
+            "text": " Divided by 3 plus 2 plus 1 plus 1.  So here it is 3 plus 1 divided by 3 plus 2 plus 1 plus 1.  So if I calculate this,  It will be 4 by 7 which is nothing but 57%.  So 50% and 7% is my accuracy of this model."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 405.0,
+            "end": 414.0,
+            "text": " Which we have calculated of this model.  It is very simple.  I hope you have understood.  Okay.  So how is this calculated?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 414.0,
+            "end": 422.0,
+            "text": " We have covered this confusion matrix.  We have calculated the accuracy.  And I have also told that  Your accurate result is  True positive plus true negative"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 422.0,
+            "end": 431.0,
+            "text": " True positive plus true negative  Divided by TP plus FP plus FN plus TN.  So you will get accuracy from this.  Okay.  Now a very important thing."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 431.0,
+            "end": 441.0,
+            "text": " We have covered these two topics.  Now we will cover precision recall F beta score.  Now always remember guys.  Let's say I have a data set.  A binary data set."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 441.0,
+            "end": 452.0,
+            "text": " The number of zeros are 900.  And number of ones are 100.  And let's say my total data points are 1000.  Okay.  My total data points are 1000."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 452.0,
+            "end": 463.0,
+            "text": " The number of zeros are 900.  And number of ones are 100.  So in this kind of data set  Where my output differs so much.  We will call it an imbalanced data set."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 463.0,
+            "end": 472.0,
+            "text": " Now always remember.  In an imbalanced data set.  We cannot apply accuracy directly.  Okay.  Because if you understand my model is one."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 472.0,
+            "end": 478.0,
+            "text": " Which gives only 0 output.  Okay.  With respect to this data set.  Okay.  And I can also say this."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 478.0,
+            "end": 485.0,
+            "text": " This can also be my trained data.  Right.  What do we do with trained data?  We also make validation data.  And make it predict."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 485.0,
+            "end": 492.0,
+            "text": " Right.  By training and testing the model.  Now whenever my imbalanced data set is there.  Okay.  In this scenario."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 492.0,
+            "end": 504.0,
+            "text": " If I say this model.  You put 0 output.  So by default 90% accuracy will come like this.  So that's why we don't use this accuracy parameter.  In an imbalanced data set."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 504.0,
+            "end": 520.0,
+            "text": " And usually many data sets are also imbalanced.  So what can we do for that?  So guys I hope you understood this thing about an imbalanced data set.  Now in an imbalanced data set.  Obviously we have seen that we cannot take accuracy."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 520.0,
+            "end": 530.0,
+            "text": " So to actually prevent this.  We will take another performance matrix.  And we will call this performance matrix.  First thing I will write here.  First one."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 530.0,
+            "end": 539.0,
+            "text": " About which we will discuss.  We call it precision.  Okay.  So this is very important.  Because whenever you have an imbalanced data set."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 539.0,
+            "end": 550.0,
+            "text": " So you cannot use accuracy directly.  So here I specifically write precision.  Now this precision.  One thing is done.  After that recall is done."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 550.0,
+            "end": 562.0,
+            "text": " Now we try to understand both these things.  But before that.  I make confusion matrix here again.  So what happens in confusion matrix?  You know that the actual values are here."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 562.0,
+            "end": 570.0,
+            "text": " And this is 1 0.  This is 1 0.  And the values here are predicted.  Okay.  This is called true positive."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 570.0,
+            "end": 578.0,
+            "text": " This is called true negative.  After that false positive and false negative.  Okay.  So I hope you understood this much.  It is very simple."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 581.0,
+            "end": 593.0,
+            "text": " So we have done the discussion till here.  Now let's move ahead.  Now let's try to know the formula of precision.  So we basically define the formula of precision like this.  Here we will write true positive."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 593.0,
+            "end": 605.0,
+            "text": " Divided by true positive plus.  True positive plus false positive.  Now whenever we are talking about precision.  First thing.  So always remember."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 605.0,
+            "end": 615.0,
+            "text": " We have taken false positive here.  Okay.  Now let's understand this formula.  So here you see.  We are in true positive plus false positive denominator."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 615.0,
+            "end": 625.0,
+            "text": " And from these we are actually looking at true positive.  So what does precision say?  Out of all the predicted results.  Okay.  Because this is a prediction."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 625.0,
+            "end": 636.0,
+            "text": " Out of all the predicted results.  How many of them are correctly predicted?  Okay.  Means out of all the predicted results.  How much correct prediction is there?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 636.0,
+            "end": 642.0,
+            "text": " Because true positive tells the same thing.  Right.  And here you see.  False positive.  Always remember."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 642.0,
+            "end": 655.0,
+            "text": " In confusion matrix our main aim should be.  To reduce false positive and false negative.  To increase true positive and true negative.  Because correctly classified points should be more.  With respect to incorrect classified points."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 655.0,
+            "end": 665.0,
+            "text": " Okay.  So when I talk about precision specifically.  So this is its formula.  True positive divided by true positive plus false positive.  And here our focus will be to reduce false positive."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 665.0,
+            "end": 675.0,
+            "text": " Okay.  So always remember this thing.  If we talk about recall.  So its formula is something like this.  True positive divided by true positive plus false negative."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 675.0,
+            "end": 687.0,
+            "text": " Now here you see.  True positive and false negative is of this thing.  So out of all the actual results.  How many of them are correctly predicted results?  Okay."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 687.0,
+            "end": 695.0,
+            "text": " So this thing determines.  And here what we do is.  We focus on false negative.  And our aim should always be to reduce false negative.  Okay."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 695.0,
+            "end": 707.0,
+            "text": " And increase true positive.  So this is your precision and recall.  Now I want to show you a simple example.  Because you will keep getting this question.  Okay fine Krish you have taught this."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 707.0,
+            "end": 719.0,
+            "text": " When should we use precision and when should we use recall?  Now we basically say that.  Brother domain expertise is required for this.  Because if I take an example.  Let's take an example."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 719.0,
+            "end": 728.0,
+            "text": " And this example is spam classification.  Okay.  In spam classification basically we will spam an email.  Whether it is spam or not.  Okay."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 728.0,
+            "end": 739.0,
+            "text": " Now in this case.  In the case of spam classification.  We have to focus on either precision or recall.  Which is important?  Is it important to reduce false positive."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 739.0,
+            "end": 749.0,
+            "text": " Or is it important to reduce false negative.  Or is it important to reduce both?  Now see here guys.  Remember whenever.  If a mail comes in your email."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 749.0,
+            "end": 758.0,
+            "text": " Okay.  A mail comes.  If this mail is spam.  And if my model predicts that it is spam.  Then it is always good."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 758.0,
+            "end": 770.0,
+            "text": " This one is good.  Right.  If suppose you get a mail.  It is not spam.  But your model says that this mail is spam."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 770.0,
+            "end": 778.0,
+            "text": " Then this is a blunder.  Right guys.  Because you can miss a lot of important mail.  So this is a blunder.  This situation is very blunder."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 778.0,
+            "end": 794.0,
+            "text": " If suppose your mail is not spam.  And like see in this scenario.  If your mail is spam.  Then also your model predicts that this is not spam.  It is not spam."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 794.0,
+            "end": 806.0,
+            "text": " Then this will also work.  Because we get so many spam mail.  We see that we have mail also.  It is fine.  But now see we see all three scenarios."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 806.0,
+            "end": 813.0,
+            "text": " Now what happened in the first scenario?  What happened in the first scenario?  Mail is spam.  My model is predicting that this is spam.  This is very good."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 813.0,
+            "end": 822.0,
+            "text": " Okay.  Now in the second scenario let's say mail is spam.  But my model is predicting that it is not spam.  Still we will see the mail and ignore it.  This will work."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 822.0,
+            "end": 828.0,
+            "text": " Right.  We can just say that take it lightly.  It's fine.  We get a lot of spam mail.  Okay."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 828.0,
+            "end": 838.0,
+            "text": " So this will work.  Model can perform like this.  Okay.  But if I say that mail is actually not spam.  But my model is predicting that it is spam."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 838.0,
+            "end": 849.0,
+            "text": " But in true it is not spam.  This is actual value.  This is also actual value.  But in this case there can be a blunder.  Because it is sending very important mail in spam."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 849.0,
+            "end": 858.0,
+            "text": " Okay.  So we have to see this scenario.  This scenario will work.  This scenario will work.  Now what is this scenario?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 858.0,
+            "end": 868.0,
+            "text": " Is it of precision or recall?  Now let's see.  Now let's see in this confusion matrix.  Let's say my mail is actually not spam.  So this becomes 0."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 868.0,
+            "end": 874.0,
+            "text": " Spam becomes 1.  Right.  This becomes spam.  This becomes spam.  This becomes not spam."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 874.0,
+            "end": 883.0,
+            "text": " Now see here.  When my email is not spam, my model is predicting that it is spam.  This scenario is done.  Right.  Now what is involved here?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 883.0,
+            "end": 896.0,
+            "text": " False positive.  So what will you use?  Here you will use precision.  Because your main aim is that I have to reduce false positive.  So I will do hyper parameter tuning continuously and will reduce false positive."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 896.0,
+            "end": 904.0,
+            "text": " Okay.  I am explaining in a very simple way guys.  How many scenarios are there?  Okay.  You don't have to let your model be blunder."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 904.0,
+            "end": 917.0,
+            "text": " Let me give you one more example.  So you will say Krish, what about recall?  Let's say my mail is predicting whether the person has cancer or not.  Cancer or not.  So how many types of predictions can be made here?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 917.0,
+            "end": 934.0,
+            "text": " Let's say, let's start with the first one.  That the person has cancer in true.  Let's say he has cancer.  And my model predicts that the person is not having cancer.  So this is also a big blunder."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 934.0,
+            "end": 944.0,
+            "text": " Right.  It has become a big blunder.  Obviously it is a blunder.  If the person has cancer and my model says that there is no cancer.  Brother, sir."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 944.0,
+            "end": 955.0,
+            "text": " If he misses one chance, then the cancer is not treatable.  Right.  It can also be a death of the person.  Now this can happen in the second scenario.  Person is having a cancer."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 955.0,
+            "end": 971.0,
+            "text": " And model is predicting that he is having a cancer.  So this is a good scenario.  Because my model is predicting accurately.  Now in the third scenario, which is a very important scenario again.  If the person is not having cancer."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 971.0,
+            "end": 984.0,
+            "text": " Then the model is also predicting.  Model is predicting.  What is the model predicting?  Model is predicting not cancer.  So this is also good."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 984.0,
+            "end": 998.0,
+            "text": " Because my model is predicting accurately.  Now let's go to the fourth scenario.  Where the person is not having cancer.  But my model predicts that the person has cancer.  Now what will happen in this scenario?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 998.0,
+            "end": 1013.0,
+            "text": " In this scenario, this will happen.  That my model is telling that there is cancer.  I can say diabetes instead of cancer.  But here the model is saying that the person has cancer.  Then the person will get a test done out of fear."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1013.0,
+            "end": 1027.0,
+            "text": " Will get a test done and check whether there is cancer or not.  So this one will work.  We don't have to give much importance in this.  We have to give importance in this where there can be a big blunder.  And where does this one come?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1027.0,
+            "end": 1036.0,
+            "text": " Let me draw the confusion matrix again.  And I write here 1001.  Okay.  1010.  This is the actual one."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1036.0,
+            "end": 1045.0,
+            "text": " This is the predicted one.  Now I write 10.  So here the person has cancer or not cancer.  Okay.  Here is cancer or not cancer."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1045.0,
+            "end": 1059.0,
+            "text": " Okay.  So here I write true positive, true negative, false positive, false negative.  Now pause.  Will I use precision or recall?  See, when the person is having cancer, then this thing happens."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1059.0,
+            "end": 1069.0,
+            "text": " Right.  This thing.  This thing happened.  Now the model is determining from this that it is not having cancer.  So this thing happened."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1069.0,
+            "end": 1081.0,
+            "text": " So what are you saying here?  If the person is having cancer, the model is predicting that the person does not have cancer.  So here you should be in tension of reducing false negative.  Okay.  What is there in actual?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1081.0,
+            "end": 1091.0,
+            "text": " The person has cancer.  But what does the model predict?  That it is not having cancer.  So this is a very big blunder.  So what do we have to do by focusing?"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1091.0,
+            "end": 1101.0,
+            "text": " We have to reduce false negative.  Okay.  Now whenever this happens in the case of human beings, guys,  So what will we use specifically here?  Here we will use recall."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1101.0,
+            "end": 1110.0,
+            "text": " And what is the formula of recall?  Tp divided by Tp plus Ff.  Okay.  Very simple thing.  I hope you understood."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1110.0,
+            "end": 1128.0,
+            "text": " Now I will give one more example.  And you must give the answer to this.  Tomorrow, stock market is going to crash.  Is going to crash.  Now in this case, you will focus more on true positive."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1128.0,
+            "end": 1143.0,
+            "text": " Sorry.  You will focus on precision or recall.  What should be the answer to this?  You write in the comment box.  But I say that we should focus on both precision and recall."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1143.0,
+            "end": 1160.0,
+            "text": " Why?  Because the stock market is important for a company and also for the customers.  If we take a wrong decision for the company,  Then everyone will sell their stock market stock and go.  And if it turns out to be accurate for the person, then he can save his money."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1160.0,
+            "end": 1180.0,
+            "text": " So here we have to focus on reducing both false positive and false negative.  Okay.  So there is one more scenario.  Now in this scenario, we have another performance matrix which we call F beta score.  Now we will use F beta score for this scenario."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1180.0,
+            "end": 1199.0,
+            "text": " Okay.  So what is F beta score?  We will discuss here.  So here it will be 1 plus beta square.  And its formula is precision multiplied by recall divided by beta square multiplied by precision plus recall."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1199.0,
+            "end": 1233.0,
+            "text": " So here we are focusing both precision and recall.  But always remember, if false positive and false negative are both important,  Then usually beta value is 1.  If beta value is 1, then I can write F beta score as 1 plus 1 precision multiplied by recall divided by precision plus recall.  So this is called harmonic mean."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1234.0,
+            "end": 1257.0,
+            "text": " Harmonic mean.  Okay.  Always remember, whenever both false positive and false negative are important, then we keep beta value 1.  If you understand in the second condition, here false positive is more important than false negative.  False positive is more important than false negative."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1257.0,
+            "end": 1276.0,
+            "text": " Now in this scenario, we will make beta value 0.5.  If we reduce beta value, then it will be 0.25.  And it is same, P multiplied by R.  And 0.25 because beta square multiplied by P plus R.  See the formula, the formula is here."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1276.0,
+            "end": 1284.0,
+            "text": " Okay.  So you will get the idea from this.  Okay.  Beta square precision plus recall.  And this scenario is always there."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1284.0,
+            "end": 1303.0,
+            "text": " Whenever you feel that you are understanding the problem statement,  and you get to know from domain expertise that false positive is important or false negative is important,  according to that you can use performance matrix.  If I say false negative is greater than false positive, means it is more important than this,  then we usually keep beta value 2."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1303.0,
+            "end": 1325.0,
+            "text": " Now if we keep 2, then it will be 1 plus 4 P multiplied by R.  4 P plus R.  So this is my whole formula of beta score with beta is equal to 2.  Here specifically false negative is more important than false positive.  Now you will say Krish, how are you deciding and how will we decide that false positive is important or false negative."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1325.0,
+            "end": 1342.0,
+            "text": " Whenever you have such confusion and you feel that false positive and false negative are both important,  then you use this first one which I talked about harmonic mean.  Otherwise, if you know that false positive is important, then keep beta value 0.5.  Or keep beta value 2 and solve according to that.  Okay."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1342.0,
+            "end": 1369.0,
+            "text": " So if you can explain this much in interview,  and in interview they ask like this, they will give you a problem statement.  They will say, let's say the problem statement is tomorrow my model is predicting whether it is going to rain.  In this case, on whom will my model focus?  Whether in reducing false negative or false positive."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1369.0,
+            "end": 1386.0,
+            "text": " And here I will give you the answer directly.  We will focus this on false negative or false positive.  See it.  But you can get this interview question like this.  Because if tomorrow it is raining and we will take the prediction by umbrella,"
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1386.0,
+            "end": 1400.0,
+            "text": " then we will not be harmed.  Otherwise, if tomorrow it is raining and my model has predicted that it is not raining,  then I will not take umbrella.  So I hope you all have understood everything about performance matrix.  This was it from my side guys."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1400.0,
+            "end": 1412.0,
+            "text": " And I am going to bring many more interesting videos.  Please make sure you watch it completely and understand how it happens.  Yes, I will see you all in the next video.  Have a great day ahead.  Please make sure that you subscribe the channel."
+        },
+        {
+            "number": "14",
+            "title": "Performance Metrics, Accuracy,Precision,Recall And F-Beta Score Explained In Hindi",
+            "start": 1412.0,
+            "end": 1415.0,
+            "text": " Press the bell notification icon.  I will see you all in the next video.  Bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning and in today's video we will discuss about performance metrics. Now you have read so many machine learning algorithms like linear regression, logistic regression. If I talk about logistic regression, it solves a specific binary classification problem statement. Now let's say you have a dataset, you have applied logistic regression, you have got a model according to good performance. Now to verify that model, how can you apply performance metrics in it? So we will cover all that in this video. So please make sure that you subscribe the channel, press the bell notification icon and watch the video till the end. So that you can understand many things. So what all we will cover in today's agenda? We will cover what is confusion matrix, why we use it, how accuracy is calculated, why precision is used, why recall is used and why F beta score is used. We will discuss all these topics. Now I am showing you the dataset on the right side. So here I have this feature x1 and x2. And this is my output feature and this is my predicted feature. Let's say I have made a model and model has predicted this feature based on this input. Now the real output is denoted by y, y hat means predicted. This is my predicted value. Now let's see how confusion matrix is calculated in this. Now whenever I talk about confusion matrix, it is a 2x2 matrix. Like this, 2x2 matrix. Now in this 2x2, you write 1,0 above and here you write 1,0. Whenever I am talking about 1,0, I am talking about my actual value. Actual means y. And whatever values are there on this side, I will consider them as predicted values. Now you see how I make confusion matrix. Now you can see that this is my actual and this is my predicted. Now when there was 0 in actual, my model has predicted 1. Means according to this input data, my output was 0 but model has predicted 1. Now whenever such a scenario will happen, then where will I increase this count. Because I have got one such scenario, then where will I increase. So you see when there is 0 in actual, then your predicted is 1. So you are basically talking about this cell. So I increment such a count here. Now let's move to the next row. Here you see 1,1. 1,1 means when actual was 1, my model has also predicted 1. Means this is correct prediction. This is wrong prediction. So where is this 1,1 scenario? When actual is 1 here, then here is 1. So I increase it here. Similarly, I see 0,0. So 0 and 0 indicates on this number, in this block. So I increase its count to 1. Now again 1,1 has come. Now where is 1,1? It considers this block only. So I increase its count here. So I write 2 instead of 1. So this is also done. Again 1,1 is there. Now I write 3 instead of 2. Because here the increase is happening. We have got such a scenario. So I will keep counting there. After that, you can see here 0,1. When is the scenario of 0,1? When there is 0 in actual and 1 in predicted. So this row will consider. So I rub this and write 2 here. And finally I get 1,0. What is 1,0? 1 in actual and 0 in predicted. So here I didn't have any value. So I got 1 from this. Now we call this confusion matrix. We call this confusion matrix. That your model is basically determining. And which are the correct scenarios? This is the correct scenario. This is the correct scenario. This means when your actual output is 1, Then your predicted output is also 1. So this is true. If your actual output is 0, Then your predicted output is also true. And this is also true. Rest all are false. Means wrong prediction has happened. Okay. So this is my confusion matrix. But we can also write this confusion matrix With different terminology. Now you will see this. This is a very important thing. So I will go here and basically what I will do? Here I will make confusion matrix again. And here I have told you what is there. Okay. Here is 1,0. And this will be my actual value. And this will be my predicted value. Okay. And what is the value here? 1,0. Okay. Now whenever 1 and 1 are there, We call that cell true positive. Okay. Very simple. See guys. I will show you by writing it very well here. Whenever my 1 and 1 are there, This means this is correct prediction. So we will call this true positive. And whenever 0 and 0 are there, We will call this true negative. Okay. And whenever 1 is there in predicted here and 1 is there here, We call this false negative. And we call this false positive. Okay. So remember these terminologies. Whenever 1 and 1 are there, Then true positive. Whenever 0 and 0 are there, Then true negative. Otherwise false negative and false positive. Now what is the most accurate result among these? If I combine both of these, Then I get this accurate result. If I combine TP and TN, This is my accurate result. If I want to find accuracy, Then what will I do? ** Coughing ** So if I want to find accuracy, Then I will write the formula here. Accuracy is equal to TP plus TN divided by TP plus FP plus FN plus TN. Okay. So this is my formula. Now my TP plus TN is 3 plus 1 Divided by 3 plus 2 plus 1 plus 1. So here it is 3 plus 1 divided by 3 plus 2 plus 1 plus 1. So if I calculate this, It will be 4 by 7 which is nothing but 57%. So 50% and 7% is my accuracy of this model. Which we have calculated of this model. It is very simple. I hope you have understood. Okay. So how is this calculated? We have covered this confusion matrix. We have calculated the accuracy. And I have also told that Your accurate result is True positive plus true negative True positive plus true negative Divided by TP plus FP plus FN plus TN. So you will get accuracy from this. Okay. Now a very important thing. We have covered these two topics. Now we will cover precision recall F beta score. Now always remember guys. Let's say I have a data set. A binary data set. The number of zeros are 900. And number of ones are 100. And let's say my total data points are 1000. Okay. My total data points are 1000. The number of zeros are 900. And number of ones are 100. So in this kind of data set Where my output differs so much. We will call it an imbalanced data set. Now always remember. In an imbalanced data set. We cannot apply accuracy directly. Okay. Because if you understand my model is one. Which gives only 0 output. Okay. With respect to this data set. Okay. And I can also say this. This can also be my trained data. Right. What do we do with trained data? We also make validation data. And make it predict. Right. By training and testing the model. Now whenever my imbalanced data set is there. Okay. In this scenario. If I say this model. You put 0 output. So by default 90% accuracy will come like this. So that's why we don't use this accuracy parameter. In an imbalanced data set. And usually many data sets are also imbalanced. So what can we do for that? So guys I hope you understood this thing about an imbalanced data set. Now in an imbalanced data set. Obviously we have seen that we cannot take accuracy. So to actually prevent this. We will take another performance matrix. And we will call this performance matrix. First thing I will write here. First one. About which we will discuss. We call it precision. Okay. So this is very important. Because whenever you have an imbalanced data set. So you cannot use accuracy directly. So here I specifically write precision. Now this precision. One thing is done. After that recall is done. Now we try to understand both these things. But before that. I make confusion matrix here again. So what happens in confusion matrix? You know that the actual values are here. And this is 1 0. This is 1 0. And the values here are predicted. Okay. This is called true positive. This is called true negative. After that false positive and false negative. Okay. So I hope you understood this much. It is very simple. So we have done the discussion till here. Now let's move ahead. Now let's try to know the formula of precision. So we basically define the formula of precision like this. Here we will write true positive. Divided by true positive plus. True positive plus false positive. Now whenever we are talking about precision. First thing. So always remember. We have taken false positive here. Okay. Now let's understand this formula. So here you see. We are in true positive plus false positive denominator. And from these we are actually looking at true positive. So what does precision say? Out of all the predicted results. Okay. Because this is a prediction. Out of all the predicted results. How many of them are correctly predicted? Okay. Means out of all the predicted results. How much correct prediction is there? Because true positive tells the same thing. Right. And here you see. False positive. Always remember. In confusion matrix our main aim should be. To reduce false positive and false negative. To increase true positive and true negative. Because correctly classified points should be more. With respect to incorrect classified points. Okay. So when I talk about precision specifically. So this is its formula. True positive divided by true positive plus false positive. And here our focus will be to reduce false positive. Okay. So always remember this thing. If we talk about recall. So its formula is something like this. True positive divided by true positive plus false negative. Now here you see. True positive and false negative is of this thing. So out of all the actual results. How many of them are correctly predicted results? Okay. So this thing determines. And here what we do is. We focus on false negative. And our aim should always be to reduce false negative. Okay. And increase true positive. So this is your precision and recall. Now I want to show you a simple example. Because you will keep getting this question. Okay fine Krish you have taught this. When should we use precision and when should we use recall? Now we basically say that. Brother domain expertise is required for this. Because if I take an example. Let's take an example. And this example is spam classification. Okay. In spam classification basically we will spam an email. Whether it is spam or not. Okay. Now in this case. In the case of spam classification. We have to focus on either precision or recall. Which is important? Is it important to reduce false positive. Or is it important to reduce false negative. Or is it important to reduce both? Now see here guys. Remember whenever. If a mail comes in your email. Okay. A mail comes. If this mail is spam. And if my model predicts that it is spam. Then it is always good. This one is good. Right. If suppose you get a mail. It is not spam. But your model says that this mail is spam. Then this is a blunder. Right guys. Because you can miss a lot of important mail. So this is a blunder. This situation is very blunder. If suppose your mail is not spam. And like see in this scenario. If your mail is spam. Then also your model predicts that this is not spam. It is not spam. Then this will also work. Because we get so many spam mail. We see that we have mail also. It is fine. But now see we see all three scenarios. Now what happened in the first scenario? What happened in the first scenario? Mail is spam. My model is predicting that this is spam. This is very good. Okay. Now in the second scenario let's say mail is spam. But my model is predicting that it is not spam. Still we will see the mail and ignore it. This will work. Right. We can just say that take it lightly. It's fine. We get a lot of spam mail. Okay. So this will work. Model can perform like this. Okay. But if I say that mail is actually not spam. But my model is predicting that it is spam. But in true it is not spam. This is actual value. This is also actual value. But in this case there can be a blunder. Because it is sending very important mail in spam. Okay. So we have to see this scenario. This scenario will work. This scenario will work. Now what is this scenario? Is it of precision or recall? Now let's see. Now let's see in this confusion matrix. Let's say my mail is actually not spam. So this becomes 0. Spam becomes 1. Right. This becomes spam. This becomes spam. This becomes not spam. Now see here. When my email is not spam, my model is predicting that it is spam. This scenario is done. Right. Now what is involved here? False positive. So what will you use? Here you will use precision. Because your main aim is that I have to reduce false positive. So I will do hyper parameter tuning continuously and will reduce false positive. Okay. I am explaining in a very simple way guys. How many scenarios are there? Okay. You don't have to let your model be blunder. Let me give you one more example. So you will say Krish, what about recall? Let's say my mail is predicting whether the person has cancer or not. Cancer or not. So how many types of predictions can be made here? Let's say, let's start with the first one. That the person has cancer in true. Let's say he has cancer. And my model predicts that the person is not having cancer. So this is also a big blunder. Right. It has become a big blunder. Obviously it is a blunder. If the person has cancer and my model says that there is no cancer. Brother, sir. If he misses one chance, then the cancer is not treatable. Right. It can also be a death of the person. Now this can happen in the second scenario. Person is having a cancer. And model is predicting that he is having a cancer. So this is a good scenario. Because my model is predicting accurately. Now in the third scenario, which is a very important scenario again. If the person is not having cancer. Then the model is also predicting. Model is predicting. What is the model predicting? Model is predicting not cancer. So this is also good. Because my model is predicting accurately. Now let's go to the fourth scenario. Where the person is not having cancer. But my model predicts that the person has cancer. Now what will happen in this scenario? In this scenario, this will happen. That my model is telling that there is cancer. I can say diabetes instead of cancer. But here the model is saying that the person has cancer. Then the person will get a test done out of fear. Will get a test done and check whether there is cancer or not. So this one will work. We don't have to give much importance in this. We have to give importance in this where there can be a big blunder. And where does this one come? Let me draw the confusion matrix again. And I write here 1001. Okay. 1010. This is the actual one. This is the predicted one. Now I write 10. So here the person has cancer or not cancer. Okay. Here is cancer or not cancer. Okay. So here I write true positive, true negative, false positive, false negative. Now pause. Will I use precision or recall? See, when the person is having cancer, then this thing happens. Right. This thing. This thing happened. Now the model is determining from this that it is not having cancer. So this thing happened. So what are you saying here? If the person is having cancer, the model is predicting that the person does not have cancer. So here you should be in tension of reducing false negative. Okay. What is there in actual? The person has cancer. But what does the model predict? That it is not having cancer. So this is a very big blunder. So what do we have to do by focusing? We have to reduce false negative. Okay. Now whenever this happens in the case of human beings, guys, So what will we use specifically here? Here we will use recall. And what is the formula of recall? Tp divided by Tp plus Ff. Okay. Very simple thing. I hope you understood. Now I will give one more example. And you must give the answer to this. Tomorrow, stock market is going to crash. Is going to crash. Now in this case, you will focus more on true positive. Sorry. You will focus on precision or recall. What should be the answer to this? You write in the comment box. But I say that we should focus on both precision and recall. Why? Because the stock market is important for a company and also for the customers. If we take a wrong decision for the company, Then everyone will sell their stock market stock and go. And if it turns out to be accurate for the person, then he can save his money. So here we have to focus on reducing both false positive and false negative. Okay. So there is one more scenario. Now in this scenario, we have another performance matrix which we call F beta score. Now we will use F beta score for this scenario. Okay. So what is F beta score? We will discuss here. So here it will be 1 plus beta square. And its formula is precision multiplied by recall divided by beta square multiplied by precision plus recall. So here we are focusing both precision and recall. But always remember, if false positive and false negative are both important, Then usually beta value is 1. If beta value is 1, then I can write F beta score as 1 plus 1 precision multiplied by recall divided by precision plus recall. So this is called harmonic mean. Harmonic mean. Okay. Always remember, whenever both false positive and false negative are important, then we keep beta value 1. If you understand in the second condition, here false positive is more important than false negative. False positive is more important than false negative. Now in this scenario, we will make beta value 0.5. If we reduce beta value, then it will be 0.25. And it is same, P multiplied by R. And 0.25 because beta square multiplied by P plus R. See the formula, the formula is here. Okay. So you will get the idea from this. Okay. Beta square precision plus recall. And this scenario is always there. Whenever you feel that you are understanding the problem statement, and you get to know from domain expertise that false positive is important or false negative is important, according to that you can use performance matrix. If I say false negative is greater than false positive, means it is more important than this, then we usually keep beta value 2. Now if we keep 2, then it will be 1 plus 4 P multiplied by R. 4 P plus R. So this is my whole formula of beta score with beta is equal to 2. Here specifically false negative is more important than false positive. Now you will say Krish, how are you deciding and how will we decide that false positive is important or false negative. Whenever you have such confusion and you feel that false positive and false negative are both important, then you use this first one which I talked about harmonic mean. Otherwise, if you know that false positive is important, then keep beta value 0.5. Or keep beta value 2 and solve according to that. Okay. So if you can explain this much in interview, and in interview they ask like this, they will give you a problem statement. They will say, let's say the problem statement is tomorrow my model is predicting whether it is going to rain. In this case, on whom will my model focus? Whether in reducing false negative or false positive. And here I will give you the answer directly. We will focus this on false negative or false positive. See it. But you can get this interview question like this. Because if tomorrow it is raining and we will take the prediction by umbrella, then we will not be harmed. Otherwise, if tomorrow it is raining and my model has predicted that it is not raining, then I will not take umbrella. So I hope you all have understood everything about performance matrix. This was it from my side guys. And I am going to bring many more interesting videos. Please make sure you watch it completely and understand how it happens. Yes, I will see you all in the next video. Have a great day ahead. Please make sure that you subscribe the channel. Press the bell notification icon. I will see you all in the next video. Bye."
+}

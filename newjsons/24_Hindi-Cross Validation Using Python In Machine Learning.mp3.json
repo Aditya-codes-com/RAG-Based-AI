@@ -1,0 +1,334 @@
+{
+    "chunks": [
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 0.0,
+            "end": 20.6,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning.  In our last video, we saw the difference between training data, test data and validation data.  We clearly saw that we will use training data to train the Flip model.  We will use test data to predict the model."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 20.6,
+            "end": 47.0,
+            "text": " But we use validation data for hyperparameter tuning.  So validation data is the party of training data.  Many people have messaged me to show this in practical implementation.  So in this video, we will see the complete practical implementation of cross validation.  We will know where validation data exists and how we do hyperparameter tuning of the model."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 47.0,
+            "end": 71.0,
+            "text": " So let me quickly share my screen.  In today's problem statement, I did not show the practical video of decision tree regression.  So we will use decision tree regression to solve a problem statement.  We will see where train, test and validation data are made.  So to start, we will use two libraries Pandas and Matplotlib."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 71.0,
+            "end": 96.0,
+            "text": " So let's import it quickly.  The dataset we take here is Boston's house pricing dataset.  So I will write Boston's house pricing dataset.  This dataset is available in sklearn.  So you have to import loadBoston from sklearn.dataset."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 96.0,
+            "end": 118.0,
+            "text": " If we call loadBoston and see Boston.df, then you can see my data.  First of all, there are three key features.  One is data, one is target and one is feature name.  Data basically indicates what should be your independent features.  It is inside the data."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 118.0,
+            "end": 135.0,
+            "text": " Target is what should be your output.  And other than that, feature name is shown here.  And if you want the information of this feature name, then there is another description field.  And you will see clearly there.  See, here you can see the number of instances."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 135.0,
+            "end": 155.0,
+            "text": " Zn denotes proportional and residential land zone for lots over 25,000 sq.ft.  These are many features which are basically independent features and input features.  And with this, the value of your output feature is determined.  So now we will quickly make a data frame with this data.  Now we don't have to do anything to make a data frame for fill work."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 155.0,
+            "end": 170.0,
+            "text": " We basically have to use pd.dataframe which is a function in Pandas.  Which creates a data frame.  And in this, we will take the first feature, Boston underscore DF dot data.  These are our input features.  After that, what should be the columns?"
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 170.0,
+            "end": 187.0,
+            "text": " You can see the columns here.  Whatever feature names are there, Boston underscore DF dot feature names.  This is your entire column name.  And if I am taking all these input features, then it means these are our independent features.  So that's why I am storing it in our X variable."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 187.0,
+            "end": 202.0,
+            "text": " And in Y variable, we will have our dependent feature which we are storing here.  So I will quickly execute it.  And if you want to see how X looks, then I will write X dot head here.  So this is my complete data set.  You can see here that our target output will be in Y."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 202.0,
+            "end": 216.0,
+            "text": " So what we are going to do is,  We will do a prediction of the house price with these input features.  So this is very simple.  We have prepared our data set.  We know independent features and dependent features."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 216.0,
+            "end": 230.0,
+            "text": " This second one is our dependent feature which is our output feature.  So this is specifically the price.  So let's do the next step.  Now this is the most important step.  Whenever you get a data set here,"
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 230.0,
+            "end": 248.0,
+            "text": " You should do the train test split first thing before pre-processing.  Train test split.  Now I am saying train test split because  Whatever training data will be there,  I will use it to train my model and do hyperparameter tuning."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 248.0,
+            "end": 260.0,
+            "text": " I will not use test data anywhere.  I just have to see how the model is predicting.  We will use that in the last.  So here I have made the train and test.  Now what I will do in the next step,"
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 260.0,
+            "end": 274.0,
+            "text": " Here I am taking a decision tree regressor.  Because there is a regression problem.  Your output feature Y is a continuous value.  So here I am taking decision tree regressor.  Here I am not initializing any parameters."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 274.0,
+            "end": 286.0,
+            "text": " Whatever the default parameter is,  I am going to initialize it and use it.  Because we do not do hyperparameter tuning from training data.  We just train the model.  So here is my regressor.fit X train and Y train."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 286.0,
+            "end": 303.0,
+            "text": " So see this, I have trained here.  Now I have taken this model and predicted the X test data.  And to validate the model,  What kind of prediction has come,  I can use metrics R2 score and different score parameters."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 303.0,
+            "end": 317.0,
+            "text": " So here my score is 0.72.  This means that we should come close to 1.  But obviously if your data is non-linear,  And you will not be able to find regression in a very difficult way.  So we use non-linear functions."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 317.0,
+            "end": 327.0,
+            "text": " Decision tree is an example.  Now it was so good.  You saw the train here and saw the test.  But you are listening from my last video.  Where is the validation data?"
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 327.0,
+            "end": 340.0,
+            "text": " Now we will use validation data.  Now I have not taken any parameters here.  There are many parameters in decision tree.  What metrics do you want to use, what is criterion,  What is MSC, what is splitter, what is max depth,"
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 340.0,
+            "end": 356.0,
+            "text": " What is sample split.  Now to do all this, we will have to do hyperparameter tuning.  Which parameter will be the right one,  We will have to initialize that one.  And to do that, we use validation data separately for hyperparameter tuning."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 356.0,
+            "end": 373.0,
+            "text": " But still you must be thinking where the validation data is coming from.  So first of all, we initialize all our parameters.  So here are my parameters which I am going to use for hyperparameter tuning.  I can take squared error in criterion,  I can take MSC, I can take absolute error,"
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 373.0,
+            "end": 386.0,
+            "text": " I can take poison, I will take best or random in splitter,  I will take all these features in max depth,  I will take all these things in max features.  And after taking all these things,  What I am going to do is initialize decision tree regressor."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 386.0,
+            "end": 403.0,
+            "text": " You can see that I have initialized any default values here.  But with all these parameters, we will do hyperparameter tuning.  Now to do this, we have to do multiple experiments.  Different train and validation data are required.  Now what we will do is,"
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 403.0,
+            "end": 421.0,
+            "text": " We will make validation data in the train data which we have split separately.  So to do that, we will basically use grid search CV.  Now see what happens in grid search CV is,  It will make different models with all these parameters and test them.  And always remember that when it is playing with all these parameters,"
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 421.0,
+            "end": 440.0,
+            "text": " They have to make sure that the train data is also split into train and validation data.  So that the model's hyperparameter tuning is done.  So here is my grid search CV.  In grid search CV, the first parameter will be our regressor which I have given by default.  The second parameter is very important."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 440.0,
+            "end": 456.0,
+            "text": " Parameter grid.  So all the parameters that I have initialized here, I am going to send here.  The next parameter will be cross validation.  Now when I use cross validation specifically here,  I will make you understand quickly about cross validation."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 456.0,
+            "end": 470.0,
+            "text": " What happens in cross validation and why we do it specifically.  And this is very important in the technique of cross validation.  Which I have told in the old classes.  So I take a new screen here.  Let's say I make it full screen."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 470.0,
+            "end": 489.0,
+            "text": " Now see this is my whole train data.  We have got train data and our test data.  Test data will be used at the end to predict the model.  Now I will split this train data into train data and validation data.  Because we are going to use cross validation."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 489.0,
+            "end": 507.0,
+            "text": " Where I have written CV is equal to 5, it means I am going to perform 5 experiments.  I am going to perform 5 different experiments.  Very clearly.  First experiment will be, let's say I have a dataset of 1000.  If I say that I have a 1000 of training data."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 507.0,
+            "end": 530.0,
+            "text": " If I want to perform cross validation 5, then I will divide it into 5.  And this will determine the size of my validation data.  So this is 200, the size of my validation data.  So in the experiment CV is equal to 1, the first 200 records are your validation data.  And the remaining data is called training data."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 530.0,
+            "end": 551.0,
+            "text": " So this is my specifically trained data.  Now what will I do in cross validation is equal to 2?  Now I am tuning the hyper parameter again.  And making sure I play with all the parameters.  And the most important thing I am talking about here is that the second 200 records will be my validation data."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 551.0,
+            "end": 567.0,
+            "text": " And the remaining will be my train data.  So I am splitting it with train data.  I have taken one part of the train data as validation and the rest of the train data as validation.  By doing this, my next 200 records will be in CV is equal to 3.  After that the next 200 records will be there."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 567.0,
+            "end": 582.0,
+            "text": " By doing this, I will be able to perform all 5 experiments.  So we will do the same thing here through this.  So let's see quickly here.  So here I have written the parameter cross validation is equal to 5.  And you know the scoring parameter, you can take negative mean square error,"
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 582.0,
+            "end": 596.0,
+            "text": " You can take negative absolute error.  Where will you get all this? I have already put the link here.  You just go and check in the evaluation parameter.  Which all can you get in the case of regression?  Okay, let's say."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 596.0,
+            "end": 610.0,
+            "text": " So here is my matrix.  So here you can see in the case of regression, you can use explained variance,  You can use max error, you can use negative mean absolute error,  You can use negative mean square error, you can use negative root mean square error.  And you can use all this."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 610.0,
+            "end": 625.0,
+            "text": " Now for fill work, I have made a video of it, we also call it loss function.  Which loss function should you use?  Now for fill work, I have taken it simply negative mean square error.  And I will execute it.  And after executing this, what will it do?"
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 625.0,
+            "end": 640.0,
+            "text": " When I will fit x train and y train,  So from x train only, it will make validation data separately  And will perform all the experiments.  So you just have to execute here, this is done, execution is complete.  And there are many warnings, don't worry about it."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 640.0,
+            "end": 653.0,
+            "text": " There are many warnings in sklearn.  And if I go and select regression cv.bestparams,  So this was selected, this was my criterion selected,  This was my max depth selected, this was my auto selected,  This was my random selected."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 653.0,
+            "end": 666.0,
+            "text": " So all these features have been selected.  Now what can I do with these features later?  I can also predict.  So I do regression cv.predict x test,  Now I go and see 8 square, so here values come to us."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 666.0,
+            "end": 682.0,
+            "text": " 63 can come, 75 can come.  But you are thinking that Krish, what type of validation is this?  Earlier 72 was coming, now 63 is coming.  Don't worry guys, I have selected some parameters randomly here.  Now you put your will, we can select with more features."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 682.0,
+            "end": 698.0,
+            "text": " Because what is this decision tree?  Overfitting is done by default in this case.  In this case, overfitting is done because it splits the whole depth.  But when we play with more parameters and make cross validation score,  So this accuracy is slowly improving."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 698.0,
+            "end": 717.0,
+            "text": " So if I understand and if I initialize and execute again,  So you see here, if I do prediction, then more can be changed here.  Because we select with different parameters,  Which cross validation has been used, which has not been done,  We can see all that."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 717.0,
+            "end": 734.0,
+            "text": " So here you can see, if I execute more, then you see 74 came.  So many types, so we have to keep the value of cross validation very big.  10, 20, so what will happen with that?  We get multiple options and we get its average score.  According to the prediction here."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 734.0,
+            "end": 746.0,
+            "text": " So I hope you got an idea.  Now your next question should be this,  Krish, is there only this type of cross validation?  Are there different types of cross validation?  The answer is yes."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 746.0,
+            "end": 761.0,
+            "text": " And I will tell you this in my next video.  And there I will also tell you practical implementation.  If you are new to my channel, then please make sure to subscribe.  I will put all the materials in front of you in github.  You will see and explore it easily."
+        },
+        {
+            "number": "24",
+            "title": "Hindi-Cross Validation Using Python In Machine Learning",
+            "start": 761.0,
+            "end": 768.0,
+            "text": " So this was it, please make sure that you subscribe the channel.  Share with all your friends.  I will see you all in the next video.  Have a great day. Thank you all.  Bye-bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning. In our last video, we saw the difference between training data, test data and validation data. We clearly saw that we will use training data to train the Flip model. We will use test data to predict the model. But we use validation data for hyperparameter tuning. So validation data is the party of training data. Many people have messaged me to show this in practical implementation. So in this video, we will see the complete practical implementation of cross validation. We will know where validation data exists and how we do hyperparameter tuning of the model. So let me quickly share my screen. In today's problem statement, I did not show the practical video of decision tree regression. So we will use decision tree regression to solve a problem statement. We will see where train, test and validation data are made. So to start, we will use two libraries Pandas and Matplotlib. So let's import it quickly. The dataset we take here is Boston's house pricing dataset. So I will write Boston's house pricing dataset. This dataset is available in sklearn. So you have to import loadBoston from sklearn.dataset. If we call loadBoston and see Boston.df, then you can see my data. First of all, there are three key features. One is data, one is target and one is feature name. Data basically indicates what should be your independent features. It is inside the data. Target is what should be your output. And other than that, feature name is shown here. And if you want the information of this feature name, then there is another description field. And you will see clearly there. See, here you can see the number of instances. Zn denotes proportional and residential land zone for lots over 25,000 sq.ft. These are many features which are basically independent features and input features. And with this, the value of your output feature is determined. So now we will quickly make a data frame with this data. Now we don't have to do anything to make a data frame for fill work. We basically have to use pd.dataframe which is a function in Pandas. Which creates a data frame. And in this, we will take the first feature, Boston underscore DF dot data. These are our input features. After that, what should be the columns? You can see the columns here. Whatever feature names are there, Boston underscore DF dot feature names. This is your entire column name. And if I am taking all these input features, then it means these are our independent features. So that's why I am storing it in our X variable. And in Y variable, we will have our dependent feature which we are storing here. So I will quickly execute it. And if you want to see how X looks, then I will write X dot head here. So this is my complete data set. You can see here that our target output will be in Y. So what we are going to do is, We will do a prediction of the house price with these input features. So this is very simple. We have prepared our data set. We know independent features and dependent features. This second one is our dependent feature which is our output feature. So this is specifically the price. So let's do the next step. Now this is the most important step. Whenever you get a data set here, You should do the train test split first thing before pre-processing. Train test split. Now I am saying train test split because Whatever training data will be there, I will use it to train my model and do hyperparameter tuning. I will not use test data anywhere. I just have to see how the model is predicting. We will use that in the last. So here I have made the train and test. Now what I will do in the next step, Here I am taking a decision tree regressor. Because there is a regression problem. Your output feature Y is a continuous value. So here I am taking decision tree regressor. Here I am not initializing any parameters. Whatever the default parameter is, I am going to initialize it and use it. Because we do not do hyperparameter tuning from training data. We just train the model. So here is my regressor.fit X train and Y train. So see this, I have trained here. Now I have taken this model and predicted the X test data. And to validate the model, What kind of prediction has come, I can use metrics R2 score and different score parameters. So here my score is 0.72. This means that we should come close to 1. But obviously if your data is non-linear, And you will not be able to find regression in a very difficult way. So we use non-linear functions. Decision tree is an example. Now it was so good. You saw the train here and saw the test. But you are listening from my last video. Where is the validation data? Now we will use validation data. Now I have not taken any parameters here. There are many parameters in decision tree. What metrics do you want to use, what is criterion, What is MSC, what is splitter, what is max depth, What is sample split. Now to do all this, we will have to do hyperparameter tuning. Which parameter will be the right one, We will have to initialize that one. And to do that, we use validation data separately for hyperparameter tuning. But still you must be thinking where the validation data is coming from. So first of all, we initialize all our parameters. So here are my parameters which I am going to use for hyperparameter tuning. I can take squared error in criterion, I can take MSC, I can take absolute error, I can take poison, I will take best or random in splitter, I will take all these features in max depth, I will take all these things in max features. And after taking all these things, What I am going to do is initialize decision tree regressor. You can see that I have initialized any default values here. But with all these parameters, we will do hyperparameter tuning. Now to do this, we have to do multiple experiments. Different train and validation data are required. Now what we will do is, We will make validation data in the train data which we have split separately. So to do that, we will basically use grid search CV. Now see what happens in grid search CV is, It will make different models with all these parameters and test them. And always remember that when it is playing with all these parameters, They have to make sure that the train data is also split into train and validation data. So that the model's hyperparameter tuning is done. So here is my grid search CV. In grid search CV, the first parameter will be our regressor which I have given by default. The second parameter is very important. Parameter grid. So all the parameters that I have initialized here, I am going to send here. The next parameter will be cross validation. Now when I use cross validation specifically here, I will make you understand quickly about cross validation. What happens in cross validation and why we do it specifically. And this is very important in the technique of cross validation. Which I have told in the old classes. So I take a new screen here. Let's say I make it full screen. Now see this is my whole train data. We have got train data and our test data. Test data will be used at the end to predict the model. Now I will split this train data into train data and validation data. Because we are going to use cross validation. Where I have written CV is equal to 5, it means I am going to perform 5 experiments. I am going to perform 5 different experiments. Very clearly. First experiment will be, let's say I have a dataset of 1000. If I say that I have a 1000 of training data. If I want to perform cross validation 5, then I will divide it into 5. And this will determine the size of my validation data. So this is 200, the size of my validation data. So in the experiment CV is equal to 1, the first 200 records are your validation data. And the remaining data is called training data. So this is my specifically trained data. Now what will I do in cross validation is equal to 2? Now I am tuning the hyper parameter again. And making sure I play with all the parameters. And the most important thing I am talking about here is that the second 200 records will be my validation data. And the remaining will be my train data. So I am splitting it with train data. I have taken one part of the train data as validation and the rest of the train data as validation. By doing this, my next 200 records will be in CV is equal to 3. After that the next 200 records will be there. By doing this, I will be able to perform all 5 experiments. So we will do the same thing here through this. So let's see quickly here. So here I have written the parameter cross validation is equal to 5. And you know the scoring parameter, you can take negative mean square error, You can take negative absolute error. Where will you get all this? I have already put the link here. You just go and check in the evaluation parameter. Which all can you get in the case of regression? Okay, let's say. So here is my matrix. So here you can see in the case of regression, you can use explained variance, You can use max error, you can use negative mean absolute error, You can use negative mean square error, you can use negative root mean square error. And you can use all this. Now for fill work, I have made a video of it, we also call it loss function. Which loss function should you use? Now for fill work, I have taken it simply negative mean square error. And I will execute it. And after executing this, what will it do? When I will fit x train and y train, So from x train only, it will make validation data separately And will perform all the experiments. So you just have to execute here, this is done, execution is complete. And there are many warnings, don't worry about it. There are many warnings in sklearn. And if I go and select regression cv.bestparams, So this was selected, this was my criterion selected, This was my max depth selected, this was my auto selected, This was my random selected. So all these features have been selected. Now what can I do with these features later? I can also predict. So I do regression cv.predict x test, Now I go and see 8 square, so here values come to us. 63 can come, 75 can come. But you are thinking that Krish, what type of validation is this? Earlier 72 was coming, now 63 is coming. Don't worry guys, I have selected some parameters randomly here. Now you put your will, we can select with more features. Because what is this decision tree? Overfitting is done by default in this case. In this case, overfitting is done because it splits the whole depth. But when we play with more parameters and make cross validation score, So this accuracy is slowly improving. So if I understand and if I initialize and execute again, So you see here, if I do prediction, then more can be changed here. Because we select with different parameters, Which cross validation has been used, which has not been done, We can see all that. So here you can see, if I execute more, then you see 74 came. So many types, so we have to keep the value of cross validation very big. 10, 20, so what will happen with that? We get multiple options and we get its average score. According to the prediction here. So I hope you got an idea. Now your next question should be this, Krish, is there only this type of cross validation? Are there different types of cross validation? The answer is yes. And I will tell you this in my next video. And there I will also tell you practical implementation. If you are new to my channel, then please make sure to subscribe. I will put all the materials in front of you in github. You will see and explore it easily. So this was it, please make sure that you subscribe the channel. Share with all your friends. I will see you all in the next video. Have a great day. Thank you all. Bye-bye."
+}

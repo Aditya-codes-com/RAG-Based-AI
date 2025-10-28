@@ -1,0 +1,376 @@
+{
+    "chunks": [
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 0.0,
+            "end": 35.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, in today's video we are going to discuss about a new machine learning algorithm which we call Elastic Net Regression.  Now to know Elastic Net Regression in a proper way, you need to know Simple Linear Regression, Multiple Linear Regression, Ridge and Lasso Regression.  If you know all these things then we basically combine Ridge and Lasso to make Elastic Net.  But if you still don't know in depth then I will revise Ridge, Lasso and Simple here."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 35.0,
+            "end": 59.0,
+            "text": " Accordingly, we will try to read Elastic Net.  So let me share my blackboard with you because I always write here.  Please make sure you watch the whole video till the end.  Watch it very carefully and make sure you subscribe to the channel.  Also press the bell notification icon because I am making the whole syllabus of data science in depth in my Hindi channel."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 59.0,
+            "end": 85.0,
+            "text": " So let's know about Elastic Net but before that we will know about linear regression.  What is our aim in linear regression?  If I have any independent features like this is mine, let's say size of the house and price of the house.  If there is any such scenario, problem statement and I have to make a model which can detect the price of the house.  So our main aim is to find out the best fit line."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 85.0,
+            "end": 116.0,
+            "text": " So we will call this as best fit line.  Now we can say best fit line from different equations like y is equal to mx plus c, y is equal to beta 0 plus beta 1 multiplied by x1.  And in this we specifically use cost function 1 by 2n multiplied by summation of i is equal to 1 to n yi minus y hat whole square.  y hat is basically the predicted points of best fit line.  And if we have to say this cost function, we call it mean squared error."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 116.0,
+            "end": 145.0,
+            "text": " Similarly, there can be other cost functions like mean absolute error which we also call as loss function.  Now this is linear regression and with this you will also know that if we have slope on the right side,  which is the slope of this, like here specifically slope is beta 0 plus beta 1.  We can also write slope like this.  We can also write this equation in another way, y is equal to theta 0 plus theta 1 multiplied by x."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 145.0,
+            "end": 176.0,
+            "text": " So here theta 0 and theta 1 are slopes and theta 0 is intercept.  So we specifically call this as intercept and we call this as coefficient or slope.  So if I plot this slope here with loss function or cost function, then what type of gradient descent we get?  We get an inverted bell curve.  So we call this as gradient descent and our aim is always that slope comes in a global minima point."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 176.0,
+            "end": 198.0,
+            "text": " So when it comes here, it means that our best fit line is constructed or comes near this region.  So this is the aim of linear regression.  Now ridge regression which we also call as L2 regularization, what is its main aim?  We basically use this to reduce overfitting.  To reduce overfitting, we use ridge regression."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 198.0,
+            "end": 222.0,
+            "text": " Now let's say that there are two points in my training data set.  If I make this as best fit line, then it can be like this that if my new test point comes like this,  then you know that training error is less but if I think according to test data point,  then you will see that error is very high.  So what does it mean?"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 222.0,
+            "end": 247.0,
+            "text": " If accuracy is high with my training data set, then I will specifically say that this is an overfitting condition.  Overfitting is happening here because usually error is very high in my test data point.  So what can I do to fix this?  To fix this, we should not construct such a best fit line.  Instead, we should experiment that some line should come like this or like this so that"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 247.0,
+            "end": 261.0,
+            "text": " it can properly cater training and test data points.  So what do we do for this?  Cost function will remain the same as we have defined above.  Cost function of linear regression will remain the same.  We will use the same cost function here also."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 261.0,
+            "end": 276.0,
+            "text": " But with this, we add additional things.  One is lambda.  We call this lambda and in this video, I will also tell you what is the relationship between lambda and slope.  And how is overfitting specifically decreasing here?  Now assume that I have lambda here."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 276.0,
+            "end": 294.0,
+            "text": " Summation of i is equal to 1 to n, slope becomes square.  So when we multiply this with this, then what will happen?  This best fit line, not only best fit line, some more lines will also be created which  will properly match in training and test data set.  Now we will see an example here."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 294.0,
+            "end": 320.0,
+            "text": " Now let's say that if I consider this as best fit line, then obviously my value will be 0.  Because if I am considering best fit line, yi minus y hat is obviously going to be 0.  This error is going to be 0.  Now when my best fit line is coming and it is 0, then I will not stop here.  What I will do here is I will add lambda multiplied by slope square."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 320.0,
+            "end": 346.0,
+            "text": " And always remember that this slope square will be of one or two coefficients.  It will be of all coefficients.  If I have some such equations, if I write here y hat is equal to theta 0 plus theta 1 x1 plus theta 2 x2 plus theta 3 x3.  Let's say I have three coefficients.  So what will happen is we will write it like this, theta 1 square plus theta 2 square plus theta 3 square."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 346.0,
+            "end": 364.0,
+            "text": " Something like this will happen.  So this means we will add the slope properly.  Now what will happen like this, whenever we write like this, our loss will not be 0, our cost function will not be 0.  Here some values will definitely come.  Let's say I have initialized my lambda value and lambda is a hyper parameter."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 364.0,
+            "end": 385.0,
+            "text": " Here lambda is a hyper parameter.  Lambda is a hyper parameter.  Hyper parameter means we will try some experiments with grids and CVs which lambda value is perfect for this.  So here some lambda value came and then some slope value came.  What will happen with this, some value will come here."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 385.0,
+            "end": 399.0,
+            "text": " Plus positive value or negative value will come.  But we always have to consider that we have to reduce this value again.  So cost function will not stop there.  My training process will not stop here when the best fit line comes.  It will continue."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 399.0,
+            "end": 420.0,
+            "text": " So that's why I am saying that I have made all these videos in detail in my channel.  You definitely watch.  So that's why I am doing revision here.  Now you have to know the most important thing and this is a very important interview question.  What is the relation between my lambda and slope here in ridge regression and how is it reducing overfitting."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 420.0,
+            "end": 454.0,
+            "text": " Now see guys, we saw here that we are getting bell curve here.  So if I put some values in the consider of my theta which is my slope and cost function.  So here my value will come 0, 0, 0.2, 0.4, 0.6, 0.8 and 1.0.  Let's say this is my coefficient value.  In this related I plot cost function of this ridge regression."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 454.0,
+            "end": 470.0,
+            "text": " So let's say if my lambda value is 0.  What does it mean if lambda value is 0?  We are taking specifically linear regression only.  Because 0 multiplied by this will be 0.  So if my lambda value is 0 then here when I plot,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 470.0,
+            "end": 493.0,
+            "text": " The gradient descent plot is something like this.  Let's say my lambda with respect to lambda is equal to 0, something like this is plotted.  So I write here with lambda is equal to 0, my equation is like this.  So this is specifically of my simple linear regression.  Lambda is equal to 0."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 493.0,
+            "end": 511.0,
+            "text": " If I increase the value of lambda and plot it again,  Then you will see that my line will be something like this.  If my lambda is equal to 10 then my line will be something like this.  And gradient descent will go up.  So this is my lambda is equal to 10."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 511.0,
+            "end": 530.0,
+            "text": " So what is the difference between this line and this line?  See guys, if I am multiplying lambda with slope square,  So obviously if you plot here,  If you plot here lambda is equal to 10 and slope square,  Slope square will be the same slope or another slope."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 530.0,
+            "end": 550.0,
+            "text": " And when you plot those points in theta and cost function,  You will see that gradient descent will go up.  If I keep doing this and construct with lambda is equal to 20 and 40,  Then you will see that this pattern will be drawn.  If my lambda is equal to 40, then my pattern will go up like this."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 550.0,
+            "end": 577.0,
+            "text": " But always remember that this value will not be 0, it will come near 0.  Now how are you doing reduce over fitting here?  Let's say that my equation was initially something like this.  Let's say that my equation h theta of x has values like this.  Let's say that theta 0 plus theta 1 x1 plus theta 2 x2 plus theta 3 x3."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 577.0,
+            "end": 595.0,
+            "text": " Here I am thinking that I have three independent features.  If my theta 1, I focus here on theta 1, theta 2, and theta 3.  If my theta 1 is initially linear regression when lambda is equal to 0,  In linear regression, let's say it is like this.  I will take an example in this case."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 595.0,
+            "end": 615.0,
+            "text": " I will say 0.36 x1 plus 0.48 x2 plus 0.59 x3.  It is like this.  My theta 1 is this much, my theta 2 is this much, and my theta 3 is this much.  Let's consider.  If I put lambda here, then what will happen?"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 615.0,
+            "end": 637.0,
+            "text": " The value of this coefficient will be reduced a little.  The value of this coefficient will be reduced a little but it will never be 0.  When it is reducing, we will see that the highly correlated coefficient,  What is this value 0.48?  One unit movement of x2 will involve 0.48 movement in the y-axis."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 637.0,
+            "end": 662.0,
+            "text": " This is what it specifically says.  So, the one who moves the most, according to him, the value of this coefficient will be reduced.  It will go to 0.2, it will reduce but it will never be 0.  If it is 0, then that feature will be deleted.  And always remember that whenever I apply L2 regularization in ridge regression,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 662.0,
+            "end": 680.0,
+            "text": " My global minima is shifting from the point here.  It is shifting to a lesser number.  But it will never be 0.  And our main aim is to select a lambda value of this kind,  Which gives us a line of this type which is not overfitting."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 680.0,
+            "end": 700.0,
+            "text": " And reduce overfitting.  Here we will play with lambda and slope square.  Here is a very important interview question, you should always observe this.  As the value of lambda is increasing, you will see that this cost function,  The value of this slope, you will see the value of this slope, it will keep reducing."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 700.0,
+            "end": 716.0,
+            "text": " So this relation is very important.  If I talk about ridge, then the third one will be my lasso.  What do we do in lasso regression?  Which regularization do we use specifically here?  Here we say L1 regularization."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 716.0,
+            "end": 736.0,
+            "text": " Now everything is the same in L1 regularization.  We use its purpose specifically in feature selection.  Now what should be the cost function in feature selection?  Cost function is very easy, it will be same as this.  Here I write 1 by 2n summation of i is equal to 1 to n."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 736.0,
+            "end": 762.0,
+            "text": " Y of i minus Y of hat whole square plus lambda multiplied by absolute value.  Here I write summation of i is equal to 1 to n absolute value of slope.  Now how does this help you in feature selection?  See, it is very important.  If I construct the same type of graph here, which will be of my theta and cost function."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 762.0,
+            "end": 795.0,
+            "text": " When my lambda is equal to 0, then obviously I will get a bell curve like this.  Let's say this is my 0, this is my 0, this is my 0.2, this is my 0.4, this is my 0.6, this is my 0.8, this is 1.0.  Now understand, our aim is obviously to come here.  Now here you will see that whenever I increase the value of lambda in lasso regression,  then what will happen, my next lambda value will be something like this."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 795.0,
+            "end": 820.0,
+            "text": " If I am in lambda is equal to 10, then what will happen, it will make a curve like this.  So this is my lambda is equal to 10.  Now see here, the global minima is shifting, but it will shift like this,  the value of theta will become 0 in the case of lasso regression.  So if I keep adding 4-5 of this type, see, I will show you how it happens."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 820.0,
+            "end": 838.0,
+            "text": " If my lambda is equal to 10, then my next line will be something like this.  And this is done, I am drawing like this.  Now suppose I have taken lambda is equal to 20,  now in the case of lambda is equal to 20, what will happen, I will go down like this,  and again I will make a line like this from here."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 838.0,
+            "end": 861.0,
+            "text": " If I take lambda is equal to 40, then I will make another line which will be something like this.  Now here it will be restricted to 0 and it will keep on increasing like this.  Now here you have to understand why it became 0.  Because in lasso we take absolute value of slope.  And when we are constructing the value of theta and cost function,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 861.0,
+            "end": 880.0,
+            "text": " then what it will do, it will definitely reduce some coefficients,  but some coefficients which are not at all correlated,  its value will be absolutely 0.  Now in this particular case, when I am taking lambda is equal to 20,  what it has done to the slopes which are small, it has made them 0."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 880.0,
+            "end": 910.0,
+            "text": " And when it is making 0, what does it mean,  see if you have, I have an equation, I will write it here in such values.  0.02x1 plus 0.48x2 plus 0.96x3 plus beta 0 let's say 0.45.  Now what it will do here, when we apply this lasso regression,  then it will make 0.02x1 equal to 0."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 910.0,
+            "end": 931.0,
+            "text": " Why it will make 0, because it is not highly correlated.  So I applied lambda and slope, so it became 0.  Its value which is highly correlated, its value will be reduced.  Let's say 0.35x2, its value will be 0.67x3, I am telling you the example and its value will be same.  Now when it happens like this, then in short this feature is deleted,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 931.0,
+            "end": 950.0,
+            "text": " which was not really related, it was not correlated.  Its correlation was very less, correlation you see,  correlation was very less in this, why here, 0.02 was the correlation.  So what happened because of this, your values,  your features which are not highly correlated with the output feature,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 950.0,
+            "end": 965.0,
+            "text": " that basically, in the process of feature selection,  the whole feature is deleted.  Now what is happening here, I will use only x2 and x3 in lasso regression.  And this we call L1 regularization.  Always remember, this graph is very important, theta and cost function."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 965.0,
+            "end": 981.0,
+            "text": " Now in this theta and cost function, always remember whenever I plot,  some values will be like this only.  But some features will be restricted in 0.  In this case, they will not be restricted in 0,  they will be nearer to 0 but never 0."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 981.0,
+            "end": 998.0,
+            "text": " So that's why we specifically say,  released regression reduces overfitting, lasso regression reduces feature selection.  Now in the next one, very important, which is today's topic,  which was a 5 minute topic, that is elastic net.  Now what is there in elastic net regression,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 998.0,
+            "end": 1018.0,
+            "text": " we will do two things specifically here,  one is reduce, here we will do two tasks,  one task is reduce overfitting,  and the second task is feature selection.  So we will do both these tasks in this,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 1018.0,
+            "end": 1032.0,
+            "text": " and this is very simple, if I directly write the cost function,  then you will understand.  So what will be the cost function, 1 by 2n,  summation of i is equal to 1 to n,  h theta of x, or y of i minus y of i hat whole square,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 1032.0,
+            "end": 1046.0,
+            "text": " plus lambda 1,  summation of i is equal to 1 to n,  slope square,  plus lambda 2,  summation of i is equal to 1 to n,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 1046.0,
+            "end": 1058.0,
+            "text": " slope,  magnitude of slope, or absolute value of slope.  Now what are we doing here, we are combining both of them,  in a very simple way,  what will this do specifically,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 1058.0,
+            "end": 1076.0,
+            "text": " this will prevent overfitting,  and what does this do,  this basically prevents,  it actually performs feature selection.  So I hope you have understood this,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 1076.0,
+            "end": 1093.0,
+            "text": " so this actually performs feature selection.  So when we combine these two,  in short, this is called elastic net.  And we have understood how overfitting is reduced,  and we have also understood how feature selection is done in lasso regression."
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 1093.0,
+            "end": 1106.0,
+            "text": " Always remember, the slope that we will make,  gradient descent slope,  this we basically make according to theta and cost function.  So I hope you have liked this video,  please make sure that you subscribe to the channel,"
+        },
+        {
+            "number": "07",
+            "title": "ElasticNet Regression Machine Learning Algorithm Explained In Hindi",
+            "start": 1106.0,
+            "end": 1113.0,
+            "text": " and if there are any queries, definitely ask,  I will be there to answer.  This was it for my side, thank you, bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, in today's video we are going to discuss about a new machine learning algorithm which we call Elastic Net Regression. Now to know Elastic Net Regression in a proper way, you need to know Simple Linear Regression, Multiple Linear Regression, Ridge and Lasso Regression. If you know all these things then we basically combine Ridge and Lasso to make Elastic Net. But if you still don't know in depth then I will revise Ridge, Lasso and Simple here. Accordingly, we will try to read Elastic Net. So let me share my blackboard with you because I always write here. Please make sure you watch the whole video till the end. Watch it very carefully and make sure you subscribe to the channel. Also press the bell notification icon because I am making the whole syllabus of data science in depth in my Hindi channel. So let's know about Elastic Net but before that we will know about linear regression. What is our aim in linear regression? If I have any independent features like this is mine, let's say size of the house and price of the house. If there is any such scenario, problem statement and I have to make a model which can detect the price of the house. So our main aim is to find out the best fit line. So we will call this as best fit line. Now we can say best fit line from different equations like y is equal to mx plus c, y is equal to beta 0 plus beta 1 multiplied by x1. And in this we specifically use cost function 1 by 2n multiplied by summation of i is equal to 1 to n yi minus y hat whole square. y hat is basically the predicted points of best fit line. And if we have to say this cost function, we call it mean squared error. Similarly, there can be other cost functions like mean absolute error which we also call as loss function. Now this is linear regression and with this you will also know that if we have slope on the right side, which is the slope of this, like here specifically slope is beta 0 plus beta 1. We can also write slope like this. We can also write this equation in another way, y is equal to theta 0 plus theta 1 multiplied by x. So here theta 0 and theta 1 are slopes and theta 0 is intercept. So we specifically call this as intercept and we call this as coefficient or slope. So if I plot this slope here with loss function or cost function, then what type of gradient descent we get? We get an inverted bell curve. So we call this as gradient descent and our aim is always that slope comes in a global minima point. So when it comes here, it means that our best fit line is constructed or comes near this region. So this is the aim of linear regression. Now ridge regression which we also call as L2 regularization, what is its main aim? We basically use this to reduce overfitting. To reduce overfitting, we use ridge regression. Now let's say that there are two points in my training data set. If I make this as best fit line, then it can be like this that if my new test point comes like this, then you know that training error is less but if I think according to test data point, then you will see that error is very high. So what does it mean? If accuracy is high with my training data set, then I will specifically say that this is an overfitting condition. Overfitting is happening here because usually error is very high in my test data point. So what can I do to fix this? To fix this, we should not construct such a best fit line. Instead, we should experiment that some line should come like this or like this so that it can properly cater training and test data points. So what do we do for this? Cost function will remain the same as we have defined above. Cost function of linear regression will remain the same. We will use the same cost function here also. But with this, we add additional things. One is lambda. We call this lambda and in this video, I will also tell you what is the relationship between lambda and slope. And how is overfitting specifically decreasing here? Now assume that I have lambda here. Summation of i is equal to 1 to n, slope becomes square. So when we multiply this with this, then what will happen? This best fit line, not only best fit line, some more lines will also be created which will properly match in training and test data set. Now we will see an example here. Now let's say that if I consider this as best fit line, then obviously my value will be 0. Because if I am considering best fit line, yi minus y hat is obviously going to be 0. This error is going to be 0. Now when my best fit line is coming and it is 0, then I will not stop here. What I will do here is I will add lambda multiplied by slope square. And always remember that this slope square will be of one or two coefficients. It will be of all coefficients. If I have some such equations, if I write here y hat is equal to theta 0 plus theta 1 x1 plus theta 2 x2 plus theta 3 x3. Let's say I have three coefficients. So what will happen is we will write it like this, theta 1 square plus theta 2 square plus theta 3 square. Something like this will happen. So this means we will add the slope properly. Now what will happen like this, whenever we write like this, our loss will not be 0, our cost function will not be 0. Here some values will definitely come. Let's say I have initialized my lambda value and lambda is a hyper parameter. Here lambda is a hyper parameter. Lambda is a hyper parameter. Hyper parameter means we will try some experiments with grids and CVs which lambda value is perfect for this. So here some lambda value came and then some slope value came. What will happen with this, some value will come here. Plus positive value or negative value will come. But we always have to consider that we have to reduce this value again. So cost function will not stop there. My training process will not stop here when the best fit line comes. It will continue. So that's why I am saying that I have made all these videos in detail in my channel. You definitely watch. So that's why I am doing revision here. Now you have to know the most important thing and this is a very important interview question. What is the relation between my lambda and slope here in ridge regression and how is it reducing overfitting. Now see guys, we saw here that we are getting bell curve here. So if I put some values in the consider of my theta which is my slope and cost function. So here my value will come 0, 0, 0.2, 0.4, 0.6, 0.8 and 1.0. Let's say this is my coefficient value. In this related I plot cost function of this ridge regression. So let's say if my lambda value is 0. What does it mean if lambda value is 0? We are taking specifically linear regression only. Because 0 multiplied by this will be 0. So if my lambda value is 0 then here when I plot, The gradient descent plot is something like this. Let's say my lambda with respect to lambda is equal to 0, something like this is plotted. So I write here with lambda is equal to 0, my equation is like this. So this is specifically of my simple linear regression. Lambda is equal to 0. If I increase the value of lambda and plot it again, Then you will see that my line will be something like this. If my lambda is equal to 10 then my line will be something like this. And gradient descent will go up. So this is my lambda is equal to 10. So what is the difference between this line and this line? See guys, if I am multiplying lambda with slope square, So obviously if you plot here, If you plot here lambda is equal to 10 and slope square, Slope square will be the same slope or another slope. And when you plot those points in theta and cost function, You will see that gradient descent will go up. If I keep doing this and construct with lambda is equal to 20 and 40, Then you will see that this pattern will be drawn. If my lambda is equal to 40, then my pattern will go up like this. But always remember that this value will not be 0, it will come near 0. Now how are you doing reduce over fitting here? Let's say that my equation was initially something like this. Let's say that my equation h theta of x has values like this. Let's say that theta 0 plus theta 1 x1 plus theta 2 x2 plus theta 3 x3. Here I am thinking that I have three independent features. If my theta 1, I focus here on theta 1, theta 2, and theta 3. If my theta 1 is initially linear regression when lambda is equal to 0, In linear regression, let's say it is like this. I will take an example in this case. I will say 0.36 x1 plus 0.48 x2 plus 0.59 x3. It is like this. My theta 1 is this much, my theta 2 is this much, and my theta 3 is this much. Let's consider. If I put lambda here, then what will happen? The value of this coefficient will be reduced a little. The value of this coefficient will be reduced a little but it will never be 0. When it is reducing, we will see that the highly correlated coefficient, What is this value 0.48? One unit movement of x2 will involve 0.48 movement in the y-axis. This is what it specifically says. So, the one who moves the most, according to him, the value of this coefficient will be reduced. It will go to 0.2, it will reduce but it will never be 0. If it is 0, then that feature will be deleted. And always remember that whenever I apply L2 regularization in ridge regression, My global minima is shifting from the point here. It is shifting to a lesser number. But it will never be 0. And our main aim is to select a lambda value of this kind, Which gives us a line of this type which is not overfitting. And reduce overfitting. Here we will play with lambda and slope square. Here is a very important interview question, you should always observe this. As the value of lambda is increasing, you will see that this cost function, The value of this slope, you will see the value of this slope, it will keep reducing. So this relation is very important. If I talk about ridge, then the third one will be my lasso. What do we do in lasso regression? Which regularization do we use specifically here? Here we say L1 regularization. Now everything is the same in L1 regularization. We use its purpose specifically in feature selection. Now what should be the cost function in feature selection? Cost function is very easy, it will be same as this. Here I write 1 by 2n summation of i is equal to 1 to n. Y of i minus Y of hat whole square plus lambda multiplied by absolute value. Here I write summation of i is equal to 1 to n absolute value of slope. Now how does this help you in feature selection? See, it is very important. If I construct the same type of graph here, which will be of my theta and cost function. When my lambda is equal to 0, then obviously I will get a bell curve like this. Let's say this is my 0, this is my 0, this is my 0.2, this is my 0.4, this is my 0.6, this is my 0.8, this is 1.0. Now understand, our aim is obviously to come here. Now here you will see that whenever I increase the value of lambda in lasso regression, then what will happen, my next lambda value will be something like this. If I am in lambda is equal to 10, then what will happen, it will make a curve like this. So this is my lambda is equal to 10. Now see here, the global minima is shifting, but it will shift like this, the value of theta will become 0 in the case of lasso regression. So if I keep adding 4-5 of this type, see, I will show you how it happens. If my lambda is equal to 10, then my next line will be something like this. And this is done, I am drawing like this. Now suppose I have taken lambda is equal to 20, now in the case of lambda is equal to 20, what will happen, I will go down like this, and again I will make a line like this from here. If I take lambda is equal to 40, then I will make another line which will be something like this. Now here it will be restricted to 0 and it will keep on increasing like this. Now here you have to understand why it became 0. Because in lasso we take absolute value of slope. And when we are constructing the value of theta and cost function, then what it will do, it will definitely reduce some coefficients, but some coefficients which are not at all correlated, its value will be absolutely 0. Now in this particular case, when I am taking lambda is equal to 20, what it has done to the slopes which are small, it has made them 0. And when it is making 0, what does it mean, see if you have, I have an equation, I will write it here in such values. 0.02x1 plus 0.48x2 plus 0.96x3 plus beta 0 let's say 0.45. Now what it will do here, when we apply this lasso regression, then it will make 0.02x1 equal to 0. Why it will make 0, because it is not highly correlated. So I applied lambda and slope, so it became 0. Its value which is highly correlated, its value will be reduced. Let's say 0.35x2, its value will be 0.67x3, I am telling you the example and its value will be same. Now when it happens like this, then in short this feature is deleted, which was not really related, it was not correlated. Its correlation was very less, correlation you see, correlation was very less in this, why here, 0.02 was the correlation. So what happened because of this, your values, your features which are not highly correlated with the output feature, that basically, in the process of feature selection, the whole feature is deleted. Now what is happening here, I will use only x2 and x3 in lasso regression. And this we call L1 regularization. Always remember, this graph is very important, theta and cost function. Now in this theta and cost function, always remember whenever I plot, some values will be like this only. But some features will be restricted in 0. In this case, they will not be restricted in 0, they will be nearer to 0 but never 0. So that's why we specifically say, released regression reduces overfitting, lasso regression reduces feature selection. Now in the next one, very important, which is today's topic, which was a 5 minute topic, that is elastic net. Now what is there in elastic net regression, we will do two things specifically here, one is reduce, here we will do two tasks, one task is reduce overfitting, and the second task is feature selection. So we will do both these tasks in this, and this is very simple, if I directly write the cost function, then you will understand. So what will be the cost function, 1 by 2n, summation of i is equal to 1 to n, h theta of x, or y of i minus y of i hat whole square, plus lambda 1, summation of i is equal to 1 to n, slope square, plus lambda 2, summation of i is equal to 1 to n, slope, magnitude of slope, or absolute value of slope. Now what are we doing here, we are combining both of them, in a very simple way, what will this do specifically, this will prevent overfitting, and what does this do, this basically prevents, it actually performs feature selection. So I hope you have understood this, so this actually performs feature selection. So when we combine these two, in short, this is called elastic net. And we have understood how overfitting is reduced, and we have also understood how feature selection is done in lasso regression. Always remember, the slope that we will make, gradient descent slope, this we basically make according to theta and cost function. So I hope you have liked this video, please make sure that you subscribe to the channel, and if there are any queries, definitely ask, I will be there to answer. This was it for my side, thank you, bye."
+}

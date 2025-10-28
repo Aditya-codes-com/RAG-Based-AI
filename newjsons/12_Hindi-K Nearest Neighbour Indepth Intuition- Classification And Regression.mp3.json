@@ -1,0 +1,586 @@
+{
+    "chunks": [
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 0.0,
+            "end": 17.400000000000002,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue our machine learning playlist.  In the last video, we saw what is a Naive Bias Classifier.  We tried to understand its math, which is called Bayes' Theorem.  We tried to understand that and we found out that"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 17.400000000000002,
+            "end": 40.4,
+            "text": " how can we find the probability of a specific outcome using Naive Bias.  And specifically, we solved a problem statement for that.  In this video, we will discuss about K-Nearest Neighbour Machine Learning Algorithm.  And this is a machine learning algorithm which we can use for both  classification problem statement and regression problem statement."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 40.4,
+            "end": 55.0,
+            "text": " So, without wasting any time, let's start.  But before that, if you are new to my channel,  please make sure you subscribe the channel.  And always watch every video till the end  because I am making all these videos in great detail."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 55.2,
+            "end": 71.2,
+            "text": " So, let's start.  So, let's start.  This K-Nearest Neighbour, which we also call KNN algorithm,  if we want to solve this,  then it can be used in two types of problem statement."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 71.2,
+            "end": 90.4,
+            "text": " One is Classified Classification Problem Statement,  which we have seen in supervised machine learning  that there are different types of classification and regression.  So, in classification, you have a fixed number of outcomes  in the output variable and based on the input data,"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 90.4,
+            "end": 110.4,
+            "text": " you have to identify which output can be used for that.  So, if I take a problem statement,  let's say I have a feature F1, F2 and my output is according to this.  First of all, we will start with a simple classification problem  and we will understand how KNN works."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 110.60000000000001,
+            "end": 124.60000000000001,
+            "text": " So, this was my classification problem statement.  So, here I will have some input,  and according to that, my output is 1, 0, 2,  and there can be any number of categories.  But always remember that in classification problem statement,"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 124.60000000000001,
+            "end": 142.79999999999998,
+            "text": " there will be a fixed number of categories.  It will be a fixed number of categories.  So, this was my problem statement.  So, if I have to solve this,  and I am taking only two features,"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 142.79999999999998,
+            "end": 156.79999999999998,
+            "text": " I am taking two features because  I can make some diagrams in two dimensions  and explain the math clearly.  It is not that there should be only two features in your dataset,  there can be any number of features to solve this."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 156.79999999999998,
+            "end": 173.0,
+            "text": " So, first of all, let's say I make this in a 2D diagram.  This will be my F1 feature,  and this will be my F2 feature.  Now, according to F1 and F2 features,  let's say we have populated this."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 173.0,
+            "end": 187.0,
+            "text": " This is one classification category.  Let's say I have made many more categories here  and I have populated this.  And one type of category,  like what is my output here?"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 187.0,
+            "end": 202.2,
+            "text": " It is 1's and 0's, right?  Let's say I am specifying 1's in white color  and 0's category in a different color,  which is this.  I have specified this yellow color."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 202.2,
+            "end": 216.2,
+            "text": " So, you can clearly see here  that I have two different types of data points.  If I talk about algorithms like logistic regression,  then what we did in logistic regression  was also a classification problem."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 216.39999999999998,
+            "end": 224.39999999999998,
+            "text": " So, what we did in this was  we used to find a straight line  and according to that,  we used to find a linearly separable line  and classify it,"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 224.39999999999998,
+            "end": 234.39999999999998,
+            "text": " whichever new data point comes.  So, let's say this is my training data set.  Now, what will be my model?  It will be trained in this.  It will be trained in the entire data points."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 234.39999999999998,
+            "end": 243.39999999999998,
+            "text": " Where my feature,  here I have specified F1 and F2,  can be any number.  Here I am taking two features  because I am making a 2D diagram here."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 243.39999999999998,
+            "end": 256.6,
+            "text": " This is my 2D diagram.  So, we can clearly see this.  Now, let's take a point of a new test data.  Now, what do we do with the new test data point?  Let's say that the data point comes here."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 256.6,
+            "end": 270.6,
+            "text": " It comes here.  So, now our task will be  that we have to identify using KNN  that in which category does it belong?  Whether it belongs to 1?"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 270.6,
+            "end": 285.8,
+            "text": " This white point is my entire 1s.  These yellow points are my entire 0s.  So, I have to find out  in which category this new test data point falls.  Either it falls in this category"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 285.8,
+            "end": 298.8,
+            "text": " or in this category.  So, what mechanism does KNN use  to find out  in which category the new test data point  based on this training data set falls?"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 298.8,
+            "end": 313.0,
+            "text": " So, its funda is very simple.  KNN finds out  a k value.  This k value is a hyperparameter.  So, I will write here"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 313.0,
+            "end": 325.0,
+            "text": " that it is a hyperparameter.  Let's say that my k value is 5.  Let's say that I am initializing  and my k value is 5.  How do we initialize?"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 325.0,
+            "end": 338.2,
+            "text": " We will see this in practical  because it is a hyperparameter.  So, this value can be 1, 2, 3, 4, 5, 6, 7, 8, infinity.  It can be any value.  So, how do we find out this value?"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 338.2,
+            "end": 348.2,
+            "text": " We will find out through coding.  There is no need to take tension about it.  Here, we will understand in-depth intuition.  Let's say that I found out  that my hyperparameter tuning"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 348.2,
+            "end": 360.4,
+            "text": " is 5.  So, when k value is 5,  then this new test data point  will see its 5 nearest data points.  So, I will write here"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 360.4,
+            "end": 376.4,
+            "text": " 5 nearest data points.  So, if I want to see 5 nearest data points,  let's say that I am seeing  this is my nearest data point,  this is my second nearest data point,"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 376.4,
+            "end": 386.4,
+            "text": " this is third, this is fourth,  and this is fifth.  So, what will be my first step?  I am writing it here.  You will understand clearly."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 386.59999999999997,
+            "end": 400.59999999999997,
+            "text": " We have found out the value of k.  In the second step,  we will find out  k nearest data points.  We will understand it step by step."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 402.59999999999997,
+            "end": 412.59999999999997,
+            "text": " Now, in the third step,  it will say that  you find out  which category the maximum data points  belong to out of these 5 nearest data points."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 412.59999999999997,
+            "end": 422.8,
+            "text": " Whether it belongs to zeros  or whether it belongs to ones.  So, if we see here,  the point of ones  belongs to two nearest data points."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 424.8,
+            "end": 434.8,
+            "text": " Because this is one data point  and this is another data point.  If I consider the zeros,  then how many data points are there?  See, the nearest data points are"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 434.8,
+            "end": 445.0,
+            "text": " 1, 2, and 3.  So, here you get 3 in zeros.  So, if you see here,  this is what we were looking for.  The third point says"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 445.0,
+            "end": 457.0,
+            "text": " which category the maximum number  of nearest data points belong to.  So, here you can clearly see  that it is belonging to zeros.  How is this found out?"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 457.0,
+            "end": 467.0,
+            "text": " Distance is calculated from here.  How is it found out  which is the nearest data point?  It is very simple.  We find out the distance."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 467.0,
+            "end": 477.2,
+            "text": " I will tell you how distance is calculated.  For distance,  we use two mechanisms.  It can be any one of them.  One is Euclidean distance."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 483.2,
+            "end": 497.2,
+            "text": " And the other one is  Manhattan distance.  I will make a detailed video  on this in some time.  But let's understand this."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 497.2,
+            "end": 507.4,
+            "text": " Euclidean distance and Manhattan distance.  Euclidean distance says  if I have two data points  let's say I have indicated  my data point X1, Y1"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 507.4,
+            "end": 521.4,
+            "text": " and my data point X2, Y2.  If I have to calculate  the distance of these two,  I will create a straight line.  To calculate the distance of these two,"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 521.4,
+            "end": 533.6,
+            "text": " the formula is  root of  X2 minus X1  plus Y2 minus Y1  How did I get this formula?"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 533.6,
+            "end": 545.6,
+            "text": " It is very simple.  X2 X1 whole square  plus Y2 minus Y1  whole square.  How did I find this out?"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 545.6,
+            "end": 555.6,
+            "text": " It is very simple.  Whenever you have two data points,  you will create a hypotenuse line.  This is your adjacent line.  This is your opposite side."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 555.8000000000001,
+            "end": 565.8000000000001,
+            "text": " This is your hypotenuse.  Usually,  according to the hypotenuse,  you use this formula  which we have studied in school."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 565.8000000000001,
+            "end": 575.8000000000001,
+            "text": " It is very simple.  Root of X2 minus X1 whole square  plus Y2 minus Y1 whole square.  Similarly, according to Manhattan distance,  if you have to find out"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 575.8000000000001,
+            "end": 586.0,
+            "text": " these two data points,  they do not directly hold the hypotenuse  for Manhattan distance.  They basically calculate  distance."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 586.0,
+            "end": 598.0,
+            "text": " First, they calculate distance from here to here  and then from here to here.  Usually, in many scenarios,  we use Euclidean distance.  I will show many examples"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 598.0,
+            "end": 608.0,
+            "text": " in the future  when I will make a dedicated video  on where exactly Manhattan distance is used.  I hope you have understood  the differences."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 608.0,
+            "end": 618.2,
+            "text": " Let's say that we have taken Euclidean distance.  Based on that,  your nearest neighbor is maximum in zeros.  What will your nearest neighbor do?  It will tell you"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 618.2,
+            "end": 628.2,
+            "text": " that your nearest neighbor  is of yellow color.  That means it belongs to zeros.  That is why you also belong  to the same category."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 628.2,
+            "end": 638.2,
+            "text": " Very simple.  This way,  your new test data point is identified  based on the k value  that which is your nearest data point"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 638.2,
+            "end": 648.4000000000001,
+            "text": " and in which category you belong.  Very simple.  This is all.  This is your classification.  Let's say that I have taken"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 648.4000000000001,
+            "end": 658.4000000000001,
+            "text": " a regression problem statement.  If I take a regression problem statement,  let's say that  I have a regression problem  in house pricing data set."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 658.4000000000001,
+            "end": 668.4000000000001,
+            "text": " House pricing data set.  In house pricing,  let's say that  the size of the house  and rooms of the house"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 668.6,
+            "end": 678.6,
+            "text": " and my output feature will be  price of the house.  Here, you will have different values  and based on that,  your price will be"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 678.6,
+            "end": 688.6,
+            "text": " $1 million  $2 million  $2 million  There are different values like this.  There are no fixed categories."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 688.6,
+            "end": 698.8000000000001,
+            "text": " There are continuous values.  Here,  there is a continuous value.  Whenever there is a continuous value,  you can call it a regression problem."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 700.8000000000001,
+            "end": 710.8000000000001,
+            "text": " Similarly,  if I make a chart here,  this is your data point.  This is your size.  This is your room."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 710.8000000000001,
+            "end": 724.8000000000001,
+            "text": " According to this,  many data points are plotted  here with different values.  Now,  let's say that I have a new test data."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 725.0,
+            "end": 735.0,
+            "text": " In this test data,  I have plotted two values  which are room size  and this one.  Now, let's say that"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 735.0,
+            "end": 745.0,
+            "text": " my point is somewhere here  according to my room and size.  This is my new point.  Now, I have to find out  what will be the price of the house."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 745.0,
+            "end": 755.2,
+            "text": " To find out this,  I will use a very simple technique.  Again, let's say that my K value is 5.  How did I find out?  I will use a hyperparameter tuning"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 755.2,
+            "end": 765.2,
+            "text": " which I will use in the next video.  I will make it very practical.  I will use linear regression,  logistics,  KNN,"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 765.2,
+            "end": 777.2,
+            "text": " along with metrics.  What will K nearest point do?  It will find my nearest 5 data points.  Let's say that  this is 1, this is 1,"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 777.2,
+            "end": 789.4000000000001,
+            "text": " this is 1, this is 1.  Here,  it will take an average of all the values  and my output  will be"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 789.4000000000001,
+            "end": 809.4000000000001,
+            "text": " average of this nearest data points.  Let's say that  this indicates 1.25 million dollars  and this indicates 2.25 million dollars  and this indicates"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 809.6,
+            "end": 819.6,
+            "text": " 75,000 dollars.  I will combine all the values  and calculate the average.  The size of the data point will be  the average of all the values."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 819.6,
+            "end": 829.6,
+            "text": " This is how  the average data points will be calculated.  Very simple.  I hope  you understood"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 829.6,
+            "end": 839.8000000000001,
+            "text": " how to use KNN  in classification and  in regression problem statement.  Let's see the limitations  of KNN."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 839.8000000000001,
+            "end": 849.8000000000001,
+            "text": " I will specifically  write limitations.  What will be the limitations of KNN?  First,  you won't be able to use it"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 849.8000000000001,
+            "end": 859.8000000000001,
+            "text": " efficiently with a huge data set.  This problem will be  created in a huge data set.  Why?  If I have more data points"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 859.8000000000001,
+            "end": 870.0,
+            "text": " and the value of K is more,  I have to calculate the distance every time.  Right?  It will obviously create a problem.  The second limitation"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 870.0,
+            "end": 880.0,
+            "text": " is  if there are  outliers,  then this algorithm  will be hugely impacted."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 880.0,
+            "end": 890.0,
+            "text": " Right?  Remember,  KNN is a powerful algorithm  but  it is sensitive to outliers."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 890.0,
+            "end": 900.2,
+            "text": " Sensitive to  outliers.  Third point,  it is also sensitive to  missing values."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 900.2,
+            "end": 910.2,
+            "text": " This is a very important point.  Let me draw  the second point  in the diagram.  Let's say,"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 910.2,
+            "end": 920.2,
+            "text": " I have some data points.  Let's say,  I have some data points.  It is not only  used for binary classification."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 920.2,
+            "end": 930.2,
+            "text": " It is also used for  classification of  the data points.  Let's say,  my second data point"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 930.2,
+            "end": 940.2,
+            "text": " is here.  Accordingly,  my second data point  is here.  Let's say,"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 940.2,
+            "end": 950.2,
+            "text": " my new test data  is here and  my value of K is 5.  So, 3 near data points  will come here and"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 950.2,
+            "end": 960.2,
+            "text": " the most number is  of that category.  So, it can consider that  green color belongs to this category.  But, it is specifically an outlier."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 960.2,
+            "end": 970.2,
+            "text": " Right?  Whenever there are outliers,  there are such problems.  I hope, you understood  the limitations"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 970.2,
+            "end": 980.2,
+            "text": " and I have explained everything.  In the coming video,  we will see decision tree,  XGBoost, AdaBoost,  RandomForest,"
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 980.2,
+            "end": 990.2,
+            "text": " and then we will start practical.  I will show practical  where I can explain you  with end-to-end deployment.  I hope, you liked this video."
+        },
+        {
+            "number": "12",
+            "title": "Hindi-K Nearest Neighbour Indepth Intuition- Classification And Regression",
+            "start": 990.2,
+            "end": 1000.2,
+            "text": " Please make sure to subscribe  and share this video with your friends.  This was it from my side.  I will see you all in the next video.  Have a great day. Thank you, OneDoll. Bye-bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue our machine learning playlist. In the last video, we saw what is a Naive Bias Classifier. We tried to understand its math, which is called Bayes' Theorem. We tried to understand that and we found out that how can we find the probability of a specific outcome using Naive Bias. And specifically, we solved a problem statement for that. In this video, we will discuss about K-Nearest Neighbour Machine Learning Algorithm. And this is a machine learning algorithm which we can use for both classification problem statement and regression problem statement. So, without wasting any time, let's start. But before that, if you are new to my channel, please make sure you subscribe the channel. And always watch every video till the end because I am making all these videos in great detail. So, let's start. So, let's start. This K-Nearest Neighbour, which we also call KNN algorithm, if we want to solve this, then it can be used in two types of problem statement. One is Classified Classification Problem Statement, which we have seen in supervised machine learning that there are different types of classification and regression. So, in classification, you have a fixed number of outcomes in the output variable and based on the input data, you have to identify which output can be used for that. So, if I take a problem statement, let's say I have a feature F1, F2 and my output is according to this. First of all, we will start with a simple classification problem and we will understand how KNN works. So, this was my classification problem statement. So, here I will have some input, and according to that, my output is 1, 0, 2, and there can be any number of categories. But always remember that in classification problem statement, there will be a fixed number of categories. It will be a fixed number of categories. So, this was my problem statement. So, if I have to solve this, and I am taking only two features, I am taking two features because I can make some diagrams in two dimensions and explain the math clearly. It is not that there should be only two features in your dataset, there can be any number of features to solve this. So, first of all, let's say I make this in a 2D diagram. This will be my F1 feature, and this will be my F2 feature. Now, according to F1 and F2 features, let's say we have populated this. This is one classification category. Let's say I have made many more categories here and I have populated this. And one type of category, like what is my output here? It is 1's and 0's, right? Let's say I am specifying 1's in white color and 0's category in a different color, which is this. I have specified this yellow color. So, you can clearly see here that I have two different types of data points. If I talk about algorithms like logistic regression, then what we did in logistic regression was also a classification problem. So, what we did in this was we used to find a straight line and according to that, we used to find a linearly separable line and classify it, whichever new data point comes. So, let's say this is my training data set. Now, what will be my model? It will be trained in this. It will be trained in the entire data points. Where my feature, here I have specified F1 and F2, can be any number. Here I am taking two features because I am making a 2D diagram here. This is my 2D diagram. So, we can clearly see this. Now, let's take a point of a new test data. Now, what do we do with the new test data point? Let's say that the data point comes here. It comes here. So, now our task will be that we have to identify using KNN that in which category does it belong? Whether it belongs to 1? This white point is my entire 1s. These yellow points are my entire 0s. So, I have to find out in which category this new test data point falls. Either it falls in this category or in this category. So, what mechanism does KNN use to find out in which category the new test data point based on this training data set falls? So, its funda is very simple. KNN finds out a k value. This k value is a hyperparameter. So, I will write here that it is a hyperparameter. Let's say that my k value is 5. Let's say that I am initializing and my k value is 5. How do we initialize? We will see this in practical because it is a hyperparameter. So, this value can be 1, 2, 3, 4, 5, 6, 7, 8, infinity. It can be any value. So, how do we find out this value? We will find out through coding. There is no need to take tension about it. Here, we will understand in-depth intuition. Let's say that I found out that my hyperparameter tuning is 5. So, when k value is 5, then this new test data point will see its 5 nearest data points. So, I will write here 5 nearest data points. So, if I want to see 5 nearest data points, let's say that I am seeing this is my nearest data point, this is my second nearest data point, this is third, this is fourth, and this is fifth. So, what will be my first step? I am writing it here. You will understand clearly. We have found out the value of k. In the second step, we will find out k nearest data points. We will understand it step by step. Now, in the third step, it will say that you find out which category the maximum data points belong to out of these 5 nearest data points. Whether it belongs to zeros or whether it belongs to ones. So, if we see here, the point of ones belongs to two nearest data points. Because this is one data point and this is another data point. If I consider the zeros, then how many data points are there? See, the nearest data points are 1, 2, and 3. So, here you get 3 in zeros. So, if you see here, this is what we were looking for. The third point says which category the maximum number of nearest data points belong to. So, here you can clearly see that it is belonging to zeros. How is this found out? Distance is calculated from here. How is it found out which is the nearest data point? It is very simple. We find out the distance. I will tell you how distance is calculated. For distance, we use two mechanisms. It can be any one of them. One is Euclidean distance. And the other one is Manhattan distance. I will make a detailed video on this in some time. But let's understand this. Euclidean distance and Manhattan distance. Euclidean distance says if I have two data points let's say I have indicated my data point X1, Y1 and my data point X2, Y2. If I have to calculate the distance of these two, I will create a straight line. To calculate the distance of these two, the formula is root of X2 minus X1 plus Y2 minus Y1 How did I get this formula? It is very simple. X2 X1 whole square plus Y2 minus Y1 whole square. How did I find this out? It is very simple. Whenever you have two data points, you will create a hypotenuse line. This is your adjacent line. This is your opposite side. This is your hypotenuse. Usually, according to the hypotenuse, you use this formula which we have studied in school. It is very simple. Root of X2 minus X1 whole square plus Y2 minus Y1 whole square. Similarly, according to Manhattan distance, if you have to find out these two data points, they do not directly hold the hypotenuse for Manhattan distance. They basically calculate distance. First, they calculate distance from here to here and then from here to here. Usually, in many scenarios, we use Euclidean distance. I will show many examples in the future when I will make a dedicated video on where exactly Manhattan distance is used. I hope you have understood the differences. Let's say that we have taken Euclidean distance. Based on that, your nearest neighbor is maximum in zeros. What will your nearest neighbor do? It will tell you that your nearest neighbor is of yellow color. That means it belongs to zeros. That is why you also belong to the same category. Very simple. This way, your new test data point is identified based on the k value that which is your nearest data point and in which category you belong. Very simple. This is all. This is your classification. Let's say that I have taken a regression problem statement. If I take a regression problem statement, let's say that I have a regression problem in house pricing data set. House pricing data set. In house pricing, let's say that the size of the house and rooms of the house and my output feature will be price of the house. Here, you will have different values and based on that, your price will be $1 million $2 million $2 million There are different values like this. There are no fixed categories. There are continuous values. Here, there is a continuous value. Whenever there is a continuous value, you can call it a regression problem. Similarly, if I make a chart here, this is your data point. This is your size. This is your room. According to this, many data points are plotted here with different values. Now, let's say that I have a new test data. In this test data, I have plotted two values which are room size and this one. Now, let's say that my point is somewhere here according to my room and size. This is my new point. Now, I have to find out what will be the price of the house. To find out this, I will use a very simple technique. Again, let's say that my K value is 5. How did I find out? I will use a hyperparameter tuning which I will use in the next video. I will make it very practical. I will use linear regression, logistics, KNN, along with metrics. What will K nearest point do? It will find my nearest 5 data points. Let's say that this is 1, this is 1, this is 1, this is 1. Here, it will take an average of all the values and my output will be average of this nearest data points. Let's say that this indicates 1.25 million dollars and this indicates 2.25 million dollars and this indicates 75,000 dollars. I will combine all the values and calculate the average. The size of the data point will be the average of all the values. This is how the average data points will be calculated. Very simple. I hope you understood how to use KNN in classification and in regression problem statement. Let's see the limitations of KNN. I will specifically write limitations. What will be the limitations of KNN? First, you won't be able to use it efficiently with a huge data set. This problem will be created in a huge data set. Why? If I have more data points and the value of K is more, I have to calculate the distance every time. Right? It will obviously create a problem. The second limitation is if there are outliers, then this algorithm will be hugely impacted. Right? Remember, KNN is a powerful algorithm but it is sensitive to outliers. Sensitive to outliers. Third point, it is also sensitive to missing values. This is a very important point. Let me draw the second point in the diagram. Let's say, I have some data points. Let's say, I have some data points. It is not only used for binary classification. It is also used for classification of the data points. Let's say, my second data point is here. Accordingly, my second data point is here. Let's say, my new test data is here and my value of K is 5. So, 3 near data points will come here and the most number is of that category. So, it can consider that green color belongs to this category. But, it is specifically an outlier. Right? Whenever there are outliers, there are such problems. I hope, you understood the limitations and I have explained everything. In the coming video, we will see decision tree, XGBoost, AdaBoost, RandomForest, and then we will start practical. I will show practical where I can explain you with end-to-end deployment. I hope, you liked this video. Please make sure to subscribe and share this video with your friends. This was it from my side. I will see you all in the next video. Have a great day. Thank you, OneDoll. Bye-bye."
+}

@@ -1,0 +1,663 @@
+{
+    "chunks": [
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 0.0,
+            "end": 21.8,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, in today's video, we are going to see an amazing machine learning algorithm  which we call Ridge and Lasso Regression.  Now this is a very important machine learning algorithm.  In our previous session, we also saw that we read complete in-depth math intuition about linear regression"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 21.8,
+            "end": 45.4,
+            "text": " and understood what is cost function and what is the actual goal of linear regression.  So let's see what is Ridge and Lasso Regression in today's video.  And there can be a problem in linear regression which we definitely call Overfitting.  How does Ridge and Lasso Regression prevent Overfitting? We are going to see that also.  So guys, let's take a simple problem which you must have seen earlier"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 45.4,
+            "end": 60.6,
+            "text": " when we were discussing about linear regression.  Let's say that I have these two points.  Now in these two points, there are only two points in my data set.  This data set is basically called training data set.  So this is my training set."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 60.6,
+            "end": 76.0,
+            "text": " This is your X1, this is your X value, X feature.  And according to X feature, Y feature is your output.  This is basically output and this is input.  So you got to know this much.  And according to X, I have data sets."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 76.0,
+            "end": 95.4,
+            "text": " Let's say that my data set is X and this is Y.  I have two specific points.  Let's say that this is 1, this is 2, this is probably 4, and this is 3.  Now I have these two data points.  So 1, 2, 4, 3."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 95.4,
+            "end": 113.0,
+            "text": " So these are the data points.  I am assuming that I have these data points.  Now you can see here that I have plotted this.  So if I want to use linear regression to solve this problem statement.  What problem statement are we solving in linear regression?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 113.0,
+            "end": 127.2,
+            "text": " Whenever I give my model the value of X, it predicts the value of Y.  Okay?  This is our basic problem statement.  So now what can we do with linear regression?  We will make a best fit line like this."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 127.2,
+            "end": 144.0,
+            "text": " Which will pass through both the lines.  So if I talk about what is the new predicted point?  So I can clearly put here that this is my first predicted point.  Which is overlapping with the real point and actual value.  Here also it is overlapping with the real value and actual value."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 144.0,
+            "end": 157.6,
+            "text": " So the difference between the actual value which is green color and the predicted value which is blue color.  If I see the difference between them, it is quite zero.  Okay?  Now let's say that a new point comes tomorrow.  Okay? A new point comes."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 157.6,
+            "end": 172.2,
+            "text": " Let's say I took a new test data at this point.  Now according to the test data, its output should come here.  Okay?  Its output should come here. Okay?  But in real, the output of this test data is here."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 172.2,
+            "end": 187.2,
+            "text": " Okay?  But based on this line which is overfitting.  Okay? Based on this line which is overfitting.  So here you can see that the difference will be quite huge.  Okay? The difference is quite huge."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 187.2,
+            "end": 206.2,
+            "text": " Now why is this happening?  Because here you can see that your training error is quite zero.  This condition is perfectly overfitting.  Now let's understand what is overfitting.  Usually whenever we apply machine learning algorithms, we are given a dataset."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 206.2,
+            "end": 222.2,
+            "text": " Train dataset and test dataset.  Okay?  Now when these two datasets are given,  if my model gives very high accuracy according to the training dataset,  then I will write here train accuracy."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 222.2,
+            "end": 234.2,
+            "text": " Train accuracy is very high.  Very high. I will also put a number so that you can understand.  I will rub these two.  Let's say that my dataset model has been trained.  Okay?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 234.2,
+            "end": 248.2,
+            "text": " It will be a regression model. I have trained it.  If my training accuracy out of 100, let's say is 90%.  Okay?  And I am talking about overfitting and underfitting.  Okay? Overfitting."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 248.2,
+            "end": 271.2,
+            "text": " After that, if my test accuracy is around 70%.  Now what is happening in this particular case?  My model, the model I have made, probably linear regression model,  has been biased or trained very well from the training data.  But whenever it gets a new type of data, which we will call test data,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 271.2,
+            "end": 281.2,
+            "text": " in this particular case, your training accuracy is decreasing.  Okay?  Your output is decreasing.  The output of the predicted value is decreasing.  So we will call this scenario as overfitting condition."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 281.2,
+            "end": 294.2,
+            "text": " Okay?  We will call this scenario as overfitting condition.  Now there is one more thing which we will call underfitting.  Now what is underfitting?  Now what usually happens in underfitting is that your train accuracy,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 294.2,
+            "end": 306.2,
+            "text": " your train accuracy,  is less than before for train data.  Okay?  Okay?  Whenever I say train accuracy, I mean model with respect to train data."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 306.2,
+            "end": 323.2,
+            "text": " So your training accuracy will be less than before, let's say 60%.  And here, according to test data, its accuracy will be very less,  let's say 60 to 60%.  Okay?  Now in both these cases, the performance, the accuracy is bad."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 323.2,
+            "end": 335.2,
+            "text": " Okay?  The training data is not getting the output, I mean the accuracy,  and the test data is not getting it.  So we will call this particular scenario as underfitting.  Always remember in overfitting,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 335.2,
+            "end": 347.2,
+            "text": " here you see, the training accuracy is high.  So we will call this as low bias,  and test accuracy is less.  Okay?  So we will call this as high variance."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 347.2,
+            "end": 363.2,
+            "text": " So usually, in overfitting, there is a very important interview question that  in overfitting, you always have to remember that this is low bias and low variance.  Here both the accuracies are less,  Here we will write high bias and high variance.  The model that you have to make,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 363.2,
+            "end": 375.2,
+            "text": " we will call that model as generalized model.  Okay?  Generalized model means,  once the model is trained with the training data,  in the future, whatever data comes,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 375.2,
+            "end": 387.2,
+            "text": " a good accuracy should be given for that also.  Okay?  So, the quality of generalized model is that  they need low bias and low variance.  Okay?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 387.2,
+            "end": 398.2,
+            "text": " Sorry, high bias and high variance.  I had to write variance here,  I wrote bias.  Sorry.  High variance."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 398.2,
+            "end": 407.2,
+            "text": " Okay?  Now in this particular scenario,  your training accuracy is also very good.  Let's say 90%.  Test accuracy is also very good."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 407.2,
+            "end": 418.2,
+            "text": " Let's say 89%.  So when this scenario happens,  your generalized model is made.  And this should be our target.  This should be our target to train any model."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 418.2,
+            "end": 430.2,
+            "text": " Now here you can see that a straight line is being made in both the points.  So definitely there will be an overfitting condition.  Because training accuracy will obviously show high.  But the test accuracy,  whenever you will see and explore new data points,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 430.2,
+            "end": 438.2,
+            "text": " according to that, the output will be wrong.  Okay?  Now how do we prevent this?  To prevent this,  to prevent overfitting,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 438.2,
+            "end": 451.2,
+            "text": " we use ridge regression.  There is a problem in linear regression.  Overfitting will definitely happen if you have such type of scenarios.  So how does ridge regression solve this thing?  Let me make a graph again."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 451.2,
+            "end": 460.2,
+            "text": " Okay?  These are my two points.  These are my two points.  Let's say.  And here I am making a line which is our best fit line."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 460.2,
+            "end": 467.2,
+            "text": " Okay?  Okay?  You understood this much.  Definitely here training accuracy is high.  But test accuracy,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 467.2,
+            "end": 475.2,
+            "text": " whenever I see new points,  definitely prediction will not be able to tell that much.  Because the error rate will be very high.  And you know,  in linear regression,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 475.2,
+            "end": 487.2,
+            "text": " we use a small optimizer and cost function.  What do we use cost function in linear regression?  It is a very simple cost function.  And this cost function is basically called,  I will write the formula."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 487.2,
+            "end": 494.2,
+            "text": " Okay?  Let's say.  1 by 2m,  summation of i is equal to 1 to m,  1 to m,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 494.2,
+            "end": 505.2,
+            "text": " y minus,  h theta of x of i,  minus y of i.  You must be thinking,  Krish, where did you get this equation from?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 505.2,
+            "end": 518.2,
+            "text": " I have discussed this in the previous session.  h theta of x is basically your predicted point.  Let's say this is your predicted point.  And your y of i is your white point.  So we have to minimize the difference between the two,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 518.2,
+            "end": 526.2,
+            "text": " of the cost function.  Okay?  So what can this be basically?  If I talk about this,  this is your residual error."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 526.2,
+            "end": 533.2,
+            "text": " We can also call it residual error.  Okay?  Which is your residual error.  Okay?  So you understand,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 533.2,
+            "end": 543.2,
+            "text": " this is basically the difference between the actual point and the predicted point.  We focus only on this point.  Okay?  This point.  Let's say we focus on this equation."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 543.2,
+            "end": 551.2,
+            "text": " Okay?  We will not do 1 by 2m and all these things now.  For the time being,  we focus on this only.  Let's focus on this."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 551.2,
+            "end": 560.2,
+            "text": " Now I have h theta of x of i.  And y of i whole square.  Okay?  Let's focus on this.  Now usually,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 561.2,
+            "end": 572.2,
+            "text": " if we see this equation and make this line with linear regression.  Okay?  So here obviously we will see that its value will be 0.  If its value is 0,  then the value of theta will not change."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 572.2,
+            "end": 581.2,
+            "text": " Then we will not be able to minimize it more because 0 is the last one.  Right?  It will not be beyond that.  We need error 0.  We need minimum difference."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 581.2,
+            "end": 587.2,
+            "text": " But in this case,  when you will get exactly 0,  then this is overfitting case.  Why is it overfitting case?  I will tell you that also."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 587.2,
+            "end": 595.2,
+            "text": " See.  Now our aim should be that  we should not let it come near 0.  Okay?  We should let it be above 0."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 595.2,
+            "end": 601.2,
+            "text": " Why?  If 0 comes,  then basically it means overfitting.  Because if I make points here,  then it is overfitting case."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 601.2,
+            "end": 613.2,
+            "text": " So never be happy when you will train a model  and say that I have 100% accuracy.  Then the manager will say that you have overfitted data.  You should not overfit with training data set.  Okay?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 613.2,
+            "end": 619.2,
+            "text": " It should be a generalized model.  Now we have brought it to 0.  Obviously,  in this case,  the line will not be updated again"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 619.2,
+            "end": 630.2,
+            "text": " and it will say that it is the best fit line.  Now what does regression add to this?  With this equation,  ridge regression,  ridge and lasso regression,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 630.2,
+            "end": 640.2,
+            "text": " whatever thing is added.  First of all, we will talk about ridge regression.  We will call this L2 regularization.  Okay?  We will call this L2 regularization."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 640.2,
+            "end": 650.2,
+            "text": " I hope L2 regularization.  Two variables are added to this.  One is lambda value.  Okay?  And one is value which we call as slope square."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 650.2,
+            "end": 662.2,
+            "text": " Slope square.  Okay?  These two values are specifically added to ridge regression  with this equation,  with this cost function."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 662.2,
+            "end": 669.2,
+            "text": " Now see,  when this best fit line is also made,  you get this 0,  plus,  we will add plus."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 669.2,
+            "end": 674.2,
+            "text": " Why?  Why do we add this?  We will discuss that also.  Now plus,  lambda value,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 674.2,
+            "end": 683.2,
+            "text": " let's say that,  for now,  I take lambda value 1.  I will tell you how to use lambda value  and how we find out this."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 683.2,
+            "end": 692.2,
+            "text": " Lambda value is 1.  Now understand this slope,  this line's slope,  if I have to find line's slope,  how will I find?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 692.2,
+            "end": 703.2,
+            "text": " Derivative of this particular line,  if that is also not there,  then I will find slope like this with respect to unit movement in x,  unit movement of y.  So there I will get slope."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 703.2,
+            "end": 711.2,
+            "text": " Let's consider that my slope of this line is 2.  I am just taking an example guys.  Don't get too serious.  Krish, why 2?  Okay?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 711.2,
+            "end": 717.2,
+            "text": " I am taking an example.  So when I took slope values here,  then how much I got?  2 square is 4.  Okay?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 717.2,
+            "end": 725.2,
+            "text": " So this is my 4.  Now see,  even though this line is straight,  passes through both the actual points,  but your value is not 0,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 725.2,
+            "end": 733.2,
+            "text": " it is 4.  And what is our main target in cost function?  We have to reduce this thing.  Right?  So what will we do to reduce again?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 733.2,
+            "end": 743.2,
+            "text": " A new line will be made with new theta 1 value.  Suppose your new line is something like this.  Okay?  I will make your new line like this.  Wait."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 743.2,
+            "end": 750.2,
+            "text": " I will take another line.  Okay.  Suppose your new line is made like this.  Okay?  Now here obviously,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 750.2,
+            "end": 760.2,
+            "text": " both the points are not passing.  Okay?  So here your error rate will be some.  But this error is still a small value.  So if I see again,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 760.2,
+            "end": 769.2,
+            "text": " h theta of x minus y of i whole square,  okay,  this will also be a small value.  It will not be a big value.  It will not be a very big value."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 769.2,
+            "end": 778.2,
+            "text": " It will be some value.  Okay?  See, it will be a some value.  We can also say small value.  It will be a small value."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 778.2,
+            "end": 787.2,
+            "text": " There will not be that much difference just by a slight movement.  Okay?  Now we will add this.  Alpha is obviously 1.  After that slope square."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 787.2,
+            "end": 797.2,
+            "text": " Now the previous slope was more steep.  Right?  Now its steepness has become less.  So definitely what will happen?  The value of slope will also decrease."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 797.2,
+            "end": 808.2,
+            "text": " You will see that now the unit of x of movement and y of movement is how much?  If you want to see that,  then the value of your slope will be less.  So here,  let's say that earlier it was 2."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 808.2,
+            "end": 819.2,
+            "text": " Now it will be 1.3 whole square.  Now if I add this,  small value plus 1.96,  approximately it will be 2.05.  Anything can happen."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 819.2,
+            "end": 826.2,
+            "text": " But what is the aim here?  Here your value is reducing.  Okay?  Now see this,  when your best fit line was there,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 826.2,
+            "end": 834.2,
+            "text": " it was overfitting.  Now when you will see this line,  it will cover most of the data points.  The net edge data is here,  here,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 834.2,
+            "end": 839.2,
+            "text": " here,  here,  here.  Better than this particular line,  this line will perform."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 839.2,
+            "end": 847.2,
+            "text": " Because its steepness is less and it is also a little below.  Okay?  So in this way,  you can see that overfitting,  what is happening from here,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 847.2,
+            "end": 859.2,
+            "text": " the main thing.  One thing is overfitting is removed.  Right?  Overfitting will definitely not happen because  this is penalizing."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 859.2,
+            "end": 871.2,
+            "text": " We will call this penalizing parameter.  Slope square.  We are penalizing basically this entire equation.  This is very important to understand.  This is your understanding of ridge regression."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 871.2,
+            "end": 880.2,
+            "text": " Okay?  If I talk about lasso,  if I talk about lasso regression,  here only one change will be there in the equation,  which is your cost function."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 880.2,
+            "end": 889.2,
+            "text": " h theta of x of i minus y of i whole square,  which gives you this error rate.  Okay?  Plus lambda,  here also lambda will be there,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 889.2,
+            "end": 902.2,
+            "text": " but here mod of slope square will be there.  Okay?  Sorry, not mod of slope square,  just mod of slope.  Now what happens with this mod of slope?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 902.2,
+            "end": 921.2,
+            "text": " Lasso regression prevents two things.  One is overfitting will be prevented.  And the second thing is  it also helps you in feature selection.  Now let's understand how it helps in these two things."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 921.2,
+            "end": 929.2,
+            "text": " Always remember guys,  that when you are doing this thing,  the slope,  what is slope?  What is slope?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 929.2,
+            "end": 939.2,
+            "text": " If I show you this equation,  y is equal to mx plus c,  then here your slope is m.  So if I write this as lambda multiplied by m square,  it will be like this."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 939.2,
+            "end": 947.2,
+            "text": " Okay?  Now what will be the slope in this case?  Lambda multiplied by m.  Okay?  Now assume I have an equation of many things."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 947.2,
+            "end": 960.2,
+            "text": " Like I write theta 0 plus theta 1 x1 plus theta 2 x2 plus theta 3 x3.  I have many slopes.  Theta 1, theta 2, theta 3 are all slopes.  Okay?  So in this particular case,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 960.2,
+            "end": 976.2,
+            "text": " what will I do basically?  What will I use so that I can basically square this or use this?  So in this case,  lambda will be m1 plus m2 plus m3 plus mn.  Okay?"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 976.2,
+            "end": 993.2,
+            "text": " And here you can see that whenever we work in linear regression or multilinear regression,  the coefficients of the values of theta,  the theta values, the slope values,  are neglected many times.  Many times, the values are very small."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 993.2,
+            "end": 1004.2,
+            "text": " It will be a very small value.  It is a very small value.  When it is a small value,  basically these features are almost neglected.  So in this way,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 1004.2,
+            "end": 1019.2,
+            "text": " the values of the theta values which are very small and which are not able to participate,  to create the best fit line,  they themselves are neglected by this particular equation.  So through that,  two conditions are fulfilled."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 1019.2,
+            "end": 1029.2,
+            "text": " One is overfitting prevention and the other is feature selection.  So these two features will definitely be possible with this.  Okay?  Okay?  From the point of view of the interview,"
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 1029.2,
+            "end": 1043.2,
+            "text": " if you think what can be a very simple question,  what is the difference between ridge and lasso regression?  If you want, then just remember this equation.  Apart from that, add one point that  lasso regression will actually help you to do the feature selection."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 1043.2,
+            "end": 1057.2,
+            "text": " And we call this L1 regularization or norm.  Okay?  So we call this L1.  So I hope you have understood ridge and lasso.  And understood all this."
+        },
+        {
+            "number": "05",
+            "title": "Ridge And Lasso Regression Indepth Maths Intuition In hindi",
+            "start": 1057.2,
+            "end": 1065.2,
+            "text": " Please make sure that you subscribe the channel.  Press the bell notification icon.  And I will meet you in the next video.  Thank you and all.  Bye-bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, in today's video, we are going to see an amazing machine learning algorithm which we call Ridge and Lasso Regression. Now this is a very important machine learning algorithm. In our previous session, we also saw that we read complete in-depth math intuition about linear regression and understood what is cost function and what is the actual goal of linear regression. So let's see what is Ridge and Lasso Regression in today's video. And there can be a problem in linear regression which we definitely call Overfitting. How does Ridge and Lasso Regression prevent Overfitting? We are going to see that also. So guys, let's take a simple problem which you must have seen earlier when we were discussing about linear regression. Let's say that I have these two points. Now in these two points, there are only two points in my data set. This data set is basically called training data set. So this is my training set. This is your X1, this is your X value, X feature. And according to X feature, Y feature is your output. This is basically output and this is input. So you got to know this much. And according to X, I have data sets. Let's say that my data set is X and this is Y. I have two specific points. Let's say that this is 1, this is 2, this is probably 4, and this is 3. Now I have these two data points. So 1, 2, 4, 3. So these are the data points. I am assuming that I have these data points. Now you can see here that I have plotted this. So if I want to use linear regression to solve this problem statement. What problem statement are we solving in linear regression? Whenever I give my model the value of X, it predicts the value of Y. Okay? This is our basic problem statement. So now what can we do with linear regression? We will make a best fit line like this. Which will pass through both the lines. So if I talk about what is the new predicted point? So I can clearly put here that this is my first predicted point. Which is overlapping with the real point and actual value. Here also it is overlapping with the real value and actual value. So the difference between the actual value which is green color and the predicted value which is blue color. If I see the difference between them, it is quite zero. Okay? Now let's say that a new point comes tomorrow. Okay? A new point comes. Let's say I took a new test data at this point. Now according to the test data, its output should come here. Okay? Its output should come here. Okay? But in real, the output of this test data is here. Okay? But based on this line which is overfitting. Okay? Based on this line which is overfitting. So here you can see that the difference will be quite huge. Okay? The difference is quite huge. Now why is this happening? Because here you can see that your training error is quite zero. This condition is perfectly overfitting. Now let's understand what is overfitting. Usually whenever we apply machine learning algorithms, we are given a dataset. Train dataset and test dataset. Okay? Now when these two datasets are given, if my model gives very high accuracy according to the training dataset, then I will write here train accuracy. Train accuracy is very high. Very high. I will also put a number so that you can understand. I will rub these two. Let's say that my dataset model has been trained. Okay? It will be a regression model. I have trained it. If my training accuracy out of 100, let's say is 90%. Okay? And I am talking about overfitting and underfitting. Okay? Overfitting. After that, if my test accuracy is around 70%. Now what is happening in this particular case? My model, the model I have made, probably linear regression model, has been biased or trained very well from the training data. But whenever it gets a new type of data, which we will call test data, in this particular case, your training accuracy is decreasing. Okay? Your output is decreasing. The output of the predicted value is decreasing. So we will call this scenario as overfitting condition. Okay? We will call this scenario as overfitting condition. Now there is one more thing which we will call underfitting. Now what is underfitting? Now what usually happens in underfitting is that your train accuracy, your train accuracy, is less than before for train data. Okay? Okay? Whenever I say train accuracy, I mean model with respect to train data. So your training accuracy will be less than before, let's say 60%. And here, according to test data, its accuracy will be very less, let's say 60 to 60%. Okay? Now in both these cases, the performance, the accuracy is bad. Okay? The training data is not getting the output, I mean the accuracy, and the test data is not getting it. So we will call this particular scenario as underfitting. Always remember in overfitting, here you see, the training accuracy is high. So we will call this as low bias, and test accuracy is less. Okay? So we will call this as high variance. So usually, in overfitting, there is a very important interview question that in overfitting, you always have to remember that this is low bias and low variance. Here both the accuracies are less, Here we will write high bias and high variance. The model that you have to make, we will call that model as generalized model. Okay? Generalized model means, once the model is trained with the training data, in the future, whatever data comes, a good accuracy should be given for that also. Okay? So, the quality of generalized model is that they need low bias and low variance. Okay? Sorry, high bias and high variance. I had to write variance here, I wrote bias. Sorry. High variance. Okay? Now in this particular scenario, your training accuracy is also very good. Let's say 90%. Test accuracy is also very good. Let's say 89%. So when this scenario happens, your generalized model is made. And this should be our target. This should be our target to train any model. Now here you can see that a straight line is being made in both the points. So definitely there will be an overfitting condition. Because training accuracy will obviously show high. But the test accuracy, whenever you will see and explore new data points, according to that, the output will be wrong. Okay? Now how do we prevent this? To prevent this, to prevent overfitting, we use ridge regression. There is a problem in linear regression. Overfitting will definitely happen if you have such type of scenarios. So how does ridge regression solve this thing? Let me make a graph again. Okay? These are my two points. These are my two points. Let's say. And here I am making a line which is our best fit line. Okay? Okay? You understood this much. Definitely here training accuracy is high. But test accuracy, whenever I see new points, definitely prediction will not be able to tell that much. Because the error rate will be very high. And you know, in linear regression, we use a small optimizer and cost function. What do we use cost function in linear regression? It is a very simple cost function. And this cost function is basically called, I will write the formula. Okay? Let's say. 1 by 2m, summation of i is equal to 1 to m, 1 to m, y minus, h theta of x of i, minus y of i. You must be thinking, Krish, where did you get this equation from? I have discussed this in the previous session. h theta of x is basically your predicted point. Let's say this is your predicted point. And your y of i is your white point. So we have to minimize the difference between the two, of the cost function. Okay? So what can this be basically? If I talk about this, this is your residual error. We can also call it residual error. Okay? Which is your residual error. Okay? So you understand, this is basically the difference between the actual point and the predicted point. We focus only on this point. Okay? This point. Let's say we focus on this equation. Okay? We will not do 1 by 2m and all these things now. For the time being, we focus on this only. Let's focus on this. Now I have h theta of x of i. And y of i whole square. Okay? Let's focus on this. Now usually, if we see this equation and make this line with linear regression. Okay? So here obviously we will see that its value will be 0. If its value is 0, then the value of theta will not change. Then we will not be able to minimize it more because 0 is the last one. Right? It will not be beyond that. We need error 0. We need minimum difference. But in this case, when you will get exactly 0, then this is overfitting case. Why is it overfitting case? I will tell you that also. See. Now our aim should be that we should not let it come near 0. Okay? We should let it be above 0. Why? If 0 comes, then basically it means overfitting. Because if I make points here, then it is overfitting case. So never be happy when you will train a model and say that I have 100% accuracy. Then the manager will say that you have overfitted data. You should not overfit with training data set. Okay? It should be a generalized model. Now we have brought it to 0. Obviously, in this case, the line will not be updated again and it will say that it is the best fit line. Now what does regression add to this? With this equation, ridge regression, ridge and lasso regression, whatever thing is added. First of all, we will talk about ridge regression. We will call this L2 regularization. Okay? We will call this L2 regularization. I hope L2 regularization. Two variables are added to this. One is lambda value. Okay? And one is value which we call as slope square. Slope square. Okay? These two values are specifically added to ridge regression with this equation, with this cost function. Now see, when this best fit line is also made, you get this 0, plus, we will add plus. Why? Why do we add this? We will discuss that also. Now plus, lambda value, let's say that, for now, I take lambda value 1. I will tell you how to use lambda value and how we find out this. Lambda value is 1. Now understand this slope, this line's slope, if I have to find line's slope, how will I find? Derivative of this particular line, if that is also not there, then I will find slope like this with respect to unit movement in x, unit movement of y. So there I will get slope. Let's consider that my slope of this line is 2. I am just taking an example guys. Don't get too serious. Krish, why 2? Okay? I am taking an example. So when I took slope values here, then how much I got? 2 square is 4. Okay? So this is my 4. Now see, even though this line is straight, passes through both the actual points, but your value is not 0, it is 4. And what is our main target in cost function? We have to reduce this thing. Right? So what will we do to reduce again? A new line will be made with new theta 1 value. Suppose your new line is something like this. Okay? I will make your new line like this. Wait. I will take another line. Okay. Suppose your new line is made like this. Okay? Now here obviously, both the points are not passing. Okay? So here your error rate will be some. But this error is still a small value. So if I see again, h theta of x minus y of i whole square, okay, this will also be a small value. It will not be a big value. It will not be a very big value. It will be some value. Okay? See, it will be a some value. We can also say small value. It will be a small value. There will not be that much difference just by a slight movement. Okay? Now we will add this. Alpha is obviously 1. After that slope square. Now the previous slope was more steep. Right? Now its steepness has become less. So definitely what will happen? The value of slope will also decrease. You will see that now the unit of x of movement and y of movement is how much? If you want to see that, then the value of your slope will be less. So here, let's say that earlier it was 2. Now it will be 1.3 whole square. Now if I add this, small value plus 1.96, approximately it will be 2.05. Anything can happen. But what is the aim here? Here your value is reducing. Okay? Now see this, when your best fit line was there, it was overfitting. Now when you will see this line, it will cover most of the data points. The net edge data is here, here, here, here, here. Better than this particular line, this line will perform. Because its steepness is less and it is also a little below. Okay? So in this way, you can see that overfitting, what is happening from here, the main thing. One thing is overfitting is removed. Right? Overfitting will definitely not happen because this is penalizing. We will call this penalizing parameter. Slope square. We are penalizing basically this entire equation. This is very important to understand. This is your understanding of ridge regression. Okay? If I talk about lasso, if I talk about lasso regression, here only one change will be there in the equation, which is your cost function. h theta of x of i minus y of i whole square, which gives you this error rate. Okay? Plus lambda, here also lambda will be there, but here mod of slope square will be there. Okay? Sorry, not mod of slope square, just mod of slope. Now what happens with this mod of slope? Lasso regression prevents two things. One is overfitting will be prevented. And the second thing is it also helps you in feature selection. Now let's understand how it helps in these two things. Always remember guys, that when you are doing this thing, the slope, what is slope? What is slope? If I show you this equation, y is equal to mx plus c, then here your slope is m. So if I write this as lambda multiplied by m square, it will be like this. Okay? Now what will be the slope in this case? Lambda multiplied by m. Okay? Now assume I have an equation of many things. Like I write theta 0 plus theta 1 x1 plus theta 2 x2 plus theta 3 x3. I have many slopes. Theta 1, theta 2, theta 3 are all slopes. Okay? So in this particular case, what will I do basically? What will I use so that I can basically square this or use this? So in this case, lambda will be m1 plus m2 plus m3 plus mn. Okay? And here you can see that whenever we work in linear regression or multilinear regression, the coefficients of the values of theta, the theta values, the slope values, are neglected many times. Many times, the values are very small. It will be a very small value. It is a very small value. When it is a small value, basically these features are almost neglected. So in this way, the values of the theta values which are very small and which are not able to participate, to create the best fit line, they themselves are neglected by this particular equation. So through that, two conditions are fulfilled. One is overfitting prevention and the other is feature selection. So these two features will definitely be possible with this. Okay? Okay? From the point of view of the interview, if you think what can be a very simple question, what is the difference between ridge and lasso regression? If you want, then just remember this equation. Apart from that, add one point that lasso regression will actually help you to do the feature selection. And we call this L1 regularization or norm. Okay? So we call this L1. So I hope you have understood ridge and lasso. And understood all this. Please make sure that you subscribe the channel. Press the bell notification icon. And I will meet you in the next video. Thank you and all. Bye-bye."
+}

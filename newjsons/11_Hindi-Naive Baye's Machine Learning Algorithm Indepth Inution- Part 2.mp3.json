@@ -1,0 +1,1055 @@
+{
+    "chunks": [
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 0.0,
+            "end": 24.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue our playlist of Machine Learning Algorithms in Krishnayak Hindi YouTube channel.  Already I have uploaded all the videos up to Naive Bayes Machine Learning Algorithm.  And this was part 1 where we saw what is Bayes Theorem.  And we have also seen the formula of Bayes Theorem."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 24.0,
+            "end": 48.0,
+            "text": " If you will watch this playlist then you will know.  I will still write the formula of Bayes Theorem.  Now apart from that, what we are going to do in this part is  we will see a small machine learning problem statement, a data set.  And I will show you how to do its specific classification through Naive Bayes algorithm manually in this video."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 48.0,
+            "end": 70.0,
+            "text": " If you are new in my channel, please make sure that you subscribe the channel,  press the bell notification icon because I am continuously uploading Python and Machine Learning videos.  So you will see all the videos very soon.  So let's start, what I am going to do here.  I will start from here and I will write Naive Bayes algorithm here."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 70.0,
+            "end": 89.0,
+            "text": " And this is specifically part 2.  We have already understood about Bayes Theorem, we have derived it.  We have understood all those things.  If you will see in machine learning playlist then we have discussed it in part 1.  So here first of all we will write specifically Bayes Theorem."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 89.0,
+            "end": 110.0,
+            "text": " So this is our Bayes Theorem.  I hope you all remember the formula.  Probability of B bar A is equal to probability of B multiplied by probability of A or B.  We call it A given B.  Probability of A given B."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 110.0,
+            "end": 119.0,
+            "text": " Okay.  Divided by probability of A.  So this is your complete equation.  Sorry.  So this is your complete equation."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 119.0,
+            "end": 135.0,
+            "text": " We also call it Naive Bayes equation.  I will write it in another color so that you can see it clearly.  I have taken a new writing pad.  So it is a bit difficult to adjust the new writing pad.  So this is your complete equation."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 135.0,
+            "end": 156.0,
+            "text": " And we call it Bayes Theorem.  Okay.  So we call it Bayes Theorem.  Now we will see how to solve a problem statement with the help of Bayes Theorem.  If you are given a classification problem in machine learning algorithm then how to solve it."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 157.0,
+            "end": 185.0,
+            "text": " Always remember that any machine learning algorithm, specifically I say supervised ML,  if we take the example of supervised ML, then what happens in its data set?  You have features like X1, X2, X3, X4 and a specific output.  If I take an example of classification,  if I take an example of specific classification,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 185.0,
+            "end": 202.0,
+            "text": " then here you have outputs like 0s, 1s.  If I talk about multi-class classification, then there are multiple different outputs and fixed number of categories.  Okay.  So here your data set will be there.  And if I consider it as Y, which is my output, then according to that it is 0s and 1s."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 202.0,
+            "end": 222.0,
+            "text": " Okay.  And we do the same specifically in classification problem.  And we will use Naive Bayes to solve classification problem statement by using this equation.  So if I have to change this equation according to this problem statement, then what should I do?  Let's see."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 222.0,
+            "end": 238.0,
+            "text": " Okay.  Because here you are seeing the equation that probability of B and A,  and here probability of B multiplied by probability of A and B divided by probability of A.  But here you have such features because these are your independent features.  X1, X2, X3, X4."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 238.0,
+            "end": 253.0,
+            "text": " Right.  And these are your output and dependent features.  So you are clearly understanding this.  So how will this equation change according to this problem statement?  So here you assume that I write yes or no instead of 0s and 1s."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 253.0,
+            "end": 272.0,
+            "text": " Let's say this is my no because the output is binary.  Consider it.  No and yes.  So with respect to this, your output is either no or yes and 0s or 1s.  So if I convert this Bayes theorem with this equation, this data set, then something like this will happen."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 272.0,
+            "end": 280.0,
+            "text": " See, probability of B and A.  What is written here?  Probability of B and A.  Okay.  Probability of B given A."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 280.0,
+            "end": 299.0,
+            "text": " This means this.  Probability of B given A.  So here I will convert this.  Probability of Y given X1, X2, X3, X4 like this to Xn.  I am writing this as a generic equation."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 299.0,
+            "end": 315.0,
+            "text": " Here I have only 4 features.  X1, X2, X3, X4.  So I could have written it up to X4.  But I am writing it generically up to Xn so that you understand this equation.  After that, how will this equation be converted?"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 315.0,
+            "end": 323.0,
+            "text": " If I have probability of B, then what will be the first element here?  Probability of Y will be there.  Perfect.  I have written it here.  Okay."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 323.0,
+            "end": 331.0,
+            "text": " Now multiplied by.  See, there is a very important thing here.  Probability of A given B.  What is A?  A is basically this."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 331.0,
+            "end": 339.0,
+            "text": " Okay.  This independent feature of mine is A.  Right.  So what will I write here?  I will write it here in a simple way."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 339.0,
+            "end": 353.0,
+            "text": " Probability of X1, X2, X3, X4 up till Xn.  All the n features are given Y.  Okay.  Very simply.  Given Y."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 353.0,
+            "end": 362.0,
+            "text": " Okay.  And this will be divided by.  If I go back to the base theorem and see what is it?  Probability of A.  So what is the probability of A?"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 362.0,
+            "end": 374.0,
+            "text": " A is my whole.  So I am replacing it here.  X1, X2, X3, Xn.  Very easily.  I have converted it into the base theorem."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 374.0,
+            "end": 387.0,
+            "text": " The whole thing.  So what will happen here?  If I have to find Y, then I should know all this information.  And if I calculate it according to this calculation, then I will get the output.  How will I get it?"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 387.0,
+            "end": 395.0,
+            "text": " I will give a simple example of it.  You don't worry about it.  Okay.  Now let's go to the next step.  How can we write this equation?"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 395.0,
+            "end": 407.0,
+            "text": " So here I will write.  I will write in another pen.  Probability of Y multiplied by probability of X1 given Y.  See, given Y.  You always have to write."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 407.0,
+            "end": 424.0,
+            "text": " I want to split it.  Okay.  After that, next probability of X2 given Y.  Probability of X3 given Y.  By doing this, I can write probability of Xn given Y."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 424.0,
+            "end": 440.0,
+            "text": " Okay.  I have just expanded it.  I have expanded this equation like this.  Now I will divide it by probability of X1.  Here also you can write like this."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 440.0,
+            "end": 452.0,
+            "text": " Probability of X1, probability of X2 multiplied by probability of X3.  By doing this, probability of Xn.  I hope you are understanding this equation.  Okay.  In a very simple way."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 452.0,
+            "end": 466.0,
+            "text": " So this is my first equation for a machine learning classification problem statement.  I will just add values here.  It will calculate whether it is yes or no.  What is the probability of yes or probability of no.  Now this is my output."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 466.0,
+            "end": 474.0,
+            "text": " Yes.  Right.  And according to this, my equation was made.  Similarly, I will make an output for the probability of no.  Okay."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 474.0,
+            "end": 487.0,
+            "text": " So we have to write a formula for that too.  So I will write here probability of no given X1, X2, X3 up to Xn.  Okay.  In a very simple way.  Guys, I will give all these materials in my github."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 487.0,
+            "end": 510.0,
+            "text": " So you guys definitely check it out.  So here I will write probability of n multiplied by probability of X1 given Y.  Probability of X2 given Y.  Probability of X3, Xn, Xn given Y.  Divided by."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 510.0,
+            "end": 525.0,
+            "text": " Oops.  Probability of X1, probability of X2, probability of X3, probability of Xn.  And this will be multiplication.  See, whatever is in between, this is multiplication.  Okay."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 525.0,
+            "end": 536.0,
+            "text": " So now look at these two equations.  This one is probability of yes by giving all these features.  These are my independent features.  If I am giving all these independent features, then what will be my output?  With respect to yes."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 536.0,
+            "end": 552.0,
+            "text": " What is the probability with respect to yes?  Similarly, here what is the probability of n with respect to all these independent features?  Here two things will be very much common.  You see, this denominator is same and this denominator is also same.  So in both the cases, this thing is same."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 552.0,
+            "end": 564.0,
+            "text": " And we always have to find yes or no.  So what we will do is make this constant.  So this will become a complete constant.  So we can also cancel this.  It will not be important because every time we will be getting the same value."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 564.0,
+            "end": 576.0,
+            "text": " This is not going to change.  Every time we will have to divide both of them by this number.  So here we have made it constant.  So here I write specifically that this is a constant.  So we are not going to do anything with this."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 576.0,
+            "end": 586.0,
+            "text": " We are going to ignore this.  Okay.  Very simple.  Now you must be thinking that Krish, fine, all this has happened.  It has happened very well."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 586.0,
+            "end": 599.0,
+            "text": " So now what we will try to do is we will take a problem statement.  Okay.  We will take a problem statement and according to that problem statement,  we will understand how to solve this through Naive Bias.  Okay."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 599.0,
+            "end": 621.0,
+            "text": " So let's start about that thing.  So guys, now we take a problem statement.  And this problem statement is our data set.  So this is a data set which has around how many features.  See this is one feature, this is two features, three features, four features, five features."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 621.0,
+            "end": 637.0,
+            "text": " So this will be my X1, X2, X3, X4, X5.  And this is specifically my output.  Based on this feature, we have to predict that any person,  Okay, all these features like outlook, temperature, humidity, and wind,  according to that, will go to play tennis or not,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 637.0,
+            "end": 653.0,
+            "text": " we have to predict that we have to make such a model using Naive Bias.  And there we are going to use the same thing that we have just discussed.  Okay.  So you have understood this equation.  According to any data set of machine learning, we will apply the same equation later."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 653.0,
+            "end": 663.0,
+            "text": " But before that, I will make some small tables.  Based on features.  Let's say that we took the first feature, outlook.  Okay.  Outlook."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 663.0,
+            "end": 674.0,
+            "text": " Now in this outlook feature, there is a very important thing.  Always remember,  In an outlook, you see how many categories are there.  So here you see,  How many categories will you see in total?"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 674.0,
+            "end": 689.0,
+            "text": " You will see a sunny, an overcast, and a rain.  So I make those three categories here.  So this is my sunny,  and this is my overcast,  and this is my rain."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 689.0,
+            "end": 701.0,
+            "text": " Okay.  So these are your three main categories in the outlook feature.  Now according to that, see its output, yes or no.  Okay.  There are two specific outputs."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 701.0,
+            "end": 712.0,
+            "text": " So here I will write yes or no.  Okay.  Because this is my output feature.  Now let's see how many times no is in the case of sunny.  Okay."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 712.0,
+            "end": 725.0,
+            "text": " You will see in a very simple way.  Here, how many times no is in the case of sunny.  So here you can see, one time no, two times no,  and if I see a sunny here, three times no.  So I note its count."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 725.0,
+            "end": 733.0,
+            "text": " So I will probably write the count in white color here.  Three.  Okay.  This is very important because  to apply the Naive Bayes algorithm,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 733.0,
+            "end": 743.0,
+            "text": " you will have to do all this.  Now how many times yes is in the case of sunny.  So you see here, one yes definitely is visible to me.  And two yeses are visible.  Okay."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 743.0,
+            "end": 755.0,
+            "text": " So in the case of sunny, there are two yeses.  So here I have two yeses.  Now how many yeses are there in the case of overcast.  So in the case of overcast,  you see here one yes and two yeses."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 755.0,
+            "end": 763.0,
+            "text": " Okay.  So in the case of overcast,  one yes, two yeses, three yeses and four yeses.  So in the case of overcast,  there are four yeses in total."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 763.0,
+            "end": 772.0,
+            "text": " And if you see no, then there will be zero no.  You can see.  In the case of overcast,  in play tennis,  the output is not no."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 772.0,
+            "end": 779.0,
+            "text": " Okay.  And always remember that this is your output feature.  Okay.  Now what will happen in the case of rain?  If you calculate,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 779.0,
+            "end": 789.0,
+            "text": " then in the case of rain,  you will probably see one, two, three yeses.  You can see guys.  I will put the whole material from there.  And there will be two noes."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 789.0,
+            "end": 801.0,
+            "text": " Okay.  So you can see according to the data set.  Now remember that I have to find the probability of yes.  So what do I have to do to find the probability of yes?  Total number of yeses."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 801.0,
+            "end": 809.0,
+            "text": " How much is the total number of yeses?  You calculate here.  Total number of yeses is 4 plus 2 is 6.  6 plus 3 is 9.  And here is the total number of noes, 5."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 809.0,
+            "end": 815.0,
+            "text": " Okay.  And what will be the total count of these two?  14.  Okay.  It will be 14."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 815.0,
+            "end": 821.0,
+            "text": " So probability of yes.  Probability of yes.  In this case,  in the case of sunny,  how will you calculate?"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 821.0,
+            "end": 830.0,
+            "text": " Obviously 2 by 9.  Right.  So here I will write 2 by 9.  Okay.  And I write in a different color so that you can understand."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 830.0,
+            "end": 840.0,
+            "text": " So here we have to see specifically that the probability of yes with respect to sunny.  Given sunny.  Okay.  So if you calculate here,  then obviously its value will be 2 by 9."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 840.0,
+            "end": 849.0,
+            "text": " Because 2 times in sunny is yes.  If you see in the time of overcast,  then it will be 4 by 9.  And if you see here,  then it will be 3 by 9."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 849.0,
+            "end": 858.0,
+            "text": " Okay.  Probability of yes.  Right.  With respect to this particular feature that is given.  Now if I want to find the probability of no,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 858.0,
+            "end": 866.0,
+            "text": " then what will happen in the case of probability of no?  In the case of probability of no,  this is also very simple.  You should understand by now.  You can calculate it."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 866.0,
+            "end": 876.0,
+            "text": " But I will write here.  So this will be 3 by 5.  Okay.  With respect to sunny.  This will be 0 by 5."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 876.0,
+            "end": 884.0,
+            "text": " Which will be your value 0.  And this will be 2 by 5.  Because the total number of no's is 5.  So this is your equation.  Okay."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 884.0,
+            "end": 894.0,
+            "text": " So how will we consider this?  See.  When I am saying probability of yes with respect to sunny.  So what will happen?  You can write it like this."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 894.0,
+            "end": 904.0,
+            "text": " Probability of sunny given yes.  Right.  So this will be your specific value.  2 by 9.  Okay."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 904.0,
+            "end": 910.0,
+            "text": " I will write the equation again.  So you will not get confused.  Okay.  So this is our table.  Very easily."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 910.0,
+            "end": 917.0,
+            "text": " Now what I do is,  I take the next feature.  Let's say we take one more feature.  Temperature.  So your table is made."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 917.0,
+            "end": 923.0,
+            "text": " Okay.  Always note this.  This is your table.  Now according to the second feature.  Let's take the second feature here."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 923.0,
+            "end": 932.0,
+            "text": " Temperature.  Temperature.  Now what will happen in the case of temperature?  Here.  See in temperature,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 932.0,
+            "end": 937.0,
+            "text": " how many options do you have?  Hot.  Sorry.  Hot.  Hot, mild and cool."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 937.0,
+            "end": 947.0,
+            "text": " Okay.  So hot, mild and cool.  So I will take 3 features here.  And I will put here.  Hot, mild and cold."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 947.0,
+            "end": 954.0,
+            "text": " Okay.  And here I will write yes or no.  So you can calculate guys.  Very simply.  In the case of hot,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 954.0,
+            "end": 965.0,
+            "text": " there is no, no, 2 no.  And if I see one more,  there are 2 no and 2 yes.  So usually if you write here,  then you will write 2 no and 2 yes."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 965.0,
+            "end": 974.0,
+            "text": " And in the case of mild,  I have already done the calculation.  So you can see that.  4, 2, 3, 1.  So if I go to do the total of this,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 974.0,
+            "end": 982.0,
+            "text": " then it will be the same 95 again.  In the ratio of 95.  Okay.  Now here I will write  Probability of hot given yes."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 982.0,
+            "end": 992.0,
+            "text": " If I see,  obviously I can calculate here 2 by 9.  And this will be your 4 by 9.  And this will be your 3 by 9.  And if I calculate the probability of no,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 992.0,
+            "end": 1002.0,
+            "text": " then it will be very simple.  2 by 5, 2 by 5, 1 by 5.  Okay.  So I have also calculated this.  With temperature."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1002.0,
+            "end": 1010.0,
+            "text": " Why am I calculating?  I will tell you guys.  Because if I get a new feature tomorrow,  where I have the information of outlook and temperature,  then I will calculate the output of it."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1010.0,
+            "end": 1018.0,
+            "text": " In front of you.  And the next feature will be here.  I take it according to play.  Play is my output feature.  So play is my output feature."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1018.0,
+            "end": 1027.0,
+            "text": " You can see here play tennis.  And we will calculate the total overall.  In play, obviously we know what is there.  One is yes.  One is no."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1027.0,
+            "end": 1035.0,
+            "text": " Okay.  The total number of yes is 9.  The total number of no is 5.  So if I calculate the total of this,  then 14."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1035.0,
+            "end": 1046.0,
+            "text": " So if I calculate the probability of yes,  then I can write 9 by 14 here.  And if I calculate the probability of no,  then I can write 5 by 14 here.  So we have got both these values."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1046.0,
+            "end": 1056.0,
+            "text": " Because we need all these values in this equation.  That is the reason why I am computing this.  Okay.  Now let's go.  Tomorrow I got a new data."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1056.0,
+            "end": 1065.0,
+            "text": " New data came.  And I have to solve it with Naive Bayes,  based on the data set that I already have.  So you will calculate it.  Suppose I write here,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1065.0,
+            "end": 1082.0,
+            "text": " what is the probability of yes,  given the weather is sunny and hot.  Sunny is your outlook.  The sunny that you can see here,  is your outlook feature."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1082.0,
+            "end": 1092.0,
+            "text": " And hot is your temperature.  So in this case,  what should be my output?  What should be the probability of yes?  So tomorrow if I get a new test data,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1092.0,
+            "end": 1104.0,
+            "text": " where my first feature says,  your outlook,  the outlook that you can see here,  is sunny and your temperature is hot.  So on that day,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1104.0,
+            "end": 1114.0,
+            "text": " this guy will go to play tennis.  So what will be the output?  This is what we need to calculate.  Okay.  So if I change its formula,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1114.0,
+            "end": 1126.0,
+            "text": " here obviously this is my x1, x2 feature.  So what will I write here?  Probability of yes,  multiplied by probability of sunny,  given yes."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1126.0,
+            "end": 1135.0,
+            "text": " Right?  Or probability of hot,  given yes.  Okay?  This is done."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1135.0,
+            "end": 1144.0,
+            "text": " And I don't need to take the tension of the bottom.  There is no need to take the tension of the denominator.  Because the denominator is almost constant.  Okay?  Now similarly,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1144.0,
+            "end": 1154.0,
+            "text": " I calculate the probability of no,  given sunny, hot.  So what will happen here?  So here you will write,  probability of no,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1154.0,
+            "end": 1166.0,
+            "text": " multiplied by probability of sunny,  given no,  multiplied by probability of hot,  given no.  Okay?"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1166.0,
+            "end": 1174.0,
+            "text": " So this is done.  What will be the probability of sunny given no?  This is your value, 3 by 5.  Okay?  So let me equate."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1174.0,
+            "end": 1183.0,
+            "text": " I won't run away from here.  I will make it very simple for you.  First of all, let's assign this.  Let's assign this first.  Okay?"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1183.0,
+            "end": 1192.0,
+            "text": " So here I write,  probability of yes,  given sunny, hot.  So what should be its output?  First, probability of yes."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1192.0,
+            "end": 1199.0,
+            "text": " What is the probability of yes?  9 by 14.  Okay?  So here I will write,  9 by 14."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1199.0,
+            "end": 1207.0,
+            "text": " Okay?  Multiplied by,  what is probability of sunny given yes?  So you know how much is it obviously?  2 by 9."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1207.0,
+            "end": 1212.0,
+            "text": " Right?  Probability of sunny given yes,  this is what it is, right?  Probability of sunny given yes,  2 by 9."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1212.0,
+            "end": 1221.0,
+            "text": " So your value here is assigned,  2 by 9.  Multiplied by,  probability of hot given yes.  Probability of hot given yes,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1221.0,
+            "end": 1227.0,
+            "text": " you go here,  probability of hot given yes,  2 by 9.  This is also 2 by 9.  Obviously 2 by 9."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1227.0,
+            "end": 1236.0,
+            "text": " So here it will be calculated,  this 9, 9 will be cancelled.  This will be 2 times 1, 7.  So you will get this,  approximately 2 by 63."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1236.0,
+            "end": 1243.0,
+            "text": " And its value will be,  0.031.  So you have,  probability of yes,  with respect to sunny and hot,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1243.0,
+            "end": 1252.0,
+            "text": " your value is this.  Now similarly,  what I will do in the next one,  probability of no,  given sunny and hot,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1252.0,
+            "end": 1258.0,
+            "text": " I will calculate.  And I have to do the same thing,  what is the probability of no?  Here I will write,  probability of no,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1258.0,
+            "end": 1266.0,
+            "text": " multiplied by,  probability of sunny,  given no,  multiplied by,  probability of hot,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1266.0,
+            "end": 1272.0,
+            "text": " given no.  Okay?  So what is the probability of no?  See here,  by going up."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1272.0,
+            "end": 1279.0,
+            "text": " Here your probability of no,  will be 5 by 14.  So I will write here,  5 by 14,  multiplied by,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1279.0,
+            "end": 1285.0,
+            "text": " probability of sunny,  given no, what is it?  Probability of sunny,  given no,  will be 3 by 5 here."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1285.0,
+            "end": 1291.0,
+            "text": " Right?  So I will write here,  3 by 5.  And what is the probability of hot,  given no?"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1291.0,
+            "end": 1298.0,
+            "text": " Go here and see,  2 by 5.  So here my value will be,  2 by 5.  Okay?"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1298.0,
+            "end": 1306.0,
+            "text": " So I will cut here,  5 and 5.  2 times 1 is 7.  So this will be,  3 by 35."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1306.0,
+            "end": 1312.0,
+            "text": " And 3 by 35 is nothing but,  0.085.  Okay?  So here your value is,  0.031."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1312.0,
+            "end": 1318.0,
+            "text": " Here your value is,  0.085.  But still,  you always remember,  that you can't,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1318.0,
+            "end": 1323.0,
+            "text": " directly calculate it,  like this.  Obviously,  if you are saying,  probability of this type,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1323.0,
+            "end": 1328.0,
+            "text": " then it is definitely high.  Right?  0.085 is higher than,  0.031.  But you have to understand,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1328.0,
+            "end": 1333.0,
+            "text": " one thing that,  0.085,  if I say,  how will you calculate it,  in total,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1333.0,
+            "end": 1338.0,
+            "text": " and how will you find out,  the percentage?  So this is very important.  So we will see,  about this also."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1338.0,
+            "end": 1343.0,
+            "text": " So here I will write,  finally,  probability of hot,  given no,  will be 3 by 5."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1343.0,
+            "end": 1348.0,
+            "text": " Okay?  So here my value is,  3 by 5.  So finally,  probability of yes,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1348.0,
+            "end": 1353.0,
+            "text": " given sunny,  comma,  hot,  is equal to,  obviously I have calculated,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1353.0,
+            "end": 1358.0,
+            "text": " 0.031.  But,  we have to find out,  the percentage.  So what I will do is,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1358.0,
+            "end": 1363.0,
+            "text": " 0.031,  divided by,  0.031,  plus,  0.085."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1363.0,
+            "end": 1368.0,
+            "text": " If I calculate this,  then you will get,  approximately,  27 percentage.  And probability of no,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1368.0,
+            "end": 1373.0,
+            "text": " given sunny,  comma,  hot,  then you will get,  0.085,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1373.0,
+            "end": 1378.0,
+            "text": " divided by,  0.031,  plus,  0.085.  So here,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1378.0,
+            "end": 1383.0,
+            "text": " your value will be,  approximately,  73 percent.  So obviously,  this indicates that,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1383.0,
+            "end": 1388.0,
+            "text": " if tomorrow,  overcast,  or outlook,  your sunny,  or hot,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1388.0,
+            "end": 1393.0,
+            "text": " remains,  then,  the probability of no,  is more.  Because the probability of no,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1393.0,
+            "end": 1398.0,
+            "text": " is 73 or 73 percent.  So in this case,  my output,  no hot,  is 73."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1398.0,
+            "end": 1403.0,
+            "text": " So,  if tomorrow,  your outlook,  is sunny,  or hot,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1403.0,
+            "end": 1408.0,
+            "text": " then,  my output,  no hot,  will be.  And this is how,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1408.0,
+            "end": 1416.0,
+            "text": " we derive it from,  name bias theorem.  Right?  So,  this is how,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1416.0,
+            "end": 1421.0,
+            "text": " the whole name bias,  has been implemented.  So this is,  I have explained to you,  in a very good way,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1421.0,
+            "end": 1426.0,
+            "text": " the whole part 2.  Here,  you have calculated,  and seen,  each and every part,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1426.0,
+            "end": 1431.0,
+            "text": " each and every detail,  and finally,  how you are getting,  no,  you are able to find out."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1431.0,
+            "end": 1436.0,
+            "text": " Okay?  Let us,  give you an assignment.  This assignment will be,  if,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1436.0,
+            "end": 1441.0,
+            "text": " if,  the outlook,  is overcast,  or mild,  then,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1441.0,
+            "end": 1446.0,
+            "text": " what should be,  the output of this?  Okay?  So this is your assignment.  Please definitely do it."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1446.0,
+            "end": 1451.0,
+            "text": " So I hope,  you liked this video.  Please,  share it guys.  It takes a lot of hard work,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1451.0,
+            "end": 1456.0,
+            "text": " to make all these videos,  in depth,  by explaining you,  the whole math.  So,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1456.0,
+            "end": 1461.0,
+            "text": " yes,  for a YouTuber like us,  it is very difficult,  to make all these videos,  in depth,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1461.0,
+            "end": 1466.0,
+            "text": " and in detail.  So,  if you share it,  for a YouTuber like us,  it will be the best thing,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1466.0,
+            "end": 1471.0,
+            "text": " for us.  Okay?  So,  in the next video,  we will discuss,"
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1471.0,
+            "end": 1476.0,
+            "text": " some Python again,  and then,  I will talk about,  machine learning algorithm again.  This was it for my side."
+        },
+        {
+            "number": "11",
+            "title": "Hindi-Naive Baye's Machine Learning Algorithm Indepth Inution- Part 2",
+            "start": 1476.0,
+            "end": 1479.0,
+            "text": " Thank you,  one doll.  Bye-bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue our playlist of Machine Learning Algorithms in Krishnayak Hindi YouTube channel. Already I have uploaded all the videos up to Naive Bayes Machine Learning Algorithm. And this was part 1 where we saw what is Bayes Theorem. And we have also seen the formula of Bayes Theorem. If you will watch this playlist then you will know. I will still write the formula of Bayes Theorem. Now apart from that, what we are going to do in this part is we will see a small machine learning problem statement, a data set. And I will show you how to do its specific classification through Naive Bayes algorithm manually in this video. If you are new in my channel, please make sure that you subscribe the channel, press the bell notification icon because I am continuously uploading Python and Machine Learning videos. So you will see all the videos very soon. So let's start, what I am going to do here. I will start from here and I will write Naive Bayes algorithm here. And this is specifically part 2. We have already understood about Bayes Theorem, we have derived it. We have understood all those things. If you will see in machine learning playlist then we have discussed it in part 1. So here first of all we will write specifically Bayes Theorem. So this is our Bayes Theorem. I hope you all remember the formula. Probability of B bar A is equal to probability of B multiplied by probability of A or B. We call it A given B. Probability of A given B. Okay. Divided by probability of A. So this is your complete equation. Sorry. So this is your complete equation. We also call it Naive Bayes equation. I will write it in another color so that you can see it clearly. I have taken a new writing pad. So it is a bit difficult to adjust the new writing pad. So this is your complete equation. And we call it Bayes Theorem. Okay. So we call it Bayes Theorem. Now we will see how to solve a problem statement with the help of Bayes Theorem. If you are given a classification problem in machine learning algorithm then how to solve it. Always remember that any machine learning algorithm, specifically I say supervised ML, if we take the example of supervised ML, then what happens in its data set? You have features like X1, X2, X3, X4 and a specific output. If I take an example of classification, if I take an example of specific classification, then here you have outputs like 0s, 1s. If I talk about multi-class classification, then there are multiple different outputs and fixed number of categories. Okay. So here your data set will be there. And if I consider it as Y, which is my output, then according to that it is 0s and 1s. Okay. And we do the same specifically in classification problem. And we will use Naive Bayes to solve classification problem statement by using this equation. So if I have to change this equation according to this problem statement, then what should I do? Let's see. Okay. Because here you are seeing the equation that probability of B and A, and here probability of B multiplied by probability of A and B divided by probability of A. But here you have such features because these are your independent features. X1, X2, X3, X4. Right. And these are your output and dependent features. So you are clearly understanding this. So how will this equation change according to this problem statement? So here you assume that I write yes or no instead of 0s and 1s. Let's say this is my no because the output is binary. Consider it. No and yes. So with respect to this, your output is either no or yes and 0s or 1s. So if I convert this Bayes theorem with this equation, this data set, then something like this will happen. See, probability of B and A. What is written here? Probability of B and A. Okay. Probability of B given A. This means this. Probability of B given A. So here I will convert this. Probability of Y given X1, X2, X3, X4 like this to Xn. I am writing this as a generic equation. Here I have only 4 features. X1, X2, X3, X4. So I could have written it up to X4. But I am writing it generically up to Xn so that you understand this equation. After that, how will this equation be converted? If I have probability of B, then what will be the first element here? Probability of Y will be there. Perfect. I have written it here. Okay. Now multiplied by. See, there is a very important thing here. Probability of A given B. What is A? A is basically this. Okay. This independent feature of mine is A. Right. So what will I write here? I will write it here in a simple way. Probability of X1, X2, X3, X4 up till Xn. All the n features are given Y. Okay. Very simply. Given Y. Okay. And this will be divided by. If I go back to the base theorem and see what is it? Probability of A. So what is the probability of A? A is my whole. So I am replacing it here. X1, X2, X3, Xn. Very easily. I have converted it into the base theorem. The whole thing. So what will happen here? If I have to find Y, then I should know all this information. And if I calculate it according to this calculation, then I will get the output. How will I get it? I will give a simple example of it. You don't worry about it. Okay. Now let's go to the next step. How can we write this equation? So here I will write. I will write in another pen. Probability of Y multiplied by probability of X1 given Y. See, given Y. You always have to write. I want to split it. Okay. After that, next probability of X2 given Y. Probability of X3 given Y. By doing this, I can write probability of Xn given Y. Okay. I have just expanded it. I have expanded this equation like this. Now I will divide it by probability of X1. Here also you can write like this. Probability of X1, probability of X2 multiplied by probability of X3. By doing this, probability of Xn. I hope you are understanding this equation. Okay. In a very simple way. So this is my first equation for a machine learning classification problem statement. I will just add values here. It will calculate whether it is yes or no. What is the probability of yes or probability of no. Now this is my output. Yes. Right. And according to this, my equation was made. Similarly, I will make an output for the probability of no. Okay. So we have to write a formula for that too. So I will write here probability of no given X1, X2, X3 up to Xn. Okay. In a very simple way. Guys, I will give all these materials in my github. So you guys definitely check it out. So here I will write probability of n multiplied by probability of X1 given Y. Probability of X2 given Y. Probability of X3, Xn, Xn given Y. Divided by. Oops. Probability of X1, probability of X2, probability of X3, probability of Xn. And this will be multiplication. See, whatever is in between, this is multiplication. Okay. So now look at these two equations. This one is probability of yes by giving all these features. These are my independent features. If I am giving all these independent features, then what will be my output? With respect to yes. What is the probability with respect to yes? Similarly, here what is the probability of n with respect to all these independent features? Here two things will be very much common. You see, this denominator is same and this denominator is also same. So in both the cases, this thing is same. And we always have to find yes or no. So what we will do is make this constant. So this will become a complete constant. So we can also cancel this. It will not be important because every time we will be getting the same value. This is not going to change. Every time we will have to divide both of them by this number. So here we have made it constant. So here I write specifically that this is a constant. So we are not going to do anything with this. We are going to ignore this. Okay. Very simple. Now you must be thinking that Krish, fine, all this has happened. It has happened very well. So now what we will try to do is we will take a problem statement. Okay. We will take a problem statement and according to that problem statement, we will understand how to solve this through Naive Bias. Okay. So let's start about that thing. So guys, now we take a problem statement. And this problem statement is our data set. So this is a data set which has around how many features. See this is one feature, this is two features, three features, four features, five features. So this will be my X1, X2, X3, X4, X5. And this is specifically my output. Based on this feature, we have to predict that any person, Okay, all these features like outlook, temperature, humidity, and wind, according to that, will go to play tennis or not, we have to predict that we have to make such a model using Naive Bias. And there we are going to use the same thing that we have just discussed. Okay. So you have understood this equation. According to any data set of machine learning, we will apply the same equation later. But before that, I will make some small tables. Based on features. Let's say that we took the first feature, outlook. Okay. Outlook. Now in this outlook feature, there is a very important thing. Always remember, In an outlook, you see how many categories are there. So here you see, How many categories will you see in total? You will see a sunny, an overcast, and a rain. So I make those three categories here. So this is my sunny, and this is my overcast, and this is my rain. Okay. So these are your three main categories in the outlook feature. Now according to that, see its output, yes or no. Okay. There are two specific outputs. So here I will write yes or no. Okay. Because this is my output feature. Now let's see how many times no is in the case of sunny. Okay. You will see in a very simple way. Here, how many times no is in the case of sunny. So here you can see, one time no, two times no, and if I see a sunny here, three times no. So I note its count. So I will probably write the count in white color here. Three. Okay. This is very important because to apply the Naive Bayes algorithm, you will have to do all this. Now how many times yes is in the case of sunny. So you see here, one yes definitely is visible to me. And two yeses are visible. Okay. So in the case of sunny, there are two yeses. So here I have two yeses. Now how many yeses are there in the case of overcast. So in the case of overcast, you see here one yes and two yeses. Okay. So in the case of overcast, one yes, two yeses, three yeses and four yeses. So in the case of overcast, there are four yeses in total. And if you see no, then there will be zero no. You can see. In the case of overcast, in play tennis, the output is not no. Okay. And always remember that this is your output feature. Okay. Now what will happen in the case of rain? If you calculate, then in the case of rain, you will probably see one, two, three yeses. You can see guys. I will put the whole material from there. And there will be two noes. Okay. So you can see according to the data set. Now remember that I have to find the probability of yes. So what do I have to do to find the probability of yes? Total number of yeses. How much is the total number of yeses? You calculate here. Total number of yeses is 4 plus 2 is 6. 6 plus 3 is 9. And here is the total number of noes, 5. Okay. And what will be the total count of these two? 14. Okay. It will be 14. So probability of yes. Probability of yes. In this case, in the case of sunny, how will you calculate? Obviously 2 by 9. Right. So here I will write 2 by 9. Okay. And I write in a different color so that you can understand. So here we have to see specifically that the probability of yes with respect to sunny. Given sunny. Okay. So if you calculate here, then obviously its value will be 2 by 9. Because 2 times in sunny is yes. If you see in the time of overcast, then it will be 4 by 9. And if you see here, then it will be 3 by 9. Okay. Probability of yes. Right. With respect to this particular feature that is given. Now if I want to find the probability of no, then what will happen in the case of probability of no? In the case of probability of no, this is also very simple. You should understand by now. You can calculate it. But I will write here. So this will be 3 by 5. Okay. With respect to sunny. This will be 0 by 5. Which will be your value 0. And this will be 2 by 5. Because the total number of no's is 5. So this is your equation. Okay. So how will we consider this? See. When I am saying probability of yes with respect to sunny. So what will happen? You can write it like this. Probability of sunny given yes. Right. So this will be your specific value. 2 by 9. Okay. I will write the equation again. So you will not get confused. Okay. So this is our table. Very easily. Now what I do is, I take the next feature. Let's say we take one more feature. Temperature. So your table is made. Okay. Always note this. This is your table. Now according to the second feature. Let's take the second feature here. Temperature. Temperature. Now what will happen in the case of temperature? Here. See in temperature, how many options do you have? Hot. Sorry. Hot. Hot, mild and cool. Okay. So hot, mild and cool. So I will take 3 features here. And I will put here. Hot, mild and cold. Okay. And here I will write yes or no. So you can calculate guys. Very simply. In the case of hot, there is no, no, 2 no. And if I see one more, there are 2 no and 2 yes. So usually if you write here, then you will write 2 no and 2 yes. And in the case of mild, I have already done the calculation. So you can see that. 4, 2, 3, 1. So if I go to do the total of this, then it will be the same 95 again. In the ratio of 95. Okay. Now here I will write Probability of hot given yes. If I see, obviously I can calculate here 2 by 9. And this will be your 4 by 9. And this will be your 3 by 9. And if I calculate the probability of no, then it will be very simple. 2 by 5, 2 by 5, 1 by 5. Okay. So I have also calculated this. With temperature. Why am I calculating? I will tell you guys. Because if I get a new feature tomorrow, where I have the information of outlook and temperature, then I will calculate the output of it. In front of you. And the next feature will be here. I take it according to play. Play is my output feature. So play is my output feature. You can see here play tennis. And we will calculate the total overall. In play, obviously we know what is there. One is yes. One is no. Okay. The total number of yes is 9. The total number of no is 5. So if I calculate the total of this, then 14. So if I calculate the probability of yes, then I can write 9 by 14 here. And if I calculate the probability of no, then I can write 5 by 14 here. So we have got both these values. Because we need all these values in this equation. That is the reason why I am computing this. Okay. Now let's go. Tomorrow I got a new data. New data came. And I have to solve it with Naive Bayes, based on the data set that I already have. So you will calculate it. Suppose I write here, what is the probability of yes, given the weather is sunny and hot. Sunny is your outlook. The sunny that you can see here, is your outlook feature. And hot is your temperature. So in this case, what should be my output? What should be the probability of yes? So tomorrow if I get a new test data, where my first feature says, your outlook, the outlook that you can see here, is sunny and your temperature is hot. So on that day, this guy will go to play tennis. So what will be the output? This is what we need to calculate. Okay. So if I change its formula, here obviously this is my x1, x2 feature. So what will I write here? Probability of yes, multiplied by probability of sunny, given yes. Right? Or probability of hot, given yes. Okay? This is done. And I don't need to take the tension of the bottom. There is no need to take the tension of the denominator. Because the denominator is almost constant. Okay? Now similarly, I calculate the probability of no, given sunny, hot. So what will happen here? So here you will write, probability of no, multiplied by probability of sunny, given no, multiplied by probability of hot, given no. Okay? So this is done. What will be the probability of sunny given no? This is your value, 3 by 5. Okay? So let me equate. I won't run away from here. I will make it very simple for you. First of all, let's assign this. Let's assign this first. Okay? So here I write, probability of yes, given sunny, hot. So what should be its output? First, probability of yes. What is the probability of yes? 9 by 14. Okay? So here I will write, 9 by 14. Okay? Multiplied by, what is probability of sunny given yes? So you know how much is it obviously? 2 by 9. Right? Probability of sunny given yes, this is what it is, right? Probability of sunny given yes, 2 by 9. So your value here is assigned, 2 by 9. Multiplied by, probability of hot given yes. Probability of hot given yes, you go here, probability of hot given yes, 2 by 9. This is also 2 by 9. Obviously 2 by 9. So here it will be calculated, this 9, 9 will be cancelled. This will be 2 times 1, 7. So you will get this, approximately 2 by 63. And its value will be, 0.031. So you have, probability of yes, with respect to sunny and hot, your value is this. Now similarly, what I will do in the next one, probability of no, given sunny and hot, I will calculate. And I have to do the same thing, what is the probability of no? Here I will write, probability of no, multiplied by, probability of sunny, given no, multiplied by, probability of hot, given no. Okay? So what is the probability of no? See here, by going up. Here your probability of no, will be 5 by 14. So I will write here, 5 by 14, multiplied by, probability of sunny, given no, what is it? Probability of sunny, given no, will be 3 by 5 here. Right? So I will write here, 3 by 5. And what is the probability of hot, given no? Go here and see, 2 by 5. So here my value will be, 2 by 5. Okay? So I will cut here, 5 and 5. 2 times 1 is 7. So this will be, 3 by 35. And 3 by 35 is nothing but, 0.085. Okay? So here your value is, 0.031. Here your value is, 0.085. But still, you always remember, that you can't, directly calculate it, like this. Obviously, if you are saying, probability of this type, then it is definitely high. Right? 0.085 is higher than, 0.031. But you have to understand, one thing that, 0.085, if I say, how will you calculate it, in total, and how will you find out, the percentage? So this is very important. So we will see, about this also. So here I will write, finally, probability of hot, given no, will be 3 by 5. Okay? So here my value is, 3 by 5. So finally, probability of yes, given sunny, comma, hot, is equal to, obviously I have calculated, 0.031. But, we have to find out, the percentage. So what I will do is, 0.031, divided by, 0.031, plus, 0.085. If I calculate this, then you will get, approximately, 27 percentage. And probability of no, given sunny, comma, hot, then you will get, 0.085, divided by, 0.031, plus, 0.085. So here, your value will be, approximately, 73 percent. So obviously, this indicates that, if tomorrow, overcast, or outlook, your sunny, or hot, remains, then, the probability of no, is more. Because the probability of no, is 73 or 73 percent. So in this case, my output, no hot, is 73. So, if tomorrow, your outlook, is sunny, or hot, then, my output, no hot, will be. And this is how, we derive it from, name bias theorem. Right? So, this is how, the whole name bias, has been implemented. So this is, I have explained to you, in a very good way, the whole part 2. Here, you have calculated, and seen, each and every part, each and every detail, and finally, how you are getting, no, you are able to find out. Okay? Let us, give you an assignment. This assignment will be, if, if, the outlook, is overcast, or mild, then, what should be, the output of this? Okay? So this is your assignment. Please definitely do it. So I hope, you liked this video. Please, share it guys. It takes a lot of hard work, to make all these videos, in depth, by explaining you, the whole math. So, yes, for a YouTuber like us, it is very difficult, to make all these videos, in depth, and in detail. So, if you share it, for a YouTuber like us, it will be the best thing, for us. Okay? So, in the next video, we will discuss, some Python again, and then, I will talk about, machine learning algorithm again. This was it for my side. Thank you, one doll. Bye-bye."
+}

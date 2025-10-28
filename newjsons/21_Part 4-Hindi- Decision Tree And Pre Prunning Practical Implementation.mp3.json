@@ -1,0 +1,474 @@
+{
+    "chunks": [
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 0.0,
+            "end": 20.3,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning and in today's video we will see  tree pruning technique in decision tree through Python.  This is a very important video guys because if you can understand this then  basically how you can do hyper parameter tuning in machine learning algorithms,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 20.3,
+            "end": 39.8,
+            "text": " you will get the complete idea from that.  And the machine learning algorithms of the assembled techniques that we are going to see in the future,  it will be very helpful for you in all those things.  So let's go without wasting any time, let's see.  We have already seen in the old video that how to do decision tree and post pruning through Python."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 39.8,
+            "end": 59.3,
+            "text": " Now let's go to pre pruning.  I am going to take the same code that I explained last time and I will make it revision again  that how to do post pruning.  So here I am going to take load iris dataset and I will execute it quickly guys.  I have already explained it in my old video, the link of the playlist will be in the description."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 59.3,
+            "end": 78.1,
+            "text": " So I will take the iris dataset and usually what we do is, we have given 4 features here.  What we will do with this is, we will predict the species.  And with these 4 features, I will basically construct the decision tree and do this prediction.  After that we have taken a simple independent and dependent feature here.  This is my x and y values."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 78.1,
+            "end": 101.1,
+            "text": " After that I also did train test split.  After doing train test split, if I want to apply decision tree, I will apply from escalon.tree import decision tree.  Now suppose I don't put any parameter here.  And I will final fit decision tree with x train and y train.  And after that if I see, you will be able to see here that the whole decision tree is constructed till the end."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 101.1,
+            "end": 121.7,
+            "text": " But I told you how post pruning is done.  In post pruning, first you make decision tree, after that you slice it, cut it.  So you have to cut in this level, this level, this level, this level.  And this is our thought process.  Now in this case you can see that there was no need to split here."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 121.7,
+            "end": 147.7,
+            "text": " Because the node here, you are getting 34 versicolor and 4 virginicolor.  So you can clearly see 2 categories that the middle category is the most.  And in this case you can see that the last category is the most.  So what I could have done is, I could have constructed this decision tree by applying max depth equal to 2.  So suppose I set up here and we call this post pruning."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 147.7,
+            "end": 166.1,
+            "text": " Because first I will make decision tree, after that I will play with parameters.  And after that if I construct, you can see that I am able to see till the second level.  I have cut the whole decision tree.  But there are problems in this guys.  Because always remember that we cannot run with these assumptions."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 166.1,
+            "end": 182.7,
+            "text": " So it is better that you run with the assumptions of pre pruning.  Pre pruning says that the way you are constructing decision tree,  at the same time you apply all these parameters.  You can apply max depth, you can apply different parameters.  So if I open sklearn decision tree here,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 182.7,
+            "end": 195.7,
+            "text": " you can see that I open sklearn decision tree classifier here.  And if I go inside this,  and here there are many parameters like you can use criterion,  which is useful out of these 3 criterion,  you can also experiment with these."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 195.7,
+            "end": 211.29999999999998,
+            "text": " You can experiment with splitter, max depth, minimum sample splits,  minimum sample leaf, minimum fraction weight, max feature.  You can play with all these things.  And while pre pruning, when it constructs your decision tree,  it will play with all the parameters."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 211.29999999999998,
+            "end": 222.89999999999998,
+            "text": " And with all the combination, the accuracy will be high,  that parameter will be selected.  So what is the process of this?  Let's do the discussion.  So here I have done the prediction of this post pruning."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 222.9,
+            "end": 235.9,
+            "text": " So we can see here that you are getting 98% accuracy.  This is fine.  But again understand, this is not a proper process.  Because you can't tell by looking at which parameter to apply.  So we start pre pruning."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 235.9,
+            "end": 249.5,
+            "text": " Here I have taken parameters.  Which parameters?  I have seen here, I have taken criterion,  I have to play with this, with splitter, with max depth.  So I have taken a list of all those parameters here."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 249.5,
+            "end": 264.1,
+            "text": " And what possible value can be here?  I have written it as key value pairs.  So basically this parameter is a dictionary.  And here I have written it specifically as key value pairs.  So criterion is equal to Gini, entropy, log loss."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 264.1,
+            "end": 272.1,
+            "text": " You can see, right?  Gini, entropy, log loss.  Splitter is best random.  Which all possible parameters?  I have made a list of all the parameters here."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 272.1,
+            "end": 282.1,
+            "text": " Max depth, I have to play with 5 levels.  1, 2, 3, 4, 5.  Now from this, it will be selected which is the best.  After that I have seen max features also.  There were 3 options in it."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 282.1,
+            "end": 291.5,
+            "text": " Auto, square root, log 2.  So I want to put all possible options.  And if you want to see possible options,  you can definitely check here.  If I want to use CC alpha also,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 291.5,
+            "end": 303.90000000000003,
+            "text": " then I will copy this and paste it here.  So see how I do it.  So after that I write here,  CC alpha and I will put copy paste here.  And what possible values can be there?"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 303.90000000000003,
+            "end": 314.1,
+            "text": " I will put all those things.  Let's say I have to put values here.  1, 2, 3, 4, 5, 6.  So all these possible options are there.  Now these parameters,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 314.1,
+            "end": 330.90000000000003,
+            "text": " I am experimenting while constructing decision tree.  So after that I execute this.  So my parameter will be basically dictionary.  But now there is a separate library called grid search CV.  Now what does grid search CV do here?"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 330.90000000000003,
+            "end": 342.3,
+            "text": " Because I said that I have to experiment with all parameters.  I have to train my dataset.  And the one who will have the most accuracy,  has to select all those parameters.  So grid search CV helps us for this."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 342.3,
+            "end": 353.1,
+            "text": " One more is randomized search CV  which we will see later.  And we will find out the differences between it.  What are the differences between grid search CV and randomized search CV?  But for now, we will take grid search CV."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 353.1,
+            "end": 364.1,
+            "text": " I have imported it.  It is in from sklearn.model selection.  And I imported it and took it here.  After that, I will put some values here by default.  Let's say I have defined the model here."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 364.1,
+            "end": 376.7,
+            "text": " Whatever is the default, I have defined the whole tree model.  Now if I go to grid search CV,  what parameters does it need?  The first parameter is your estimator.  Which model do you want to apply?"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 376.7,
+            "end": 388.7,
+            "text": " So I have to apply the decision tree classifier.  So that's why I have written it here.  After that, the next parameter is called param grid.  Param grid means whatever parameters I have initialized here,  it should be in key value pairs."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 388.7,
+            "end": 402.90000000000003,
+            "text": " I will assign that value here.  So that's why I have made param grid equal to parameter.  After that, this is a CV value which we call cross validation.  What does cross validation do?  It takes out train data and validation data in the same training data set."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 402.90000000000003,
+            "end": 412.90000000000003,
+            "text": " And it cross validates it accordingly.  If you are doing cross validation 5 here,  what are you doing in short?  I will tell you in this too.  What are you doing in short?"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 412.90000000000003,
+            "end": 425.3,
+            "text": " I will open an epic pen here.  So let's say you will understand completely from this  what is the meaning of cross validation?  Which we call CV.  So here is my pen."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 425.5,
+            "end": 438.7,
+            "text": " I will use it.  Let's say I have 1000 in training data set.  Now if I say cross validation is equal to 5,  then what will it do?  This 1000 data set will divide it like this."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 438.7,
+            "end": 461.90000000000003,
+            "text": " Let's say this is first, second, third, fourth.  See it very carefully, you will understand it.  Fifth.  Now here cross validation is equal to 5.  So if I divide 100 into 5,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 461.90000000000003,
+            "end": 470.90000000000003,
+            "text": " then what will be the remaining?  Sorry, if I divide 1000 into 5,  then what will be the remaining?  It will be this much.  20, 5 ones are 5 twos are 200."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 470.90000000000003,
+            "end": 479.90000000000003,
+            "text": " So what will be 200?  It will be my test data.  Or I can also say validation data.  So the training data,  whenever we train,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 479.9,
+            "end": 491.7,
+            "text": " usually we split this data into train data and validation data.  So if my data set value is 1000,  and I am saying apply cross validation 5 to it,  then initially what will it do?  It will divide 1000 into 5"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 491.7,
+            "end": 503.7,
+            "text": " and it will take 200 validation data.  So what will happen here?  In first cross validation is equal to 1,  800 will be your training data.  200 will be your test data."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 503.7,
+            "end": 518.5,
+            "text": " It will be fine if I start from here.  Okay, I will write it again.  So what will happen in cross validation is equal to 1?  The first 200 will be my test data.  So this will be my test data."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 518.5,
+            "end": 528.5,
+            "text": " Okay.  And this will be my train data.  Train data.  Similarly, what will happen next?  In cross validation 2,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 528.5,
+            "end": 537.5,
+            "text": " in cross validation 2,  the next 200 records will be my test.  And this will be my train data.  We can say test or validation  because I am validating here."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 538.3,
+            "end": 546.3,
+            "text": " After that, my next 200 will be recorded.  After that, what will happen?  After that, the final 200 will be recorded.  And the remaining will be my test data.  Right?"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 546.3,
+            "end": 556.3,
+            "text": " Sorry, the remaining will be my train data.  So in this case,  this is my train data,  this is validation data.  This is train data,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 556.3,
+            "end": 565.3,
+            "text": " this is also train data,  and this is also validation.  So in this way,  we will get the accuracy of each one.  We will get the accuracy of each one."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 566.0999999999999,
+            "end": 575.0999999999999,
+            "text": " And finally, the accuracy that we will get,  it will be the accuracy,  it will be the mean accuracy of all this.  Mean or average accuracy.  Okay?"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 575.0999999999999,
+            "end": 586.0999999999999,
+            "text": " So I hope you are understanding very clearly  why we have used cross validation here.  So I go here,  the scoring parameter will be our accuracy.  Now when I do CV, Fit, X-train, Y-train,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 586.0999999999999,
+            "end": 596.9,
+            "text": " then you see here,  it will do the complete experimentation.  You can see the complete thing here.  See, I initialized grid-style CV,  then I did Fit, X-train, Y-train."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 596.9,
+            "end": 605.9,
+            "text": " Now I go and see,  so basically,  this is going to apply sub-validation.  Now I take this CV,  and write it as best params,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 605.9,
+            "end": 616.9,
+            "text": " then it will show what your CC alpha has been selected,  what should be your criterion,  what should be your max depth,  what should be your max features,  and what should be your splitter."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 616.9,
+            "end": 629.6999999999999,
+            "text": " It is written very clearly here.  Now you can use all these features  to easily make your decision tree.  Now you can predict all this  with your decision tree."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 629.6999999999999,
+            "end": 639.6999999999999,
+            "text": " So after that,  if you want to predict,  then you can also do CV.predict.  And here my X-train data will be there.  So you can take your X-train data here."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 639.6999999999999,
+            "end": 654.5,
+            "text": " And whatever is your over-fitting criterion for fill-back,  I will again remove CC alpha once.  Let's say I remove CC alpha from here.  Now there is some problem with my model for fill-back,  which is not correct."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 654.5,
+            "end": 667.5,
+            "text": " So I play with the same parameters here.  Let's say auto square root of...  Okay, my syntax is wrong here.  Okay, I executed this.  Gridsrcv, this,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 667.5,
+            "end": 676.5,
+            "text": " fit on X-train, Y-train with cross-validation.  Now I am seeing CV params,  my criterion is Guinea,  all these sets have been selected.  Now I do the prediction of X-train,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 676.5,
+            "end": 688.3,
+            "text": " so here my entire output is coming to you.  CC alpha is selected in a different way,  I will tell you that later.  But I removed that CC alpha  because all these combinations usually give you good accuracy."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 688.3,
+            "end": 700.3,
+            "text": " So here is my Y-PRED.  Now what I am going to do is  from sklearn.metrics,  metrics,  import,"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 700.3,
+            "end": 712.0999999999999,
+            "text": " accuracy score,  accuracy score and classification report.  Let's see how much accuracy we will get.  So here is my accuracy score.  is equal to"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 712.0999999999999,
+            "end": 724.0999999999999,
+            "text": " I will put the score here.  And here is my accuracy score.  And here I put Y-PRED,  Y-TRAIN.  Sorry, Y-TEST."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 724.0999999999999,
+            "end": 736.0999999999999,
+            "text": " We will compute from Y-TEST.  Caps lock is on.  So Y-PRED, Y-TEST,  why it is not correct?  100, 5, 0. Okay."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 736.9,
+            "end": 750.9,
+            "text": " From X-TRAIN, I got Y-TRAIN.  Let me see what is Y-TEST here.  May be a small problem.  And what is Y-PRED?  Y-PRED, Y-TEST."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 752.9,
+            "end": 769.6999999999999,
+            "text": " Let me see what is Y-PRED here.  Okay, this size is showing wrong.  Now I have to see X-TEST, Y-TEST.  Y-TEST is usually  Y-TEST."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 769.6999999999999,
+            "end": 781.6999999999999,
+            "text": " Okay, I have done the prediction in X-TRAIN.  I have to do X-TEST here.  So it will be correct.  Now let me see.  So this will be my score here."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 781.6999999999999,
+            "end": 791.6999999999999,
+            "text": " I hope you have understood this.  Because here you can see Y-PRED and Y-TEST  have different size.  Because I have taken X-TRAIN instead of X-TEST.  Now your score is 94%."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 791.6999999999999,
+            "end": 802.5,
+            "text": " And this is a very good accuracy.  And I can say this will not over fit.  Because we have selected all parameters  and played.  Okay, if we see the classification report"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 802.5,
+            "end": 816.5,
+            "text": " because we can see the precision recall  and here is my Y-PRED  and Y-TEST.  So here you can see that the accuracy is very good.  It is somewhere around 94%."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 816.5,
+            "end": 827.3,
+            "text": " Now always keep this in mind  whenever you want to play with any algorithm  you play like this  and always make sure  you play with all parameters"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 827.3,
+            "end": 841.3,
+            "text": " and use GRIDSERCH CV.  So this is the whole pre-pruning technique.  I will give all these materials in the description.  Please make sure you subscribe to the channel.  See you in the next video."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 841.3,
+            "end": 852.0999999999999,
+            "text": " In the next video we will see what is decision tree regression.  Guys, if you want to support me  please make sure you subscribe to the channel.  Share the bell notification icon.  Press the bell notification icon"
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 852.0999999999999,
+            "end": 862.0999999999999,
+            "text": " so that whenever I upload a video  you get a notification.  Apart from that, if you want to help me  in the content making process  then you can also join our membership."
+        },
+        {
+            "number": "21",
+            "title": "Part 4-Hindi- Decision Tree And Pre Prunning Practical Implementation",
+            "start": 862.0999999999999,
+            "end": 868.0999999999999,
+            "text": " So thank you one doll.  This was it from my side. I will see you all in the next video.  Bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning and in today's video we will see tree pruning technique in decision tree through Python. This is a very important video guys because if you can understand this then basically how you can do hyper parameter tuning in machine learning algorithms, you will get the complete idea from that. And the machine learning algorithms of the assembled techniques that we are going to see in the future, it will be very helpful for you in all those things. So let's go without wasting any time, let's see. We have already seen in the old video that how to do decision tree and post pruning through Python. Now let's go to pre pruning. I am going to take the same code that I explained last time and I will make it revision again that how to do post pruning. So here I am going to take load iris dataset and I will execute it quickly guys. I have already explained it in my old video, the link of the playlist will be in the description. So I will take the iris dataset and usually what we do is, we have given 4 features here. What we will do with this is, we will predict the species. And with these 4 features, I will basically construct the decision tree and do this prediction. After that we have taken a simple independent and dependent feature here. This is my x and y values. After that I also did train test split. After doing train test split, if I want to apply decision tree, I will apply from escalon.tree import decision tree. Now suppose I don't put any parameter here. And I will final fit decision tree with x train and y train. And after that if I see, you will be able to see here that the whole decision tree is constructed till the end. But I told you how post pruning is done. In post pruning, first you make decision tree, after that you slice it, cut it. So you have to cut in this level, this level, this level, this level. And this is our thought process. Now in this case you can see that there was no need to split here. Because the node here, you are getting 34 versicolor and 4 virginicolor. So you can clearly see 2 categories that the middle category is the most. And in this case you can see that the last category is the most. So what I could have done is, I could have constructed this decision tree by applying max depth equal to 2. So suppose I set up here and we call this post pruning. Because first I will make decision tree, after that I will play with parameters. And after that if I construct, you can see that I am able to see till the second level. I have cut the whole decision tree. But there are problems in this guys. Because always remember that we cannot run with these assumptions. So it is better that you run with the assumptions of pre pruning. Pre pruning says that the way you are constructing decision tree, at the same time you apply all these parameters. You can apply max depth, you can apply different parameters. So if I open sklearn decision tree here, you can see that I open sklearn decision tree classifier here. And if I go inside this, and here there are many parameters like you can use criterion, which is useful out of these 3 criterion, you can also experiment with these. You can experiment with splitter, max depth, minimum sample splits, minimum sample leaf, minimum fraction weight, max feature. You can play with all these things. And while pre pruning, when it constructs your decision tree, it will play with all the parameters. And with all the combination, the accuracy will be high, that parameter will be selected. So what is the process of this? Let's do the discussion. So here I have done the prediction of this post pruning. So we can see here that you are getting 98% accuracy. This is fine. But again understand, this is not a proper process. Because you can't tell by looking at which parameter to apply. So we start pre pruning. Here I have taken parameters. Which parameters? I have seen here, I have taken criterion, I have to play with this, with splitter, with max depth. So I have taken a list of all those parameters here. And what possible value can be here? I have written it as key value pairs. So basically this parameter is a dictionary. And here I have written it specifically as key value pairs. So criterion is equal to Gini, entropy, log loss. You can see, right? Gini, entropy, log loss. Splitter is best random. Which all possible parameters? I have made a list of all the parameters here. Max depth, I have to play with 5 levels. 1, 2, 3, 4, 5. Now from this, it will be selected which is the best. After that I have seen max features also. There were 3 options in it. Auto, square root, log 2. So I want to put all possible options. And if you want to see possible options, you can definitely check here. If I want to use CC alpha also, then I will copy this and paste it here. So see how I do it. So after that I write here, CC alpha and I will put copy paste here. And what possible values can be there? I will put all those things. Let's say I have to put values here. 1, 2, 3, 4, 5, 6. So all these possible options are there. Now these parameters, I am experimenting while constructing decision tree. So after that I execute this. So my parameter will be basically dictionary. But now there is a separate library called grid search CV. Now what does grid search CV do here? Because I said that I have to experiment with all parameters. I have to train my dataset. And the one who will have the most accuracy, has to select all those parameters. So grid search CV helps us for this. One more is randomized search CV which we will see later. And we will find out the differences between it. What are the differences between grid search CV and randomized search CV? But for now, we will take grid search CV. I have imported it. It is in from sklearn.model selection. And I imported it and took it here. After that, I will put some values here by default. Let's say I have defined the model here. Whatever is the default, I have defined the whole tree model. Now if I go to grid search CV, what parameters does it need? The first parameter is your estimator. Which model do you want to apply? So I have to apply the decision tree classifier. So that's why I have written it here. After that, the next parameter is called param grid. Param grid means whatever parameters I have initialized here, it should be in key value pairs. I will assign that value here. So that's why I have made param grid equal to parameter. After that, this is a CV value which we call cross validation. What does cross validation do? It takes out train data and validation data in the same training data set. And it cross validates it accordingly. If you are doing cross validation 5 here, what are you doing in short? I will tell you in this too. What are you doing in short? I will open an epic pen here. So let's say you will understand completely from this what is the meaning of cross validation? Which we call CV. So here is my pen. I will use it. Let's say I have 1000 in training data set. Now if I say cross validation is equal to 5, then what will it do? This 1000 data set will divide it like this. Let's say this is first, second, third, fourth. See it very carefully, you will understand it. Fifth. Now here cross validation is equal to 5. So if I divide 100 into 5, then what will be the remaining? Sorry, if I divide 1000 into 5, then what will be the remaining? It will be this much. 20, 5 ones are 5 twos are 200. So what will be 200? It will be my test data. Or I can also say validation data. So the training data, whenever we train, usually we split this data into train data and validation data. So if my data set value is 1000, and I am saying apply cross validation 5 to it, then initially what will it do? It will divide 1000 into 5 and it will take 200 validation data. So what will happen here? In first cross validation is equal to 1, 800 will be your training data. 200 will be your test data. It will be fine if I start from here. Okay, I will write it again. So what will happen in cross validation is equal to 1? The first 200 will be my test data. So this will be my test data. Okay. And this will be my train data. Train data. Similarly, what will happen next? In cross validation 2, in cross validation 2, the next 200 records will be my test. And this will be my train data. We can say test or validation because I am validating here. After that, my next 200 will be recorded. After that, what will happen? After that, the final 200 will be recorded. And the remaining will be my test data. Right? Sorry, the remaining will be my train data. So in this case, this is my train data, this is validation data. This is train data, this is also train data, and this is also validation. So in this way, we will get the accuracy of each one. We will get the accuracy of each one. And finally, the accuracy that we will get, it will be the accuracy, it will be the mean accuracy of all this. Mean or average accuracy. Okay? So I hope you are understanding very clearly why we have used cross validation here. So I go here, the scoring parameter will be our accuracy. Now when I do CV, Fit, X-train, Y-train, then you see here, it will do the complete experimentation. You can see the complete thing here. See, I initialized grid-style CV, then I did Fit, X-train, Y-train. Now I go and see, so basically, this is going to apply sub-validation. Now I take this CV, and write it as best params, then it will show what your CC alpha has been selected, what should be your criterion, what should be your max depth, what should be your max features, and what should be your splitter. It is written very clearly here. Now you can use all these features to easily make your decision tree. Now you can predict all this with your decision tree. So after that, if you want to predict, then you can also do CV.predict. And here my X-train data will be there. So you can take your X-train data here. And whatever is your over-fitting criterion for fill-back, I will again remove CC alpha once. Let's say I remove CC alpha from here. Now there is some problem with my model for fill-back, which is not correct. So I play with the same parameters here. Let's say auto square root of... Okay, my syntax is wrong here. Okay, I executed this. Gridsrcv, this, fit on X-train, Y-train with cross-validation. Now I am seeing CV params, my criterion is Guinea, all these sets have been selected. Now I do the prediction of X-train, so here my entire output is coming to you. CC alpha is selected in a different way, I will tell you that later. But I removed that CC alpha because all these combinations usually give you good accuracy. So here is my Y-PRED. Now what I am going to do is from sklearn.metrics, metrics, import, accuracy score, accuracy score and classification report. Let's see how much accuracy we will get. So here is my accuracy score. is equal to I will put the score here. And here is my accuracy score. And here I put Y-PRED, Y-TRAIN. Sorry, Y-TEST. We will compute from Y-TEST. Caps lock is on. So Y-PRED, Y-TEST, why it is not correct? 100, 5, 0. Okay. From X-TRAIN, I got Y-TRAIN. Let me see what is Y-TEST here. May be a small problem. And what is Y-PRED? Y-PRED, Y-TEST. Let me see what is Y-PRED here. Okay, this size is showing wrong. Now I have to see X-TEST, Y-TEST. Y-TEST is usually Y-TEST. Okay, I have done the prediction in X-TRAIN. I have to do X-TEST here. So it will be correct. Now let me see. So this will be my score here. I hope you have understood this. Because here you can see Y-PRED and Y-TEST have different size. Because I have taken X-TRAIN instead of X-TEST. Now your score is 94%. And this is a very good accuracy. And I can say this will not over fit. Because we have selected all parameters and played. Okay, if we see the classification report because we can see the precision recall and here is my Y-PRED and Y-TEST. So here you can see that the accuracy is very good. It is somewhere around 94%. Now always keep this in mind whenever you want to play with any algorithm you play like this and always make sure you play with all parameters and use GRIDSERCH CV. So this is the whole pre-pruning technique. I will give all these materials in the description. Please make sure you subscribe to the channel. See you in the next video. In the next video we will see what is decision tree regression. Guys, if you want to support me please make sure you subscribe to the channel. Share the bell notification icon. Press the bell notification icon so that whenever I upload a video you get a notification. Apart from that, if you want to help me in the content making process then you can also join our membership. So thank you one doll. This was it from my side. I will see you all in the next video. Bye."
+}

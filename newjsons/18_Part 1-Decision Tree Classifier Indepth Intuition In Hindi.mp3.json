@@ -1,0 +1,1223 @@
+{
+    "chunks": [
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 0.0,
+            "end": 23.0,
+            "text": " Hello guys, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning and in today's video we will see an amazing algorithm  which we call decision tree.  Now, it is very important to know the decision tree algorithm because the algorithms we are going to see in the future  we will call it ensemble techniques where specifically we will see random forest and XGBoost."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 23.0,
+            "end": 46.0,
+            "text": " All those algorithms basically use decision trees, multiple decision trees.  So in today's video we will see the theoretical understanding of decision tree and in the next video we will see  how to implement it practically.  So let me share the screen without wasting time.  Please make sure to subscribe to the channel guys, share it with your friends"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 46.0,
+            "end": 69.0,
+            "text": " because all these videos are very important and all these are asked in interview questions.  And the way I am explaining in Hindi today, probably this will be beneficial to many people.  So let's focus on community building and make people understand and learn as much as possible.  So in today's video we are going to see decision tree.  Decision tree can be used for both classification and regression problem."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 69.0,
+            "end": 85.0,
+            "text": " I will explain you in this video according to classification.  In the coming video we will also do regression.  So let me talk about decision tree classifier.  There are two techniques, usually ID3 technique is one and the other is CART technique.  Now see, in both the techniques almost everything is same."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 85.0,
+            "end": 102.0,
+            "text": " We use entropy, Gini index, and information gain.  I will explain it to you if you don't know about it.  But if I talk specifically about CART, then the decision tree that is made,  there are only binary groups in it.  Means one decision tree splits in binary way."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 102.0,
+            "end": 120.0,
+            "text": " That is the difference between CART and ID3.  And we will know how the process inside it is.  Now I will talk about what we will focus in today's video.  We will focus on understanding entropy and Gini index.  And this is very important to understand an important topic which we call purity split."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 120.0,
+            "end": 146.0,
+            "text": " And the second important thing we have to understand is information gain.  This will help us to know which feature we have to split the decision tree with.  So we will cover all these things, we understand it very well.  First thing I want to explain to you easily is what is decision tree and what is it?  If you have studied Python or any programming language,"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 146.0,
+            "end": 174.0,
+            "text": " you usually write if else condition.  If I take an age input variable, let's say I have assigned 14.  Now let's say I have written a condition, if age is less than or equal to 15.  So here I will print the condition, the person is in school.  A simple if else condition, the person is in school."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 174.0,
+            "end": 198.0,
+            "text": " So this is my first condition.  After that I will put a condition in elif, if age is greater than 15 and age is less than or equal to 18.  I can say 18 or 21.  Then I can basically say that the person is in college.  Let's say I write college here."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 198.0,
+            "end": 221.0,
+            "text": " This is another condition, let's write another condition after that.  Else I can definitely say the person has passed college.  So here he has passed college, let's say I have written all these conditions.  Now see what is this, it is an if else condition.  So your first condition is here, which is your first condition."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 221.0,
+            "end": 242.0,
+            "text": " After that your second condition is this, your third condition is this.  So if I make this in the format of a binary tree structure or in the format of a tree structure,  then my first node will be less than or equal to 15.  Now less than or equal to 15 can be 1 yes or 1 no.  So this is my yes condition and this is my no condition."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 243.0,
+            "end": 261.0,
+            "text": " Now what will happen here in yes, I will get a leaf node that the person is in the school.  If it is in no, then a separate check will be applied here.  Which check? Greater than 15.  So I will put another check here, before that I will make this circle properly.  So you will feel better."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 261.0,
+            "end": 284.0,
+            "text": " So here if I have no, that basically means this condition is being executed.  And what is in this condition?  In this condition, if it is less than or equal to 15, if it is less than or equal to 15 and less than or equal to 21.  So here also your two conditions will be made, yes or no.  So in this condition, we can see that it is true or false."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 284.0,
+            "end": 312.0,
+            "text": " If it is false, then this will be our college, this will be our past college.  So here you can see that I have made this simple if-else condition in a decision tree in this way.  Now we will do the same thing with the data set.  And we will see how we make the decision tree if we have the features of the data set.  So we are going to do the same thing in all these things."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 312.0,
+            "end": 333.0,
+            "text": " But there are some important terms to make this decision tree.  Like your entropy, Gini index, what is this purity split, what is this impure split, why do we use this information gain.  Here you have seen that I have made the simple if-else condition in the decision tree.  So you will think that Krish this is very easy.  But understand that you have a data set, in the data set you have many features."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 333.0,
+            "end": 358.0,
+            "text": " And there is one output feature, let's say there are many independent features.  You have different types of data set, there is a classification data set and there is a regression data set.  So how you will solve this thing, we will see in this particular video.  And we will know that what is entropy or Gini index, what is information gain.  At the end of the day we will make such a tree so that it is very easy for us to take a decision."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 358.0,
+            "end": 382.0,
+            "text": " What we will do to take a decision, we will traverse from top to bottom.  Less than or equal to 15, we have traversed here, we have traversed here, we have traversed here, we have traversed here.  So in that I get a specific output.  So let's see, after seeing we will write here that I take a data set, that data set is very famous.  We call it play tennis data set, I will show you the screenshot, there is no problem."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 382.0,
+            "end": 409.0,
+            "text": " So I take it from another browser, so you will get the idea of what is that data set.  So I searched from Google and I will copy paste here.  So let's say I have this data set.  Now I hope you are able to see this data set, I hope you are able to understand this data set.  Now this data set is very simple, in my data set there are independent features like outlook, temperature, humidity, wind."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 409.0,
+            "end": 431.0,
+            "text": " These are all independent features and we have to predict based on this independent feature,  what is John, it is said by John, will he play tennis or not?  Whether the person is going to play tennis or not?  So we have to search this.  Now in this type of scenario we will see how we can split this data set."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 431.0,
+            "end": 454.0,
+            "text": " And we will understand that how to split it, how to split it, we will understand all that.  Please make sure that if you are liking the video, watch it till the end.  Because I am putting all these materials in Github link so that you can refer it.  So let's take one feature, this feature will be outlook.  So here I will take outlook."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 454.0,
+            "end": 482.0,
+            "text": " I am considering this, I will take outlook feature and we will split it.  We will split it according to the whole data set and we will see how it is coming.  So let's start.  Now according to outlook, first thing is outlook, now we will see how many yes and no are there.  So if you count how many total yes are there, if I count here 1,2,3,4,5,6,7,8,9."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 482.0,
+            "end": 505.0,
+            "text": " So I know that here 9 yes are there and how many no's are there?  If I see then I will do it from white, 1,2,3,4,5.  So here I have 5 no's.  Now I have split it from outlook, so see how many unique categories are there in outlook.  So you will see Sunny is a category, Overcast is a category, Rain is a category."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 505.0,
+            "end": 530.0,
+            "text": " Sunny, Overcast, Rain is a category.  So I will split it according to these 3 categories.  So here I have Sunny, Sunny.  So this is my first category Sunny and this is my second category.  So this category's name will be Overcast and this is my final category Rain."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 530.0,
+            "end": 548.0,
+            "text": " So I have made 3 categories here in this problem statement.  Now according to Sunny, how many yes and how many no's are there?  Now you count that.  Now see Sunny here is 1 no, 2 no and Sunny here is 3 no.  How many yes are there? 1 yes and 2 yes."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 548.0,
+            "end": 562.0,
+            "text": " So here if I see 2 yes and 3 no's.  You count like this for Overcast.  For Overcast you will see all are yes.  1 Overcast, 2 Overcast, 3 and 4.  So here you have 4 yes and 0 no's."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 562.0,
+            "end": 577.0,
+            "text": " There is no no in the case of Overcast.  What does it mean?  Whenever Outlook is Overcast, then that person will go to play tennis.  Whenever Overcast is there, then that person will go to play.  And in the last feature we will see Rain."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 577.0,
+            "end": 598.0,
+            "text": " In the case of Rain, how many yes and no's are there?  So here you are seeing 1 yes, 2 yes, 1 no, 3 yes and total 3 yes and 2 no.  So here I will write 3 yes and 2 no.  Now you will be thinking that why did you select Outlook only?  Why didn't you select other features like Temperature, Humidity and all?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 598.0,
+            "end": 612.0,
+            "text": " I will tell you about it.  Now I will tell you a simple thing that what I did first.  I took a feature and split it.  And after that I got 2 yes and 3 no's for this Sunny category.  For Overcast, 4 yes, 0 no, 3 yes and 2 no."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 612.0,
+            "end": 634.0,
+            "text": " That means whenever my Outlook is Overcast,  that means I know that person is going to play tennis.  So this type of leaf is called Leaf Node.  And this is not Leaf Node.  Here it is Leaf Node because here either you have all yes or you have 2 conditions."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 634.0,
+            "end": 653.0,
+            "text": " If you have all yes, then you can definitely say that it is Leaf Node.  Here you are seeing 0 no's and 4 yes.  If your scenario was like this that here I would have 5 no's and 0 yes,  then also we can call it basically Leaf Node.  Because here either you want yes or no."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 653.0,
+            "end": 668.0,
+            "text": " And in multi classification, yes, no and whatever category is there,  that is specifically needed.  So I hope you are understanding this.  So we call this Leaf Node.  Now the most important point, why are we making Leaf Node?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 668.0,
+            "end": 687.0,
+            "text": " Now see, if we have reached here, what can we do further?  Because this is an impure node, this is not Leaf Node.  We call it Leaf Node because it is basically pure split.  Because either we have yes or no.  In this case, 4 yes and 0 no's."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 687.0,
+            "end": 701.0,
+            "text": " So we will call this as pure split.  Because of that we get Leaf Node.  This is impure split because here you have 2 yes and 3 no's.  So we will call this as impure split.  And whenever you have an impure split, then what will you do next?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 701.0,
+            "end": 714.0,
+            "text": " You will take any other feature.  Let's say we will take temperature here and after taking temperature,  you will do splitting again.  Okay, you will do splitting again.  And until you split, you will not get Leaf Node."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 714.0,
+            "end": 729.0,
+            "text": " Similarly, in the case of rain, you will take any feature and split.  Now I will tell you which feature to take.  But understand that this is how decision tree works.  You have to take features and keep splitting.  Finally, until you get Leaf Node."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 729.0,
+            "end": 747.0,
+            "text": " Now here are 2 questions.  First thing, I told you about purity.  Now when we see, we get to know.  But mathematically, how to check if any split is a pure split or not?  This was my first question."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 747.0,
+            "end": 767.0,
+            "text": " So for this, we will use 2 techniques.  One is entropy and second technique is Gini Index.  So we will see both these techniques and understand its mathematical formula.  And according to that, we will discuss about it later.  And the second technique is Information Gain."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 769.0,
+            "end": 788.0,
+            "text": " Now in this Information Gain, because how is our second question?  You must be asking why we used this feature, Outlook.  Why we used temperature in this split?  So my question is how the features are selected?  This is very important for you to know."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 788.0,
+            "end": 805.0,
+            "text": " And we will use this technique for Information Gain.  So let's start.  First thing, we know about entropy and Gini Index.  So first is entropy.  And second technique is Gini Index."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 805.0,
+            "end": 820.0,
+            "text": " I have heard that Gini Index is also called Gini Impurity.  Something like that.  You will get it clearly in SK Learn.  If you search for SK Learn Decision Tree Classifier,  then you will see it clearly."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 820.0,
+            "end": 838.0,
+            "text": " I will show you probably.  Otherwise I will wait because it will be better to show you practically.  So instead of Gini Index, let's say I saw that Gini Impurity is written in SK Learn.  So I will write Gini Impurity here.  Gini Impurity."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 838.0,
+            "end": 848.0,
+            "text": " And I have to update Gini Impurity here too.  Now what is it?  It checks the purity.  Gini Impurity.  And this can be a very important interview question."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 849.0,
+            "end": 866.0,
+            "text": " Very very important interview question.  And I have seen this while asking people in interviews.  I have asked myself in my interviews.  So we understand very well and try to understand how it works.  The most important thing that I always tell is that"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 866.0,
+            "end": 878.0,
+            "text": " when you work in all these things,  it is very important for you to know maths.  So let's go to the first thing, the formula of entropy.  The formula of entropy is very simple.  I will write here H of S."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 878.0,
+            "end": 889.0,
+            "text": " We usually define entropy like this.  It is written like this in many research papers.  Let's say that I have a binary classification problem.  So I will expand its formula.  So I can write a formula here."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 889.0,
+            "end": 902.0,
+            "text": " Minus P plus.  P plus means probability of being positive.  Whenever there is a binary classification,  then yes or no is there.  In many outputs."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 902.0,
+            "end": 914.0,
+            "text": " So I will consider yes as positive and no as negative.  If there can be three categories,  then the probability of C1, probability of C2,  probability of C3 can be done.  So here too I have kept P plus because I am considering it as yes."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 914.0,
+            "end": 927.0,
+            "text": " So log base to P plus minus,  minus P minus,  log base to P minus.  So this is my formula.  Simple entropy for binary."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 927.0,
+            "end": 938.0,
+            "text": " For multi classification,  you can do probability of C1, probability of C2.  After that, do this type of formula.  So I hope you are understanding.  The formula of Gini impurity,"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 938.0,
+            "end": 948.0,
+            "text": " we basically write here G of I.  And we simply write this as  1 by summation of I is equal to 1 to n.  Probability square.  I will discuss about this."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 948.0,
+            "end": 960.0,
+            "text": " First of all, we will fix what is entropy.  Let's take a problem statement here.  In a very simple way.  So this is my feature 1.  Here I have 6 yes, 3 no."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 960.0,
+            "end": 970.0,
+            "text": " Suppose.  And this is my C1.  And this is my C2.  Two categories as usual.  As we showed earlier."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 971.0,
+            "end": 980.0,
+            "text": " Now in these two categories,  let's say this is split.  Here we have 3 yes and 3 no.  After that I will show you how entropy is calculated.  3 yes and 3 no."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 980.0,
+            "end": 989.0,
+            "text": " And here you have 3 yes and 0 no.  Okay.  Very simple split.  Now here you will see,  obviously you can see this leaf node."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 989.0,
+            "end": 997.0,
+            "text": " Okay.  We can see that this is a leaf node.  But how will you calculate it mathematically?  Okay.  So we will use this formula."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 997.0,
+            "end": 1004.0,
+            "text": " Okay.  So guys, you have understood this split.  So here we are getting leaf node.  Okay.  So obviously you will see that this is a leaf node."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1004.0,
+            "end": 1013.0,
+            "text": " Okay.  Because here I have 3 yes and 0 no.  Let's consider this is a leaf node.  Now I will prove mathematically whether this is a leaf node or not.  So let's say I calculate its entropy."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1013.0,
+            "end": 1019.0,
+            "text": " Entropy of C2.  Okay.  I calculate it.  So what is its formula?  Minus P plus."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1019.0,
+            "end": 1027.0,
+            "text": " Probability of plus.  Now how can I write here?  Minus 3.  What is the probability of plus?  Means what is the probability of yes here?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1027.0,
+            "end": 1034.0,
+            "text": " So here I can simply write 3 by 3.  Because total is 3 yes and 0 no.  3 plus 0 is 3.  Right.  So probability of 3."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1034.0,
+            "end": 1040.0,
+            "text": " How can we find out the probability of yes?  We will write like this.  Right.  Probability of plus.  Minus 3 by 3."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1040.0,
+            "end": 1046.0,
+            "text": " And I will write log base 2.  Probability of plus.  See here this formula is written.  Clearly.  Probability of plus."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1046.0,
+            "end": 1052.0,
+            "text": " So here also I will write 3 by 3.  Okay.  Again I will write minus.  What is here?  Probability of minus."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1052.0,
+            "end": 1059.0,
+            "text": " Now what is the probability of minus?  It is 0 no.  Right.  So here I will specifically write 0 by 3.  Log base 2 0 by 3."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1059.0,
+            "end": 1067.0,
+            "text": " So I hope you are getting this very clearly.  So obviously 0 by any number is 0.  So this whole thing is cancelled.  This is 1.  This is 1."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1067.0,
+            "end": 1075.0,
+            "text": " Log to the base 2 of 1.  What is this?  Minus 1 multiplied by log to the base 2 1.  So we will get its value as 0.  Now what is 0?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1075.0,
+            "end": 1085.0,
+            "text": " Whenever we get any 0, then this becomes our pure split.  Okay.  Pure split.  Okay.  Now if I talk about H of S."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1085.0,
+            "end": 1093.0,
+            "text": " Okay.  H of S.  Let's say that I know that H of pure.  Is this pure split or not?  We know that 0 is coming because this is pure split."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1093.0,
+            "end": 1101.0,
+            "text": " Right.  This category.  Let's say that we also find C1.  So we calculate H of C1.  And here again we will use the same equation."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1101.0,
+            "end": 1111.0,
+            "text": " What is probability of plus in this case?  So here I will write 3 by 6.  Log base 2 3 by 6 minus.  Okay.  3 by 6."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1111.0,
+            "end": 1119.0,
+            "text": " Log base 2 3 by 6.  Because this.  See 3 yes and 3 no.  That's why my formula is being made like this.  Right."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1119.0,
+            "end": 1129.0,
+            "text": " So if I calculate this.  And you can also calculate.  Then its value will be 1.  Now whenever the value is 1.  It means that this is a very impure split."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1129.0,
+            "end": 1138.0,
+            "text": " And you are also able to see in this way.  That here your 3 yes and 3 no.  Right.  Whenever 3 yes and 3 no. happens.  So you basically get 1."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1138.0,
+            "end": 1146.0,
+            "text": " And this is called impure split.  Because it is impure.  Because here you have 3 yes and 3 no.  Okay.  So you assume that this is not a leaf node."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1146.0,
+            "end": 1154.0,
+            "text": " We have to split more ahead.  Okay.  So this means that we.  You see entropy.  Whenever you go to calculate entropy."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1154.0,
+            "end": 1163.0,
+            "text": " Your range is always between 0 to 1.  So if I graphically tell you.  How does entropy look?  So how does entropy look?  We will draw here."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1163.0,
+            "end": 1173.0,
+            "text": " Let's say that this is my H of S.  H of S.  And this is my probability of plus.  And probability of minus.  Because see if my probability of plus is 0.5."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1173.0,
+            "end": 1182.0,
+            "text": " Then what will be my probability of minus?  1-0.5.  Right.  So this is also 0.5.  So the values of this will always range 0 to 1."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1182.0,
+            "end": 1191.0,
+            "text": " Probability of plus or minus.  So whenever my probability of plus is 0.5.  What does it mean?  Our H of S.  See in this case."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1191.0,
+            "end": 1197.0,
+            "text": " Probability of plus was 0.5.  3 by 6.  1 by 2.  0.5.  So what will happen always?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1197.0,
+            "end": 1207.0,
+            "text": " In this case, H of S will always be 1.  So I will make a point here.  Okay.  So whenever you have such a probability.  Where 3 yes and 3 no."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1207.0,
+            "end": 1215.0,
+            "text": " Now what is in this case?  Probability of yes is also 0.5.  Probability of no is also 0.5.  So in this case.  Your H of S should always be 1."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1215.0,
+            "end": 1229.0,
+            "text": " If your probability of plus is 0 or 1.  Then you will get such a graph.  Okay.  Always H of S and probability of plus or minus will be ranging between 0 to 1.  Now what is in this case?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1229.0,
+            "end": 1237.0,
+            "text": " What is in the case of impure split?  You know what is the probability of plus in this?  Probability of plus is always 1.  Right.  In this case."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1237.0,
+            "end": 1242.0,
+            "text": " 1 will come.  Right.  3 by 3.  1.  Always 1."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1242.0,
+            "end": 1247.0,
+            "text": " Right.  So what will happen in that case?  Probability of plus is 1.  So you can see here.  Your H of S will always be 0."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1247.0,
+            "end": 1254.0,
+            "text": " Okay.  Whenever H of S comes 0.  So what does it mean?  This is a pure split.  So you are satisfying both of these things from here."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1254.0,
+            "end": 1266.0,
+            "text": " If your 1 comes.  It means your split is completely impure split.  Whenever your 1 comes.  So you assume that it is impure split.  Whenever your output comes 0."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1266.0,
+            "end": 1274.0,
+            "text": " So what does it mean?  It is a pure split.  So we always understand from this graph.  So we will call this an entropy graph.  Right."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1274.0,
+            "end": 1285.0,
+            "text": " Entropy always varies from H of S.  Okay.  So here we definitely got one question.  Which is about entropy.  How to find pure split?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1285.0,
+            "end": 1298.0,
+            "text": " Now we will find and understand.  What is this thing?  So we missed one thing.  We have not discussed Gini impurity yet.  So in this case, how can we use Gini impurity?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1298.0,
+            "end": 1309.0,
+            "text": " In this one.  How can we use Gini impurity?  So we will see that now.  So now our second case is Gini impurity.  Which helps us to check the purity."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1309.0,
+            "end": 1320.0,
+            "text": " The formula of Gini impurity is very simple.  I had written here.  Gini impurity is equal to 1 minus summation of i is equal to 1 to n.  P square.  Okay."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1320.0,
+            "end": 1334.0,
+            "text": " Now remember what was that split.  We can also write this P square by expanding it more.  i is equal to 1 to n.  And here we will get probability of plus whole square.  Plus probability of minus whole square."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1334.0,
+            "end": 1341.0,
+            "text": " When I remove this summation.  Let's say I removed this summation.  So how will it be?  I will write it again here.  It will be very easy for you."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1341.0,
+            "end": 1357.0,
+            "text": " 1 minus probability of plus whole square.  Plus probability of minus whole square.  And this equation will expand more if you have more categories.  Okay.  So always remember this."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1357.0,
+            "end": 1370.0,
+            "text": " So if you have a split where there are 3 yes and 3 no.  In this you have 50-50% split.  So how will you put the equation in this case?  What is probability of plus?  Probability of plus is very simple."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1370.0,
+            "end": 1380.0,
+            "text": " 1 by 2 whole square.  3 by 6.  And in this case also what is probability of minus?  1 by 2 whole square.  So if you see here."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1380.0,
+            "end": 1394.0,
+            "text": " I will write here 1 by 4 plus 1 by 4.  1 by 4 plus 1 by 4 is nothing but 1 by 2.  So here you will get 1 minus 1 by 2 which is nothing but 0.5.  So whenever you have any impure split.  Very impure split of this type with 50-50%"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1394.0,
+            "end": 1408.0,
+            "text": " So your maximum value will be 0.5.  So if you have another split where there are 3 yes and 0 no.  So how will your equation be in this case?  Now see here.  Put it simply and see in this equation."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1408.0,
+            "end": 1420.0,
+            "text": " So 1 minus what is probability of plus whole square.  So this will be 3 by 3 which is nothing but 1 square.  Right.  Plus 0.  So this will be 1 minus 1 which is nothing but 0."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1420.0,
+            "end": 1434.0,
+            "text": " So in this case your value, minimum value.  Which we say is 0 of Gini impurity.  And maximum value is 0.5.  So that means whenever your probability is 0.5.  So your maximum value is 0.5."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1434.0,
+            "end": 1448.0,
+            "text": " Whenever the probability is 0.5 here.  So your maximum value is 0.5 or 0.  So if I discuss about Gini impurity.  So your graph becomes something like this.  So this is my Gini impurity graph."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1448.0,
+            "end": 1461.0,
+            "text": " So I hope you are getting to know this basic difference.  Entropy and Gini impurity.  Now in their case whenever I apply this formula.  Gini impurity whatever output it gives us.  For an impure split always 0.5."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1461.0,
+            "end": 1469.0,
+            "text": " Maximum goes up to 0.5.  And minimum value is 0.  What was there in this case?  It was between 0 to 1.  That's why I have made this graph."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1469.0,
+            "end": 1484.0,
+            "text": " And this is the basic difference of Gini impurity and entropy.  Anyone can ask this question in the interview.  You have to say directly Gini impurity ranges between 0 to 0.5.  Whereas entropy ranges between 0 to 1.  Okay."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1484.0,
+            "end": 1499.0,
+            "text": " But now the question will come.  Should you use Gini impurity or entropy?  See guys you can use both.  But if your data set is huge.  Then I will suggest you to use Gini impurity."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1499.0,
+            "end": 1505.0,
+            "text": " Otherwise use entropy.  Why?  Because in the case of entropy of formula D.  Log is used.  And simple maths is used in this."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1505.0,
+            "end": 1514.0,
+            "text": " So if I talk about log.  It will take more time for execution.  When compared to simple maths in Gini impurity.  Okay.  So I hope you have understood."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1514.0,
+            "end": 1527.0,
+            "text": " So we have completed this basically.  Purity split with respect to entropy and impurity.  Right.  Now the next video that is going to come.  That will be specifically about information gain."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1527.0,
+            "end": 1537.0,
+            "text": " Now information gain.  Here we have seen that.  How to determine a node.  Is it a pure split or an impure split?  You have seen here."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1537.0,
+            "end": 1544.0,
+            "text": " Both techniques are Gini.  Entropy and Gini impurity.  Now we will do this.  Krish.  Like a question can come to you."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1544.0,
+            "end": 1555.0,
+            "text": " Krish if I have feature F1, F2, F3.  How do I know.  How should my entire split be?  Should I start with F2?  After that should I go with F1?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1555.0,
+            "end": 1564.0,
+            "text": " After that should I go with F3?  Or first of all should I start with F1?  Or should I go with F2?  Or should I do the second split with F3?  How should I find out."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1564.0,
+            "end": 1574.0,
+            "text": " You have said that.  How to see pure split.  I have clearly told you that.  But what can we do about it?  So for that we have to see."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1574.0,
+            "end": 1582.0,
+            "text": " Information gain.  Now the information gain.  Which is very important.  Right.  So let's start about the information gain."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1582.0,
+            "end": 1592.0,
+            "text": " And we will try to understand it very easily.  And to understand it very lovingly.  And information gain is a very important topic.  Again for interview questions.  Okay."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1592.0,
+            "end": 1603.0,
+            "text": " So let's start.  Here I will write the formula of information gain.  So this is my information gain.  I know guys this video is getting a little big.  But I would like you to read all these topics in one video."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1603.0,
+            "end": 1612.0,
+            "text": " It is very important.  Okay.  Now the formula of information gain is very simple.  I can write here S, F1.  Okay."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1612.0,
+            "end": 1618.0,
+            "text": " Let's say feature 1.  I am saying something like this.  Like if I have a lot of features.  F1, F2, F3.  Right."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1618.0,
+            "end": 1628.0,
+            "text": " Which feature should I start with?  I have to check the information gain of each feature.  Only then I will be able to decide which feature we can do this with.  Let's say if I take F1 feature.  Here is F1 feature."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1628.0,
+            "end": 1636.0,
+            "text": " And I split it.  Let's say I have two categories.  C1, C2.  Okay.  And I take the next split F2."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1636.0,
+            "end": 1647.0,
+            "text": " Here I have category C3 and C4.  Okay.  Now which is the best split among these two?  Why should I start with F1 or F2?  There should be some reason for that too."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1647.0,
+            "end": 1658.0,
+            "text": " And we don't know directly by looking.  So what will we do about this?  We will calculate the information gain of both.  Let's say when I split F1.  Initially I had 9 yes and 5 no."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1658.0,
+            "end": 1666.0,
+            "text": " Okay.  After that when I split from C1.  6 yes and 2 no.  And after that I have 3 yes and 3 no.  Okay."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1666.0,
+            "end": 1681.0,
+            "text": " Now if I have a split like this.  So after this how will I calculate the information gain?  I am writing F1 as S, F1.  Because F1 is our root node in this case.  Now for this we can define the formula like this."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1681.0,
+            "end": 1690.0,
+            "text": " Is equal to H of S minus.  You already know H of S.  Entropy of root node.  Entropy we just saw.  H of S."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1690.0,
+            "end": 1699.0,
+            "text": " Here we clearly saw what is the formula of H of S.  Okay.  So H of S minus.  Summation of V belong to values.  I will explain every component."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1699.0,
+            "end": 1708.0,
+            "text": " So you don't take any tension.  S of V.  You see this formula.  You don't have to remember.  But you have to show exact importance of everything."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1708.0,
+            "end": 1715.0,
+            "text": " H of SV.  Okay.  Now the first thing is this split.  Okay.  This is the split."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1715.0,
+            "end": 1723.0,
+            "text": " So first of all what we will calculate?  H of S.  So here I write H of S is equal to.  Minus P plus.  I hope you know the formula."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1723.0,
+            "end": 1732.0,
+            "text": " Log 2 P plus minus P minus.  Log base 2 P minus.  Okay.  This was the formula.  Now the first thing."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1732.0,
+            "end": 1740.0,
+            "text": " Let's go.  H of S.  Here we calculate the entropy of the root node.  We calculate this entropy.  Okay."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1740.0,
+            "end": 1752.0,
+            "text": " In the case of H of S, we will talk about entropy of the root node.  Now in this case if you have to calculate.  What is minus P plus?  Means what is the probability of plus?  Here I can write 9 by 14."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1752.0,
+            "end": 1758.0,
+            "text": " It is very simple.  So I will write here.  Minus 9 by 14.  Log base 2.  9 by 14."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1758.0,
+            "end": 1767.0,
+            "text": " I hope you are very clear.  You are getting to know from this root node.  9 yes and 5 no.  What is the probability of P minus?  Here you can see 5 by 14."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1768.0,
+            "end": 1777.0,
+            "text": " Log base 2.  5 by 14.  Okay.  Now if I do this calculation.  So you do."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1778.0,
+            "end": 1786.0,
+            "text": " But I will give you the answer.  So that we do not waste much time in calculation.  Its answer will be 0.94.  So you see here.  One component has been calculated here."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1786.0,
+            "end": 1796.0,
+            "text": " What will we always call this?  Entropy of root node.  Entropy of root node.  Okay.  So I calculated here."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1796.0,
+            "end": 1804.0,
+            "text": " So what is this?  Come on, this has been calculated.  Now what is it about?  This is nothing.  This is entropy of category C1 and C2."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1804.0,
+            "end": 1811.0,
+            "text": " Now it is very important to find out both of these.  Right.  So let's find this too.  Let's find it in a very simple way.  Okay."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1811.0,
+            "end": 1820.0,
+            "text": " So first of all I will write here.  H of C1.  This means we are looking at its entropy.  C1.  So here is 6s and 2 nodes."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1820.0,
+            "end": 1828.0,
+            "text": " So you apply the formula again.  So this will be minus 6 by 8.  Log base 2.  6 by 8.  Right."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1828.0,
+            "end": 1834.0,
+            "text": " Minus 2 by 8.  Log base 2.  2 by 8.  Okay.  And if you calculate this."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1834.0,
+            "end": 1843.0,
+            "text": " Then you will get somewhere 0.81.  Similarly, if you calculate H of C2.  So.  Let's calculate this.  Now see there are 3s and 3 nodes."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1843.0,
+            "end": 1850.0,
+            "text": " It is an impure split.  And here we are calculating entropy.  Now what happens in the case of entropy?  In such an impure split.  Where the probability is 0.5."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1850.0,
+            "end": 1859.0,
+            "text": " Obviously it will be 1.  So we got this, we got this, we got this.  Now we will equate in this.  Right.  In this whole equation."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1859.0,
+            "end": 1868.0,
+            "text": " So first of all.  Now I will write the gain of.  S comma F1 is equal to.  What is H of S?  Here I will write 0.94 minus."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1868.0,
+            "end": 1876.0,
+            "text": " Minus.  Now see it is very simple.  Summation of.  Summation of V belongs to value.  V belongs to value means."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1876.0,
+            "end": 1886.0,
+            "text": " What is S of V divided by S?  S of V divided by S means.  If I go to the next split from this root node.  So what is the total value?  Now in the first case."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1886.0,
+            "end": 1892.0,
+            "text": " I have to find H of C1.  H of C1.  Okay.  So in this case.  What is SV?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1892.0,
+            "end": 1899.0,
+            "text": " SV means how many samples are left here?  Now here you can see.  8 samples are left.  Okay.  So 8 and the total number of samples."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1899.0,
+            "end": 1905.0,
+            "text": " We denote by S.  What was the total number of samples above?  14.  Okay.  So here I will write."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1905.0,
+            "end": 1912.0,
+            "text": " 8 by 14 minus.  Here I write.  8 by 14 multiplied by.  Multiplied by why?  Because this is multiplied by H of SV."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1912.0,
+            "end": 1919.0,
+            "text": " What is H of C1?  0.81.  So here you write 0.81.  0.81 plus.  Okay."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1919.0,
+            "end": 1924.0,
+            "text": " Plus.  And here you see.  What is in the next one?  What is C2?  See how much is it?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1924.0,
+            "end": 1929.0,
+            "text": " Total is 6.  6 divided by 14.  So here I will write.  6 divided by 14.  Multiplied by 1."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1929.0,
+            "end": 1935.0,
+            "text": " Because my impure split is this much.  Okay.  So I hope you are understanding this.  It is very easy.  It is a very easy calculation."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1935.0,
+            "end": 1940.0,
+            "text": " If you are not understanding.  See this thing.  Okay.  So 8 by 14.  Always remember."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1940.0,
+            "end": 1946.0,
+            "text": " This H.  S of V means how many samples are remaining.  In your split.  Here.  In a specific category."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1946.0,
+            "end": 1953.0,
+            "text": " S means.  What was the total number of samples in the root node?  9 plus.  9 plus 5.  14."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1953.0,
+            "end": 1958.0,
+            "text": " Okay.  So here I get.  0.049.  Okay.  So here is my gain."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1958.0,
+            "end": 1963.0,
+            "text": " With S of F1.  I have done it till the end.  Let's say that my S of F1.  I got this one.  Now let's say that I had one more split."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1963.0,
+            "end": 1968.0,
+            "text": " From F2.  And here my category was C3, C4.  And let's say that my.  Some yes or no came here.  Yes or no came here."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1968.0,
+            "end": 1973.0,
+            "text": " And finally I calculated.  S of F2.  And I got 0.051.  0.052.  Let's say."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1973.0,
+            "end": 1978.0,
+            "text": " Now.  You can see here.  That gain of F2 is always greater than 0.049.  So it is better that we do a split with F2.  This should be the conclusion."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1978.0,
+            "end": 1983.0,
+            "text": " So information gain is helping you.  Which features you should probably split.  And how to split.  So with this.  Let's say."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1983.0,
+            "end": 1988.0,
+            "text": " You are in a similar situation.  You are in a similar situation.  You are in the same category.  You are in the same category.  You are in the same category."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1988.0,
+            "end": 1993.0,
+            "text": " And you are in the same category.  And in the same category.  So what you will do.  You will do a split with F2.  So you will split with F2."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1993.0,
+            "end": 1998.0,
+            "text": " Now you will see that.  If I do a split with F2.  Then I will get.  0.051.  0.052."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 1998.0,
+            "end": 2021.48,
+            "text": " So information gain is helping you to know which feature you should split and how to split.  So I hope you understood these two points very well.  Entropy, Gini impurity and information gain.  And we basically use split for these three techniques.  So I hope you got the idea and understood whatever I have explained."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 2021.48,
+            "end": 2038.8000000000002,
+            "text": " I know the video has become a little long but I wanted to explain all these things in one video.  So I hope you understood.  In the next video, we will see this.  We just saw categories, our independent features were categories.  But when numerical values are there, how do we split them?"
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 2038.8000000000002,
+            "end": 2050.08,
+            "text": " So we will see that in the next video.  Please make sure you subscribe to the channel and press the bell notification icon.  It is taking a lot of effort to teach all this.  You can see.  So share it with all your friends."
+        },
+        {
+            "number": "18",
+            "title": "Part 1-Decision Tree Classifier Indepth Intuition In Hindi",
+            "start": 2050.08,
+            "end": 2057.36,
+            "text": " It is free content.  Focus on community building and give it to everyone.  This was it from my side.  Thank you and all.  Bye."
+        }
+    ],
+    "text": " Hello guys, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning and in today's video we will see an amazing algorithm which we call decision tree. Now, it is very important to know the decision tree algorithm because the algorithms we are going to see in the future we will call it ensemble techniques where specifically we will see random forest and XGBoost. All those algorithms basically use decision trees, multiple decision trees. So in today's video we will see the theoretical understanding of decision tree and in the next video we will see how to implement it practically. So let me share the screen without wasting time. Please make sure to subscribe to the channel guys, share it with your friends because all these videos are very important and all these are asked in interview questions. And the way I am explaining in Hindi today, probably this will be beneficial to many people. So let's focus on community building and make people understand and learn as much as possible. So in today's video we are going to see decision tree. Decision tree can be used for both classification and regression problem. I will explain you in this video according to classification. In the coming video we will also do regression. So let me talk about decision tree classifier. There are two techniques, usually ID3 technique is one and the other is CART technique. Now see, in both the techniques almost everything is same. We use entropy, Gini index, and information gain. I will explain it to you if you don't know about it. But if I talk specifically about CART, then the decision tree that is made, there are only binary groups in it. Means one decision tree splits in binary way. That is the difference between CART and ID3. And we will know how the process inside it is. Now I will talk about what we will focus in today's video. We will focus on understanding entropy and Gini index. And this is very important to understand an important topic which we call purity split. And the second important thing we have to understand is information gain. This will help us to know which feature we have to split the decision tree with. So we will cover all these things, we understand it very well. First thing I want to explain to you easily is what is decision tree and what is it? If you have studied Python or any programming language, you usually write if else condition. If I take an age input variable, let's say I have assigned 14. Now let's say I have written a condition, if age is less than or equal to 15. So here I will print the condition, the person is in school. A simple if else condition, the person is in school. So this is my first condition. After that I will put a condition in elif, if age is greater than 15 and age is less than or equal to 18. I can say 18 or 21. Then I can basically say that the person is in college. Let's say I write college here. This is another condition, let's write another condition after that. Else I can definitely say the person has passed college. So here he has passed college, let's say I have written all these conditions. Now see what is this, it is an if else condition. So your first condition is here, which is your first condition. After that your second condition is this, your third condition is this. So if I make this in the format of a binary tree structure or in the format of a tree structure, then my first node will be less than or equal to 15. Now less than or equal to 15 can be 1 yes or 1 no. So this is my yes condition and this is my no condition. Now what will happen here in yes, I will get a leaf node that the person is in the school. If it is in no, then a separate check will be applied here. Which check? Greater than 15. So I will put another check here, before that I will make this circle properly. So you will feel better. So here if I have no, that basically means this condition is being executed. And what is in this condition? In this condition, if it is less than or equal to 15, if it is less than or equal to 15 and less than or equal to 21. So here also your two conditions will be made, yes or no. So in this condition, we can see that it is true or false. If it is false, then this will be our college, this will be our past college. So here you can see that I have made this simple if-else condition in a decision tree in this way. Now we will do the same thing with the data set. And we will see how we make the decision tree if we have the features of the data set. So we are going to do the same thing in all these things. But there are some important terms to make this decision tree. Like your entropy, Gini index, what is this purity split, what is this impure split, why do we use this information gain. Here you have seen that I have made the simple if-else condition in the decision tree. So you will think that Krish this is very easy. But understand that you have a data set, in the data set you have many features. And there is one output feature, let's say there are many independent features. You have different types of data set, there is a classification data set and there is a regression data set. So how you will solve this thing, we will see in this particular video. And we will know that what is entropy or Gini index, what is information gain. At the end of the day we will make such a tree so that it is very easy for us to take a decision. What we will do to take a decision, we will traverse from top to bottom. Less than or equal to 15, we have traversed here, we have traversed here, we have traversed here, we have traversed here. So in that I get a specific output. So let's see, after seeing we will write here that I take a data set, that data set is very famous. We call it play tennis data set, I will show you the screenshot, there is no problem. So I take it from another browser, so you will get the idea of what is that data set. So I searched from Google and I will copy paste here. So let's say I have this data set. Now I hope you are able to see this data set, I hope you are able to understand this data set. Now this data set is very simple, in my data set there are independent features like outlook, temperature, humidity, wind. These are all independent features and we have to predict based on this independent feature, what is John, it is said by John, will he play tennis or not? Whether the person is going to play tennis or not? So we have to search this. Now in this type of scenario we will see how we can split this data set. And we will understand that how to split it, how to split it, we will understand all that. Please make sure that if you are liking the video, watch it till the end. Because I am putting all these materials in Github link so that you can refer it. So let's take one feature, this feature will be outlook. So here I will take outlook. I am considering this, I will take outlook feature and we will split it. We will split it according to the whole data set and we will see how it is coming. So let's start. Now according to outlook, first thing is outlook, now we will see how many yes and no are there. So if you count how many total yes are there, if I count here 1,2,3,4,5,6,7,8,9. So I know that here 9 yes are there and how many no's are there? If I see then I will do it from white, 1,2,3,4,5. So here I have 5 no's. Now I have split it from outlook, so see how many unique categories are there in outlook. So you will see Sunny is a category, Overcast is a category, Rain is a category. Sunny, Overcast, Rain is a category. So I will split it according to these 3 categories. So here I have Sunny, Sunny. So this is my first category Sunny and this is my second category. So this category's name will be Overcast and this is my final category Rain. So I have made 3 categories here in this problem statement. Now according to Sunny, how many yes and how many no's are there? Now you count that. Now see Sunny here is 1 no, 2 no and Sunny here is 3 no. How many yes are there? 1 yes and 2 yes. So here if I see 2 yes and 3 no's. You count like this for Overcast. For Overcast you will see all are yes. 1 Overcast, 2 Overcast, 3 and 4. So here you have 4 yes and 0 no's. There is no no in the case of Overcast. What does it mean? Whenever Outlook is Overcast, then that person will go to play tennis. Whenever Overcast is there, then that person will go to play. And in the last feature we will see Rain. In the case of Rain, how many yes and no's are there? So here you are seeing 1 yes, 2 yes, 1 no, 3 yes and total 3 yes and 2 no. So here I will write 3 yes and 2 no. Now you will be thinking that why did you select Outlook only? Why didn't you select other features like Temperature, Humidity and all? I will tell you about it. Now I will tell you a simple thing that what I did first. I took a feature and split it. And after that I got 2 yes and 3 no's for this Sunny category. For Overcast, 4 yes, 0 no, 3 yes and 2 no. That means whenever my Outlook is Overcast, that means I know that person is going to play tennis. So this type of leaf is called Leaf Node. And this is not Leaf Node. Here it is Leaf Node because here either you have all yes or you have 2 conditions. If you have all yes, then you can definitely say that it is Leaf Node. Here you are seeing 0 no's and 4 yes. If your scenario was like this that here I would have 5 no's and 0 yes, then also we can call it basically Leaf Node. Because here either you want yes or no. And in multi classification, yes, no and whatever category is there, that is specifically needed. So I hope you are understanding this. So we call this Leaf Node. Now the most important point, why are we making Leaf Node? Now see, if we have reached here, what can we do further? Because this is an impure node, this is not Leaf Node. We call it Leaf Node because it is basically pure split. Because either we have yes or no. In this case, 4 yes and 0 no's. So we will call this as pure split. Because of that we get Leaf Node. This is impure split because here you have 2 yes and 3 no's. So we will call this as impure split. And whenever you have an impure split, then what will you do next? You will take any other feature. Let's say we will take temperature here and after taking temperature, you will do splitting again. Okay, you will do splitting again. And until you split, you will not get Leaf Node. Similarly, in the case of rain, you will take any feature and split. Now I will tell you which feature to take. But understand that this is how decision tree works. You have to take features and keep splitting. Finally, until you get Leaf Node. Now here are 2 questions. First thing, I told you about purity. Now when we see, we get to know. But mathematically, how to check if any split is a pure split or not? This was my first question. So for this, we will use 2 techniques. One is entropy and second technique is Gini Index. So we will see both these techniques and understand its mathematical formula. And according to that, we will discuss about it later. And the second technique is Information Gain. Now in this Information Gain, because how is our second question? You must be asking why we used this feature, Outlook. Why we used temperature in this split? So my question is how the features are selected? This is very important for you to know. And we will use this technique for Information Gain. So let's start. First thing, we know about entropy and Gini Index. So first is entropy. And second technique is Gini Index. I have heard that Gini Index is also called Gini Impurity. Something like that. You will get it clearly in SK Learn. If you search for SK Learn Decision Tree Classifier, then you will see it clearly. I will show you probably. Otherwise I will wait because it will be better to show you practically. So instead of Gini Index, let's say I saw that Gini Impurity is written in SK Learn. So I will write Gini Impurity here. Gini Impurity. And I have to update Gini Impurity here too. Now what is it? It checks the purity. Gini Impurity. And this can be a very important interview question. Very very important interview question. And I have seen this while asking people in interviews. I have asked myself in my interviews. So we understand very well and try to understand how it works. The most important thing that I always tell is that when you work in all these things, it is very important for you to know maths. So let's go to the first thing, the formula of entropy. The formula of entropy is very simple. I will write here H of S. We usually define entropy like this. It is written like this in many research papers. Let's say that I have a binary classification problem. So I will expand its formula. So I can write a formula here. Minus P plus. P plus means probability of being positive. Whenever there is a binary classification, then yes or no is there. In many outputs. So I will consider yes as positive and no as negative. If there can be three categories, then the probability of C1, probability of C2, probability of C3 can be done. So here too I have kept P plus because I am considering it as yes. So log base to P plus minus, minus P minus, log base to P minus. So this is my formula. Simple entropy for binary. For multi classification, you can do probability of C1, probability of C2. After that, do this type of formula. So I hope you are understanding. The formula of Gini impurity, we basically write here G of I. And we simply write this as 1 by summation of I is equal to 1 to n. Probability square. I will discuss about this. First of all, we will fix what is entropy. Let's take a problem statement here. In a very simple way. So this is my feature 1. Here I have 6 yes, 3 no. Suppose. And this is my C1. And this is my C2. Two categories as usual. As we showed earlier. Now in these two categories, let's say this is split. Here we have 3 yes and 3 no. After that I will show you how entropy is calculated. 3 yes and 3 no. And here you have 3 yes and 0 no. Okay. Very simple split. Now here you will see, obviously you can see this leaf node. Okay. We can see that this is a leaf node. But how will you calculate it mathematically? Okay. So we will use this formula. Okay. So guys, you have understood this split. So here we are getting leaf node. Okay. So obviously you will see that this is a leaf node. Okay. Because here I have 3 yes and 0 no. Let's consider this is a leaf node. Now I will prove mathematically whether this is a leaf node or not. So let's say I calculate its entropy. Entropy of C2. Okay. I calculate it. So what is its formula? Minus P plus. Probability of plus. Now how can I write here? Minus 3. What is the probability of plus? Means what is the probability of yes here? So here I can simply write 3 by 3. Because total is 3 yes and 0 no. 3 plus 0 is 3. Right. So probability of 3. How can we find out the probability of yes? We will write like this. Right. Probability of plus. Minus 3 by 3. And I will write log base 2. Probability of plus. See here this formula is written. Clearly. Probability of plus. So here also I will write 3 by 3. Okay. Again I will write minus. What is here? Probability of minus. Now what is the probability of minus? It is 0 no. Right. So here I will specifically write 0 by 3. Log base 2 0 by 3. So I hope you are getting this very clearly. So obviously 0 by any number is 0. So this whole thing is cancelled. This is 1. This is 1. Log to the base 2 of 1. What is this? Minus 1 multiplied by log to the base 2 1. So we will get its value as 0. Now what is 0? Whenever we get any 0, then this becomes our pure split. Okay. Pure split. Okay. Now if I talk about H of S. Okay. H of S. Let's say that I know that H of pure. Is this pure split or not? We know that 0 is coming because this is pure split. Right. This category. Let's say that we also find C1. So we calculate H of C1. And here again we will use the same equation. What is probability of plus in this case? So here I will write 3 by 6. Log base 2 3 by 6 minus. Okay. 3 by 6. Log base 2 3 by 6. Because this. See 3 yes and 3 no. That's why my formula is being made like this. Right. So if I calculate this. And you can also calculate. Then its value will be 1. Now whenever the value is 1. It means that this is a very impure split. And you are also able to see in this way. That here your 3 yes and 3 no. Right. Whenever 3 yes and 3 no. happens. So you basically get 1. And this is called impure split. Because it is impure. Because here you have 3 yes and 3 no. Okay. So you assume that this is not a leaf node. We have to split more ahead. Okay. So this means that we. You see entropy. Whenever you go to calculate entropy. Your range is always between 0 to 1. So if I graphically tell you. How does entropy look? So how does entropy look? We will draw here. Let's say that this is my H of S. H of S. And this is my probability of plus. And probability of minus. Because see if my probability of plus is 0.5. Then what will be my probability of minus? 1-0.5. Right. So this is also 0.5. So the values of this will always range 0 to 1. Probability of plus or minus. So whenever my probability of plus is 0.5. What does it mean? Our H of S. See in this case. Probability of plus was 0.5. 3 by 6. 1 by 2. 0.5. So what will happen always? In this case, H of S will always be 1. So I will make a point here. Okay. So whenever you have such a probability. Where 3 yes and 3 no. Now what is in this case? Probability of yes is also 0.5. Probability of no is also 0.5. So in this case. Your H of S should always be 1. If your probability of plus is 0 or 1. Then you will get such a graph. Okay. Always H of S and probability of plus or minus will be ranging between 0 to 1. Now what is in this case? What is in the case of impure split? You know what is the probability of plus in this? Probability of plus is always 1. Right. In this case. 1 will come. Right. 3 by 3. 1. Always 1. Right. So what will happen in that case? Probability of plus is 1. So you can see here. Your H of S will always be 0. Okay. Whenever H of S comes 0. So what does it mean? This is a pure split. So you are satisfying both of these things from here. If your 1 comes. It means your split is completely impure split. Whenever your 1 comes. So you assume that it is impure split. Whenever your output comes 0. So what does it mean? It is a pure split. So we always understand from this graph. So we will call this an entropy graph. Right. Entropy always varies from H of S. Okay. So here we definitely got one question. Which is about entropy. How to find pure split? Now we will find and understand. What is this thing? So we missed one thing. We have not discussed Gini impurity yet. So in this case, how can we use Gini impurity? In this one. How can we use Gini impurity? So we will see that now. So now our second case is Gini impurity. Which helps us to check the purity. The formula of Gini impurity is very simple. I had written here. Gini impurity is equal to 1 minus summation of i is equal to 1 to n. P square. Okay. Now remember what was that split. We can also write this P square by expanding it more. i is equal to 1 to n. And here we will get probability of plus whole square. Plus probability of minus whole square. When I remove this summation. Let's say I removed this summation. So how will it be? I will write it again here. It will be very easy for you. 1 minus probability of plus whole square. Plus probability of minus whole square. And this equation will expand more if you have more categories. Okay. So always remember this. So if you have a split where there are 3 yes and 3 no. In this you have 50-50% split. So how will you put the equation in this case? What is probability of plus? Probability of plus is very simple. 1 by 2 whole square. 3 by 6. And in this case also what is probability of minus? 1 by 2 whole square. So if you see here. I will write here 1 by 4 plus 1 by 4. 1 by 4 plus 1 by 4 is nothing but 1 by 2. So here you will get 1 minus 1 by 2 which is nothing but 0.5. So whenever you have any impure split. Very impure split of this type with 50-50% So your maximum value will be 0.5. So if you have another split where there are 3 yes and 0 no. So how will your equation be in this case? Now see here. Put it simply and see in this equation. So 1 minus what is probability of plus whole square. So this will be 3 by 3 which is nothing but 1 square. Right. Plus 0. So this will be 1 minus 1 which is nothing but 0. So in this case your value, minimum value. Which we say is 0 of Gini impurity. And maximum value is 0.5. So that means whenever your probability is 0.5. So your maximum value is 0.5. Whenever the probability is 0.5 here. So your maximum value is 0.5 or 0. So if I discuss about Gini impurity. So your graph becomes something like this. So this is my Gini impurity graph. So I hope you are getting to know this basic difference. Entropy and Gini impurity. Now in their case whenever I apply this formula. Gini impurity whatever output it gives us. For an impure split always 0.5. Maximum goes up to 0.5. And minimum value is 0. What was there in this case? It was between 0 to 1. That's why I have made this graph. And this is the basic difference of Gini impurity and entropy. Anyone can ask this question in the interview. You have to say directly Gini impurity ranges between 0 to 0.5. Whereas entropy ranges between 0 to 1. Okay. But now the question will come. Should you use Gini impurity or entropy? See guys you can use both. But if your data set is huge. Then I will suggest you to use Gini impurity. Otherwise use entropy. Why? Because in the case of entropy of formula D. Log is used. And simple maths is used in this. So if I talk about log. It will take more time for execution. When compared to simple maths in Gini impurity. Okay. So I hope you have understood. So we have completed this basically. Purity split with respect to entropy and impurity. Right. Now the next video that is going to come. That will be specifically about information gain. Now information gain. Here we have seen that. How to determine a node. Is it a pure split or an impure split? You have seen here. Both techniques are Gini. Entropy and Gini impurity. Now we will do this. Krish. Like a question can come to you. Krish if I have feature F1, F2, F3. How do I know. How should my entire split be? Should I start with F2? After that should I go with F1? After that should I go with F3? Or first of all should I start with F1? Or should I go with F2? Or should I do the second split with F3? How should I find out. You have said that. How to see pure split. I have clearly told you that. But what can we do about it? So for that we have to see. Information gain. Now the information gain. Which is very important. Right. So let's start about the information gain. And we will try to understand it very easily. And to understand it very lovingly. And information gain is a very important topic. Again for interview questions. Okay. So let's start. Here I will write the formula of information gain. So this is my information gain. I know guys this video is getting a little big. But I would like you to read all these topics in one video. It is very important. Okay. Now the formula of information gain is very simple. I can write here S, F1. Okay. Let's say feature 1. I am saying something like this. Like if I have a lot of features. F1, F2, F3. Right. Which feature should I start with? I have to check the information gain of each feature. Only then I will be able to decide which feature we can do this with. Let's say if I take F1 feature. Here is F1 feature. And I split it. Let's say I have two categories. C1, C2. Okay. And I take the next split F2. Here I have category C3 and C4. Okay. Now which is the best split among these two? Why should I start with F1 or F2? There should be some reason for that too. And we don't know directly by looking. So what will we do about this? We will calculate the information gain of both. Let's say when I split F1. Initially I had 9 yes and 5 no. Okay. After that when I split from C1. 6 yes and 2 no. And after that I have 3 yes and 3 no. Okay. Now if I have a split like this. So after this how will I calculate the information gain? I am writing F1 as S, F1. Because F1 is our root node in this case. Now for this we can define the formula like this. Is equal to H of S minus. You already know H of S. Entropy of root node. Entropy we just saw. H of S. Here we clearly saw what is the formula of H of S. Okay. So H of S minus. Summation of V belong to values. I will explain every component. So you don't take any tension. S of V. You see this formula. You don't have to remember. But you have to show exact importance of everything. H of SV. Okay. Now the first thing is this split. Okay. This is the split. So first of all what we will calculate? H of S. So here I write H of S is equal to. Minus P plus. I hope you know the formula. Log 2 P plus minus P minus. Log base 2 P minus. Okay. This was the formula. Now the first thing. Let's go. H of S. Here we calculate the entropy of the root node. We calculate this entropy. Okay. In the case of H of S, we will talk about entropy of the root node. Now in this case if you have to calculate. What is minus P plus? Means what is the probability of plus? Here I can write 9 by 14. It is very simple. So I will write here. Minus 9 by 14. Log base 2. 9 by 14. I hope you are very clear. You are getting to know from this root node. 9 yes and 5 no. What is the probability of P minus? Here you can see 5 by 14. Log base 2. 5 by 14. Okay. Now if I do this calculation. So you do. But I will give you the answer. So that we do not waste much time in calculation. Its answer will be 0.94. So you see here. One component has been calculated here. What will we always call this? Entropy of root node. Entropy of root node. Okay. So I calculated here. So what is this? Come on, this has been calculated. Now what is it about? This is nothing. This is entropy of category C1 and C2. Now it is very important to find out both of these. Right. So let's find this too. Let's find it in a very simple way. Okay. So first of all I will write here. H of C1. This means we are looking at its entropy. C1. So here is 6s and 2 nodes. So you apply the formula again. So this will be minus 6 by 8. Log base 2. 6 by 8. Right. Minus 2 by 8. Log base 2. 2 by 8. Okay. And if you calculate this. Then you will get somewhere 0.81. Similarly, if you calculate H of C2. So. Let's calculate this. Now see there are 3s and 3 nodes. It is an impure split. And here we are calculating entropy. Now what happens in the case of entropy? In such an impure split. Where the probability is 0.5. Obviously it will be 1. So we got this, we got this, we got this. Now we will equate in this. Right. In this whole equation. So first of all. Now I will write the gain of. S comma F1 is equal to. What is H of S? Here I will write 0.94 minus. Minus. Now see it is very simple. Summation of. Summation of V belongs to value. V belongs to value means. What is S of V divided by S? S of V divided by S means. If I go to the next split from this root node. So what is the total value? Now in the first case. I have to find H of C1. H of C1. Okay. So in this case. What is SV? SV means how many samples are left here? Now here you can see. 8 samples are left. Okay. So 8 and the total number of samples. We denote by S. What was the total number of samples above? 14. Okay. So here I will write. 8 by 14 minus. Here I write. 8 by 14 multiplied by. Multiplied by why? Because this is multiplied by H of SV. What is H of C1? 0.81. So here you write 0.81. 0.81 plus. Okay. Plus. And here you see. What is in the next one? What is C2? See how much is it? Total is 6. 6 divided by 14. So here I will write. 6 divided by 14. Multiplied by 1. Because my impure split is this much. Okay. So I hope you are understanding this. It is very easy. It is a very easy calculation. If you are not understanding. See this thing. Okay. So 8 by 14. Always remember. This H. S of V means how many samples are remaining. In your split. Here. In a specific category. S means. What was the total number of samples in the root node? 9 plus. 9 plus 5. 14. Okay. So here I get. 0.049. Okay. So here is my gain. With S of F1. I have done it till the end. Let's say that my S of F1. I got this one. Now let's say that I had one more split. From F2. And here my category was C3, C4. And let's say that my. Some yes or no came here. Yes or no came here. And finally I calculated. S of F2. And I got 0.051. 0.052. Let's say. Now. You can see here. That gain of F2 is always greater than 0.049. So it is better that we do a split with F2. This should be the conclusion. So information gain is helping you. Which features you should probably split. And how to split. So with this. Let's say. You are in a similar situation. You are in a similar situation. You are in the same category. You are in the same category. You are in the same category. And you are in the same category. And in the same category. So what you will do. You will do a split with F2. So you will split with F2. Now you will see that. If I do a split with F2. Then I will get. 0.051. 0.052. So information gain is helping you to know which feature you should split and how to split. So I hope you understood these two points very well. Entropy, Gini impurity and information gain. And we basically use split for these three techniques. So I hope you got the idea and understood whatever I have explained. I know the video has become a little long but I wanted to explain all these things in one video. So I hope you understood. In the next video, we will see this. We just saw categories, our independent features were categories. But when numerical values are there, how do we split them? So we will see that in the next video. Please make sure you subscribe to the channel and press the bell notification icon. It is taking a lot of effort to teach all this. You can see. So share it with all your friends. It is free content. Focus on community building and give it to everyone. This was it from my side. Thank you and all. Bye."
+}

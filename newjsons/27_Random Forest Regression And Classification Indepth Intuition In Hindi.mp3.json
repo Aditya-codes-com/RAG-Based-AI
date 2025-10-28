@@ -1,0 +1,320 @@
+{
+    "chunks": [
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 0.0,
+            "end": 31.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, in today's video we are going to discuss about Random Forest Regression and Classification Machine Learning Algorithm.  If you see our Machine Learning Playlist, then we saw in the previous video what is Bagging and Boosting Technique.  Now when we talk about Bagging Technique, a good example of Bagging Technique that follows is Random Forest.  So the first algorithm of Bagging Technique is Random Forest."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 31.0,
+            "end": 60.0,
+            "text": " Now this algorithm is basically used to solve both regression and classification problems.  And if you remember I told you about Bagging Technique, let's say we have some data set.  We will use many models, base models like this.  Let's say we use n number of base models.  And we will train all these base models by giving sample of data set parallelly."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 60.0,
+            "end": 90.0,
+            "text": " So here you can see this is our complete data set.  And we will provide a sample of data set to this model which we will call M1, M2, M3, Mn.  So we will call this as base models.  And this base model can be of any type, linear regression, logistic, classification type algorithms.  So we pass all these data sets to all these models."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 90.0,
+            "end": 114.0,
+            "text": " And finally this model basically predicts.  Once we have trained, then we can basically predict this model.  Now once all these models are trained, what happens in Bagging is whenever any new data comes.  New data, whenever new data comes, then what happens, let's say this is a classification problem.  And I will specifically say binary classification, it can also be multiclass classification."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 114.0,
+            "end": 140.0,
+            "text": " Let's say that model 1 gave me 0 output, model 2 gave me 0 output, model 3 gave me 1 output.  And model 4 and n gave me 0 output.  So the final output of this new data, we use a thing here which we call majority voting classifier.  Majority voting classifier.  So what does it mean, the one who votes the most, we take that vote."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 140.0,
+            "end": 160.0,
+            "text": " So here you can see 0, 0, 0, there are many present in base learners.  So its specific output will be 0, this is of new data.  So this is how Bagging technique works.  Now this is in the case of classification, what will be in the case of regression,  whatever output we have, we calculate the average of this specific output."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 160.0,
+            "end": 178.0,
+            "text": " Average or mean.  So here what we will call this, we will call it base learners.  All these are different base learners.  And this base learner gets some sample of data set.  Now when we talk about random forest, let's go to understand about random forest."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 178.0,
+            "end": 199.0,
+            "text": " To understand about random forest.  Now in case of random forest, it also uses specifically bagging technique.  But here there are some changes in bagging technique.  When I am saying specifically bagging technique, then here there are some changes which I will tell you specifically.  Let's say this is my entire data set."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 199.0,
+            "end": 219.0,
+            "text": " This is my data set.  And it is super important for you to understand that random forest is a bagging technique but what are the specific differences in it.  Let's say this is the size of my data set.  If I go and see, then this is the size of my data set.  Let's say this is the size of my data set."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 219.0,
+            "end": 248.0,
+            "text": " This is the size of my data set.  That means this is the number of rows present.  And if I talk with respect to number of features, let's say I have a total of M features.  I am specifying M features and my data set size is D.  So in random forest, what type of machine learning algorithm do we use specifically?"
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 248.0,
+            "end": 260.0,
+            "text": " We call it decision tree.  So let's say this is my decision tree 1.  And let's say this is my decision tree 2.  Only decision tree is used in random forest.  And the other algorithm is not used."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 260.0,
+            "end": 278.0,
+            "text": " Let's say decision tree 3.  Let's make another decision tree.  Let's say I am using 4 decision trees for this problem statement.  So these are my base learners.  So decision tree is basically my base learners."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 278.0,
+            "end": 299.0,
+            "text": " Now two amazing things apply in random forest.  Now what we will do to the first decision tree is to apply some techniques.  Basically we take sample of data here with two techniques.  One is called row sampling.  Row sampling plus feature sampling."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 299.0,
+            "end": 315.0,
+            "text": " Now always remember this word because you have to say it specifically in the interview.  Whenever you take a sample of data, you will basically sample the row.  We will take only a few rows.  We will not take all the rows for the first decision tree.  Just a few rows."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 315.0,
+            "end": 332.0,
+            "text": " Similarly, we will take a few columns or features.  We will not take all the features when you are giving data to decision tree 1.  Let's say I have a lot of features here.  F1, F2, F3, F4, F5, F6.  So what we will do is let's say in decision tree 1,"
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 332.0,
+            "end": 350.0,
+            "text": " We will select a few features.  Like we selected F1, F3, F4.  And we will give those features to decision tree 1 to train decision tree.  Similarly, if I talk about rows,  Here also we give specific sample of rows."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 350.0,
+            "end": 367.0,
+            "text": " And that specific thing is called row sampling.  And we use one more word, row sampling with replacement.  Similarly, feature sampling with replacement can also be used.  So we will say row sampling with replacement.  Why is it called replacement? I will explain it in a while."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 367.0,
+            "end": 390.0,
+            "text": " So the row we are taking here, let's say we take D' row.  And the sample of features we take here, we will indicate it as M'.  So always remember that M' should be less than M.  And D' should be less than D.  So these are two conditions, very important conditions."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 390.0,
+            "end": 408.0,
+            "text": " I will write it again here.  The M' we are taking, its length should be less than M.  If my total number of features is 10, then it can be M'4, 5, 6.  It should be less than M.  Similarly, D' should be less than D."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 408.0,
+            "end": 429.0,
+            "text": " D is number of data points.  Whenever we do row sampling, we only give sample of data points to our base learner.  So this decision tree will probably train on this specific data.  Now we apply row sampling and feature sampling here again.  And when I say row sampling with replacement, then data points can be repeated here."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 429.0,
+            "end": 449.0,
+            "text": " The few data points that can be there in the data can be repeated.  This is my specific training data set.  So from this, let's say the data that was given in decision tree 1 can be repeated a little.  That's why we say row sampling with replacement.  Similarly, I will give more data here with row sampling and feature sampling."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 449.0,
+            "end": 470.0,
+            "text": " And here also features can be repeated, changed, new features can also be added.  Let's say I have passed F1, F3, F4 here.  Here I will pass F2, F3, F5.  Here I can pass F3, F4, F5, F6 like this.  So all these base learners are using feature sampling with replacement and provide all the data."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 470.0,
+            "end": 491.0,
+            "text": " And this is independent.  Always remember that these base learners are trained independently.  Base learners are trained independently in this specific data set.  Now finally, if you do classification problem, let's say that our data set was a binary classification problem.  So whenever I give my new data point, it will either give 0 or 1."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 491.0,
+            "end": 517.0,
+            "text": " So let's say this is also giving 0, this is also giving 0 and this is also giving 1.  So easily you can see here that we will get the output by using majority voting classifier.  In the case of classification, so in this case our output will be 0.  Whenever we pass new data, then usually majority voting classifier can come in the case of classification.  But what will happen in the case of regression?"
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 517.0,
+            "end": 550.0,
+            "text": " In case of regression, we will use average here.  So I will write very clearly here.  In case of classification, we will use majority voting classifier.  In case of regression, we will basically use average.  So what does this mean?"
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 550.0,
+            "end": 572.0,
+            "text": " I am saying that in the case of regression, whenever my new data comes, then some output will come.  Here specifically some continuous value will come.  Here also some continuous value will come.  So what I will do is if I take the average of all these values, then basically my specific thing will come as output.  So what we are seeing is that we are talking about the output."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 572.0,
+            "end": 592.0,
+            "text": " So this is the basic difference and how this random forest works.  I hope you are getting to know.  But I have to say some very important points which tells about interview related things.  In interview, obviously this working is very simple.  It is not that big but you have to remember these terms."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 592.0,
+            "end": 617.0,
+            "text": " What is row replacement, what is row sampling, what is feature sampling and what is all this thing.  Now let's say why we use random forest and what happened to this random forest?  Do you know guys that I am giving sample of data points to this base learner to train.  So this has different experts.  This is also a different expert, this is also a different expert, this is also a different expert, this is also a different expert."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 617.0,
+            "end": 645.0,
+            "text": " So when they combine their knowledge, then obviously our output is...  Because if you see in any team, if you understand majority voting, we use majority voting concept to take a decision.  So what happens is that our final decision becomes very accurate.  This random forest is also called bootstrap aggregation.  Bootstrap aggregation."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 645.0,
+            "end": 661.0,
+            "text": " So we use these specific words for this.  Bootstrap means it is split and we are aggregating.  We are aggregating everyone's output.  But an interview question can come.  Why should we use random forest even though we have decision tree?"
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 661.0,
+            "end": 682.0,
+            "text": " Because I can complete it separately from decision tree.  And I can also solve the classification and regression problem there.  What am I doing in random forest? I am using many decision trees.  Remember one thing guys, what is the problem in decision tree?  Whenever I make a decision tree without any hyper parameter tuning,"
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 682.0,
+            "end": 709.0,
+            "text": " What does it mean? I take only a single decision tree in depth.  So let's say I split it in full depth with all the features.  So in this scenario, we had already seen in decision tree,  Whenever we make such a decision tree in our training data set,  When we split it in full depth, then usually we get a scenario which is called overfitting."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 709.0,
+            "end": 730.0,
+            "text": " What does it mean? Overfitting means training accuracy is high.  Training accuracy is high.  And similarly, the test accuracy will be less.  I will write here that test accuracy will be less.  So whenever my training accuracy is very high but test accuracy is very less,"
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 730.0,
+            "end": 752.0,
+            "text": " Then we will say that the scenario of overfitting has come.  And we also write it in this way that whenever your training accuracy is high,  Then we will call it low bias and high variance.  You can see my machine learning playlist, I have already explained everything.  High variance."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 752.0,
+            "end": 775.0,
+            "text": " Now our main aim is that we are getting low bias, it is good.  Because our training accuracy should be high and test accuracy should be high.  So if I take the example of high, if my training accuracy is 90,  If we are getting test accuracy of 85%, then this is very good in the case of classification problem.  But if my test accuracy is 50% or 60%, then it is very bad."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 775.0,
+            "end": 795.0,
+            "text": " This is very bad.  So what we will do is, we have to make this high variance low variance.  And this high variance to low variance we will be able to do with random forest.  Why we can do with random forest?  Because in random forest we take multiple decision trees."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 795.0,
+            "end": 819.0,
+            "text": " We will take many parallel decision trees like this, which will split to the full depth.  So we will split one decision tree, multiple decision tree to the full depth.  But you know one very important thing, we give sample of rows and sample of features.  So when we give sample of rows and sample of features,  So for this specific data, this decision tree will be a separate expert."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 819.0,
+            "end": 849.0,
+            "text": " For different data, this decision tree will be a separate expert.  So from this scenario we can see that this high variance becomes low variance.  So if someone asks in the interview, why do you use random forest?  You say straight, in decision tree usually low bias and over fitting happens.  If we take decision tree by default, low bias and high variance."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 849.0,
+            "end": 872.0,
+            "text": " And if we have to convert this high variance to low variance,  And how we are converting? Because we are doing row sampling and feature sampling.  And this will be low bias only because this is the property of decision tree.  And we will be able to achieve this property with random forest.  Because we use multiple decision tree and with multiple decision tree we do row sampling and feature sampling."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 872.0,
+            "end": 898.0,
+            "text": " So this is a simple understanding to make you understand why random forest is used.  Now let me do one thing, in this data set, let's say I have changed 200 records.  I have suddenly brought new.  So will this impact? This model train will impact if I bring new 200 records in my data set.  It will not have that much impact because these 200 records will also split."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 898.0,
+            "end": 918.0,
+            "text": " All these decision trees and base learners will basically split.  And when they split, then this tree which is an expert, which we are calling base learners,  Will not be able to create that much impact.  Will not have that much impact for this decision tree.  So this will still be able to perform very well."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 918.0,
+            "end": 937.0,
+            "text": " Because all these 200 records will not go on one decision tree.  It will be split completely.  Let's say 50 went here, 50 went here, 50 went here, 50 went here.  So it will not have that much impact and it can be properly trained.  So this is the bagging technique about decision tree."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 937.0,
+            "end": 952.0,
+            "text": " We saw both regression and classification.  In the case of classification, we use majority voting classifier.  In the case of regression, we find out the average.  And we also understand that in decision tree, there is low bias and high variance.  And how are we doing this high variance and low variance?"
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 952.0,
+            "end": 964.0,
+            "text": " Understand that too. How are we doing?  Because we have to take multiple base learners.  And when we are taking multiple base learners,  We are also giving separate data points and features for each base learner.  Yes, it can be a little repeat, that is not a problem."
+        },
+        {
+            "number": "27",
+            "title": "Random Forest Regression And Classification Indepth Intuition In Hindi",
+            "start": 964.0,
+            "end": 974.0,
+            "text": " Okay, so I hope you liked this video.  Please make sure you subscribe to the channel.  Press the bell notification icon.  I will see you in the next video.  Thank you and all. Bye-bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, in today's video we are going to discuss about Random Forest Regression and Classification Machine Learning Algorithm. If you see our Machine Learning Playlist, then we saw in the previous video what is Bagging and Boosting Technique. Now when we talk about Bagging Technique, a good example of Bagging Technique that follows is Random Forest. So the first algorithm of Bagging Technique is Random Forest. Now this algorithm is basically used to solve both regression and classification problems. And if you remember I told you about Bagging Technique, let's say we have some data set. We will use many models, base models like this. Let's say we use n number of base models. And we will train all these base models by giving sample of data set parallelly. So here you can see this is our complete data set. And we will provide a sample of data set to this model which we will call M1, M2, M3, Mn. So we will call this as base models. And this base model can be of any type, linear regression, logistic, classification type algorithms. So we pass all these data sets to all these models. And finally this model basically predicts. Once we have trained, then we can basically predict this model. Now once all these models are trained, what happens in Bagging is whenever any new data comes. New data, whenever new data comes, then what happens, let's say this is a classification problem. And I will specifically say binary classification, it can also be multiclass classification. Let's say that model 1 gave me 0 output, model 2 gave me 0 output, model 3 gave me 1 output. And model 4 and n gave me 0 output. So the final output of this new data, we use a thing here which we call majority voting classifier. Majority voting classifier. So what does it mean, the one who votes the most, we take that vote. So here you can see 0, 0, 0, there are many present in base learners. So its specific output will be 0, this is of new data. So this is how Bagging technique works. Now this is in the case of classification, what will be in the case of regression, whatever output we have, we calculate the average of this specific output. Average or mean. So here what we will call this, we will call it base learners. All these are different base learners. And this base learner gets some sample of data set. Now when we talk about random forest, let's go to understand about random forest. To understand about random forest. Now in case of random forest, it also uses specifically bagging technique. But here there are some changes in bagging technique. When I am saying specifically bagging technique, then here there are some changes which I will tell you specifically. Let's say this is my entire data set. This is my data set. And it is super important for you to understand that random forest is a bagging technique but what are the specific differences in it. Let's say this is the size of my data set. If I go and see, then this is the size of my data set. Let's say this is the size of my data set. This is the size of my data set. That means this is the number of rows present. And if I talk with respect to number of features, let's say I have a total of M features. I am specifying M features and my data set size is D. So in random forest, what type of machine learning algorithm do we use specifically? We call it decision tree. So let's say this is my decision tree 1. And let's say this is my decision tree 2. Only decision tree is used in random forest. And the other algorithm is not used. Let's say decision tree 3. Let's make another decision tree. Let's say I am using 4 decision trees for this problem statement. So these are my base learners. So decision tree is basically my base learners. Now two amazing things apply in random forest. Now what we will do to the first decision tree is to apply some techniques. Basically we take sample of data here with two techniques. One is called row sampling. Row sampling plus feature sampling. Now always remember this word because you have to say it specifically in the interview. Whenever you take a sample of data, you will basically sample the row. We will take only a few rows. We will not take all the rows for the first decision tree. Just a few rows. Similarly, we will take a few columns or features. We will not take all the features when you are giving data to decision tree 1. Let's say I have a lot of features here. F1, F2, F3, F4, F5, F6. So what we will do is let's say in decision tree 1, We will select a few features. Like we selected F1, F3, F4. And we will give those features to decision tree 1 to train decision tree. Similarly, if I talk about rows, Here also we give specific sample of rows. And that specific thing is called row sampling. And we use one more word, row sampling with replacement. Similarly, feature sampling with replacement can also be used. So we will say row sampling with replacement. Why is it called replacement? I will explain it in a while. So the row we are taking here, let's say we take D' row. And the sample of features we take here, we will indicate it as M'. So always remember that M' should be less than M. And D' should be less than D. So these are two conditions, very important conditions. I will write it again here. The M' we are taking, its length should be less than M. If my total number of features is 10, then it can be M'4, 5, 6. It should be less than M. Similarly, D' should be less than D. D is number of data points. Whenever we do row sampling, we only give sample of data points to our base learner. So this decision tree will probably train on this specific data. Now we apply row sampling and feature sampling here again. And when I say row sampling with replacement, then data points can be repeated here. The few data points that can be there in the data can be repeated. This is my specific training data set. So from this, let's say the data that was given in decision tree 1 can be repeated a little. That's why we say row sampling with replacement. Similarly, I will give more data here with row sampling and feature sampling. And here also features can be repeated, changed, new features can also be added. Let's say I have passed F1, F3, F4 here. Here I will pass F2, F3, F5. Here I can pass F3, F4, F5, F6 like this. So all these base learners are using feature sampling with replacement and provide all the data. And this is independent. Always remember that these base learners are trained independently. Base learners are trained independently in this specific data set. Now finally, if you do classification problem, let's say that our data set was a binary classification problem. So whenever I give my new data point, it will either give 0 or 1. So let's say this is also giving 0, this is also giving 0 and this is also giving 1. So easily you can see here that we will get the output by using majority voting classifier. In the case of classification, so in this case our output will be 0. Whenever we pass new data, then usually majority voting classifier can come in the case of classification. But what will happen in the case of regression? In case of regression, we will use average here. So I will write very clearly here. In case of classification, we will use majority voting classifier. In case of regression, we will basically use average. So what does this mean? I am saying that in the case of regression, whenever my new data comes, then some output will come. Here specifically some continuous value will come. Here also some continuous value will come. So what I will do is if I take the average of all these values, then basically my specific thing will come as output. So what we are seeing is that we are talking about the output. So this is the basic difference and how this random forest works. I hope you are getting to know. But I have to say some very important points which tells about interview related things. In interview, obviously this working is very simple. It is not that big but you have to remember these terms. What is row replacement, what is row sampling, what is feature sampling and what is all this thing. Now let's say why we use random forest and what happened to this random forest? Do you know guys that I am giving sample of data points to this base learner to train. So this has different experts. This is also a different expert, this is also a different expert, this is also a different expert, this is also a different expert. So when they combine their knowledge, then obviously our output is... Because if you see in any team, if you understand majority voting, we use majority voting concept to take a decision. So what happens is that our final decision becomes very accurate. This random forest is also called bootstrap aggregation. Bootstrap aggregation. So we use these specific words for this. Bootstrap means it is split and we are aggregating. We are aggregating everyone's output. But an interview question can come. Why should we use random forest even though we have decision tree? Because I can complete it separately from decision tree. And I can also solve the classification and regression problem there. What am I doing in random forest? I am using many decision trees. Remember one thing guys, what is the problem in decision tree? Whenever I make a decision tree without any hyper parameter tuning, What does it mean? I take only a single decision tree in depth. So let's say I split it in full depth with all the features. So in this scenario, we had already seen in decision tree, Whenever we make such a decision tree in our training data set, When we split it in full depth, then usually we get a scenario which is called overfitting. What does it mean? Overfitting means training accuracy is high. Training accuracy is high. And similarly, the test accuracy will be less. I will write here that test accuracy will be less. So whenever my training accuracy is very high but test accuracy is very less, Then we will say that the scenario of overfitting has come. And we also write it in this way that whenever your training accuracy is high, Then we will call it low bias and high variance. You can see my machine learning playlist, I have already explained everything. High variance. Now our main aim is that we are getting low bias, it is good. Because our training accuracy should be high and test accuracy should be high. So if I take the example of high, if my training accuracy is 90, If we are getting test accuracy of 85%, then this is very good in the case of classification problem. But if my test accuracy is 50% or 60%, then it is very bad. This is very bad. So what we will do is, we have to make this high variance low variance. And this high variance to low variance we will be able to do with random forest. Why we can do with random forest? Because in random forest we take multiple decision trees. We will take many parallel decision trees like this, which will split to the full depth. So we will split one decision tree, multiple decision tree to the full depth. But you know one very important thing, we give sample of rows and sample of features. So when we give sample of rows and sample of features, So for this specific data, this decision tree will be a separate expert. For different data, this decision tree will be a separate expert. So from this scenario we can see that this high variance becomes low variance. So if someone asks in the interview, why do you use random forest? You say straight, in decision tree usually low bias and over fitting happens. If we take decision tree by default, low bias and high variance. And if we have to convert this high variance to low variance, And how we are converting? Because we are doing row sampling and feature sampling. And this will be low bias only because this is the property of decision tree. And we will be able to achieve this property with random forest. Because we use multiple decision tree and with multiple decision tree we do row sampling and feature sampling. So this is a simple understanding to make you understand why random forest is used. Now let me do one thing, in this data set, let's say I have changed 200 records. I have suddenly brought new. So will this impact? This model train will impact if I bring new 200 records in my data set. It will not have that much impact because these 200 records will also split. All these decision trees and base learners will basically split. And when they split, then this tree which is an expert, which we are calling base learners, Will not be able to create that much impact. Will not have that much impact for this decision tree. So this will still be able to perform very well. Because all these 200 records will not go on one decision tree. It will be split completely. Let's say 50 went here, 50 went here, 50 went here, 50 went here. So it will not have that much impact and it can be properly trained. So this is the bagging technique about decision tree. We saw both regression and classification. In the case of classification, we use majority voting classifier. In the case of regression, we find out the average. And we also understand that in decision tree, there is low bias and high variance. And how are we doing this high variance and low variance? Understand that too. How are we doing? Because we have to take multiple base learners. And when we are taking multiple base learners, We are also giving separate data points and features for each base learner. Yes, it can be a little repeat, that is not a problem. Okay, so I hope you liked this video. Please make sure you subscribe to the channel. Press the bell notification icon. I will see you in the next video. Thank you and all. Bye-bye."
+}

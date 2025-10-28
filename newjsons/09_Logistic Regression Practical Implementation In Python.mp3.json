@@ -1,0 +1,537 @@
+{
+    "chunks": [
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 0.0,
+            "end": 25.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning and in today's video we will see about Logistic Regression Practical Implementation.  Now one thing you should always keep in mind, all the best practices like hyper parameter tuning should be focused on it.  Any algorithm you basically implement then.  So in this video I am going to cover all the points."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 25.0,
+            "end": 50.0,
+            "text": " So please make sure to watch the video till the end and subscribe to the channel.  Press the bell notification icon and share it with maximum people because I am making Hindi videos of data science.  So let me share the screen with you.  So here is the screen and I will write the whole line by line code here and explain how we implement.  See guys, I am not taking a very big data set right now."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 50.0,
+            "end": 80.0,
+            "text": " We will see later because if you take any data set then you have to do feature engineering, EDA, so it is a very long process.  So here I will focus that if you take any logistic regression then how to tune it to hyper parameter.  And the process of tuning is very important and every algorithm should be done in the same way.  So let's start without wasting any time.  The first step we should do is import all the libraries."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 80.0,
+            "end": 106.0,
+            "text": " So first I will import Seaborn which is a visualization library.  After that I will import Pandas which we will use for data frames and for any transformation we will use this library for that specific thing.  After that we will use NumPy.  So here I have executed.  Just to start with I will take a basic problem statement and after that you can do any assignment with the problem statement."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 106.0,
+            "end": 120.0,
+            "text": " So here is my data frame and the data set which we are going to take is a very famous data set.  We call it Iris data set.  So I am going to take that.  If you want to load it then it is already available in the library.  SNS is Seaborn's library."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 120.0,
+            "end": 137.0,
+            "text": " So I will write Seaborn.loaddata set.  So here I will write specifically loaddata set and here I will write Iris.  Okay.  And we will put this in df.head.  So here is my data set."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 137.0,
+            "end": 159.0,
+            "text": " Here is a very simple data set.  You have features, your independent features are sepal length, sepal width, petal length and petal width.  We will predict the species column with these features.  Now how many types of species are there here.  If I show you, you will see that you will write species.unique."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 159.0,
+            "end": 177.0,
+            "text": " When you write like this then basically all the unique categories are of setosa, versicolor and virgini.  Now all the records here, the output of either one of these three will be there.  Okay.  So you have to remember this thing.  Now the next thing we have to focus on is,"
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 177.0,
+            "end": 200.0,
+            "text": " Whenever you take any data set, first check if there are any null values.  Now to find out whether there are null values or not, what can you do?  You can call a function df.isNull.  You can call .sum and you will get to know whether any missing values are there or not.  In the next problem statement, we will see how we solve missing values."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 200.0,
+            "end": 221.0,
+            "text": " There are many different ways.  But it is better that we understand it in a complete basic way and understand it well.  Now the second thing is that whenever we solve the problem statement of logistic regression,  then in logistic regression, it is used well for binary classification.  But here our number of outputs is three categories."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 221.0,
+            "end": 236.0,
+            "text": " So three categories are multiclass classification.  We will focus on binary classification.  So what I do is, I take out all the outputs of setosa from this data set.  Okay.  So if I have to take out the setosa category from the data set,"
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 236.0,
+            "end": 259.0,
+            "text": " then I will write it in a very simple way.  df.of species, which is my species category, is not equal to setosa.  So if I write this, then I will have to write setosa.  So if I write this, then you will get false and true values.  False and true values basically means that wherever your setosa is not there,"
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 259.0,
+            "end": 277.0,
+            "text": " all those will be true and where they are, they will be false.  If I have to take it out, then I can write it like this.  Okay. So wherever it is true, it will basically give you the setosa category.  But here what I have to focus on is to take out setosa.  I will work with other two categories, that is versicolor and virginica."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 277.0,
+            "end": 293.0,
+            "text": " Now I have to take out all the data points from this.  Right now, I am only getting to know about one column.  So if I write this df, then wherever my true will be, the same columns will be visible.  So in short, you will see only versicolor and virginica.  Not all the other columns."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 293.0,
+            "end": 311.0,
+            "text": " All the other rows and where the species setosa is not visible.  Okay. So this is my data set.  And since I am solving binary classification, I am going to use this.  So if I go and write df.head, then I will get all these things.  Now the next step will be very important."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 311.0,
+            "end": 325.0,
+            "text": " Okay. And in the next step, we will try one thing.  First of all, there are two categories of versicolor and virginica.  We cannot give it to our model just like that.  It has to be converted into some numerical format.  Like we can assign labels 0 and 1."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 325.0,
+            "end": 348.0,
+            "text": " So there are many different ways to do this.  I will tell you a very simple way which we call map.  So here I will write df of species.map.  And here in map, I will write what to assign to versicolor and what to assign to virginica.  So here I will write versicolor colon 0."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 348.0,
+            "end": 366.0,
+            "text": " I am saying, assign 0 label to versicolor wherever it is.  And assign 1 label to virginica wherever it is.  Okay. So I hope you are understanding this.  And you have to keep this in numerical format only.  Do not keep 0 and 1 in string."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 366.0,
+            "end": 383.0,
+            "text": " Otherwise, you will not be able to see those things.  Now when I execute this, then you see the df of species,  which was of versicolor and virginica, has become 0 and 1.  Now we will assign this to df of species.  So this is my step."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 383.0,
+            "end": 400.0,
+            "text": " A very good step.  It is getting an invalid syntax because I have written pipe here by mistake.  Now if I go and see df.head, then you will get 0 and 1.  So this is my whole 0 value.  Now what will be the next step?"
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 400.0,
+            "end": 427.0,
+            "text": " Now we will divide this into independent and dependent features.  So I will do the split here.  Independent split my dataset into independent and dependent features.  Okay. So I hope you have understood this much.  Now to do this, all my independent features like sepal length, petal width, petal length, petal width,"
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 427.0,
+            "end": 440.0,
+            "text": " these are my independent features.  I will put all these in one variable.  So for that I will use iloc.  So I will write df.iloc here.  And I will write here colon, colon, minus 1."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 440.0,
+            "end": 455.0,
+            "text": " Okay.  This means that except all the columns, except the last column, take all the other columns.  And in y, basically I will put my dependent feature.  Dependent means my output feature.  So here I will write colon, minus 1."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 455.0,
+            "end": 465.0,
+            "text": " Minus 1 means only the last feature.  Okay.  And this is my x and y.  So this much is done.  Now in the next step, we have to do a very important step."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 465.0,
+            "end": 476.0,
+            "text": " So this is my x and this is my y.  So you can see here 0 and 1.  Okay.  Now in the next step, we will basically use train test split.  Now for train test split, if we want to remember how to do it,"
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 476.0,
+            "end": 490.0,
+            "text": " you just search sklearn train test split.  You will get it here.  And you will also know where this specific model is.  And which library this model is in.  So from sklearn.model selection, I will import train test split."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 490.0,
+            "end": 509.0,
+            "text": " Okay.  So here I write from sklearn.model selection, import train test split.  Okay.  This is done.  Now for the next train test, you can write the code from here."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 509.0,
+            "end": 524.0,
+            "text": " So here is my train test split code.  So here I have copied and pasted.  I have removed dot dot dot here.  The size of this I keep, I will keep 25% here.  So this is my x train x test, y train y test."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 524.0,
+            "end": 540.0,
+            "text": " Perfect.  Here we have done it very well.  Now always remember that the test data is used for validation.  The model will predict from it and basically find out what things are there.  We can do everything about how the accuracy is coming."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 540.0,
+            "end": 559.0,
+            "text": " So we will use x train and y train specifically for our work.  And we will probably validate it, cross-validate it and do different things.  Now first thing, always remember if I see sklearn of logistic regression.  sklearn logistic regression.  Okay."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 559.0,
+            "end": 579.0,
+            "text": " Now if I go to sklearn.model and see, then you see a lot of parameters here.  Like penalty parameter.  We saw that L1, L2 is normalization, elastic net is normalization.  I have already explained all this theory in my machine learning playlist videos.  Okay."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 579.0,
+            "end": 593.0,
+            "text": " So there are a lot of parameters here but the most important parameter is your penalty.  After that your C value.  C value is also an important hyper parameter.  I have discussed mathematically again.  We will keep looking at the value of C according to the other values."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 593.0,
+            "end": 606.0,
+            "text": " Okay.  And you can play with all the other parameters.  But today I will show you a format that how you can do hyper parameter tuning with all these parameters.  And for that we will use grid search CV.  What does grid search CV do?"
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 606.0,
+            "end": 622.0,
+            "text": " It checks with all the combinations that with whom is the best accuracy.  So first thing I import here from sklearn.linearmodel.  And here I import logistic regression.  Okay.  So this is my logistic regression."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 622.0,
+            "end": 636.0,
+            "text": " After that I do regression is equal to logistic regression.  And here I put this regression.  So this regression is done.  My model is basically made.  And I give it the name classifier."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 636.0,
+            "end": 649.0,
+            "text": " Classifier is fine because logistic regression basically does classification.  Now grid search CV is used to do hyper parameter tuning.  See here I have selected all the parameters by default.  Right.  Penalty is L2, dual is this, C is this, value is this."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 649.0,
+            "end": 663.0,
+            "text": " But you can play with all these parameters.  Okay.  I will show you two parameters how to play.  But after seeing these two parameters you will easily understand the rest of the parameters.  So I will do from sklearn.model selection."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 663.0,
+            "end": 680.0,
+            "text": " And first thing I will import grid search CV.  So finally I imported grid search CV.  And here I will define parameters.  Now what I write in parameters, it will always have to be written in the dictionary.  Now to write anything in parameters, first thing I have to pick a keyword."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 680.0,
+            "end": 692.0,
+            "text": " Like I am saying I am going to play with penalty.  So I copy the penalty.  See here I copied the penalty.  And inside this I started specifying like a dictionary.  Okay."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 692.0,
+            "end": 704.0,
+            "text": " We will also keep the penalty in the string because it will play with all the parameters.  Now L2 is not the only penalty parameter.  There are many penalty parameters.  Like L1 is also done.  So I will put all of them in the list."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 704.0,
+            "end": 718.0,
+            "text": " So this is my L1.  Similarly I will do L1, L2.  And the last parameter which we use is called elastic net.  Okay.  So all these parameters are mine."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 718.0,
+            "end": 730.0,
+            "text": " Now next thing, the second parameter with which I am going to play is my,  let's say value of C, capital C.  So here what I will see is capital C.  Now I can put different values in capital C.  I can put values again."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 730.0,
+            "end": 755.0,
+            "text": " What I will do is put this key in the dictionary and here I select different values.  Like I will start with 1.  Let's say 1, 2, 3, 4, 5, 6, 8, comma, let's say 10, 20, 30, 40, 50.  We can take many such parameters.  Means what my algorithm is going to do?"
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 755.0,
+            "end": 768.0,
+            "text": " It is going to check all these parameters and tell which combination is best.  For now I am taking only these two for the film work.  Because I can tell you.  If you want to play with other parameters, like you want to play with max iteration.  Let's say I have taken max iteration."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 768.0,
+            "end": 788.0,
+            "text": " And here I have put max iteration.  So I will put comma here.  Now in this max iteration, I will put colon here and take different values.  Just say 100, 200, 300.  Let's say I have to check these three combinations."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 788.0,
+            "end": 805.0,
+            "text": " So I have defined all these parameters.  And I will execute it.  It means I am doing hyper parameter tuning with all these parameters.  After that I put grid search CV.  Now see here when I assign grid search CV, then which parameters are taken."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 805.0,
+            "end": 820.0,
+            "text": " Now I have to play with all these parameters.  So first thing is estimator.  Always remember which model is estimator.  So here in model I will write classifier.  Now the second parameter which will be here specifically is param grid."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 820.0,
+            "end": 836.0,
+            "text": " Now in param grid, what happens?  In param grid, this parameter will go.  So I will write parameter here.  Parameter, I have defined this parameter here.  It means it will play with all these parameters."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 836.0,
+            "end": 852.0,
+            "text": " Now after this, one more parameter comes which we call scoring.  Always remember scoring will be accuracy of classification problem.  If I talk about regression, it is called negative mean squared error.  You can search scoring parameters in SK learn.  So you will know all that."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 852.0,
+            "end": 871.0,
+            "text": " But in case of classification, we should focus on accuracy.  And apart from this, one more parameter used is cross validation.  Cross validation is a very important thing.  It means it will divide our training dataset internally in different ways  and apply all these parameters and find out which one is the best."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 871.0,
+            "end": 886.0,
+            "text": " So this is my grid search CV.  So I will write classifier underscore regressor here.  It means this is my model name now.  And I have executed it.  Classifier, okay."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 886.0,
+            "end": 897.0,
+            "text": " Here my spelling was wrong.  No problem.  You should get an error.  Then you will know how you are performing.  Now we will put fit on X train in front of classifier underscore regressor."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 897.0,
+            "end": 913.0,
+            "text": " Form a Y train.  Now when I fit these two, it will play with all the parameters.  There are some warnings, no problem.  But it is basically using all these combinations.  And finally my grid search CV is trained."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 913.0,
+            "end": 931.0,
+            "text": " Now I have to find out which parameter has been selected after training this much.  Which parameter has been selected?  So what I can do is I will print and write classifier regressor dot best param.  Best param.  So if I execute, then see C value is selected 1."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 931.0,
+            "end": 946.0,
+            "text": " Max iteration value is selected 100.  And penalty value is selected L2.  It means from all these parameters, they have got the best combination and output from this.  Okay, very easy.  Similarly, if I want to print,"
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 946.0,
+            "end": 960.0,
+            "text": " what was their score with this combination?  What was their accuracy score?  So here I write dot best underscore score.  So here you can see 97% accuracy is coming.  When there are many combinations in the training data set."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 960.0,
+            "end": 970.0,
+            "text": " Now finally I do prediction with this model.  So here I put prediction.  Okay.  And in prediction, I put all this.  What will I do in prediction?"
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 970.0,
+            "end": 986.0,
+            "text": " I will write classifier dot regressor dot predict.  And here I write x test.  So here you can see all my predictions are coming.  We will save this in y underscore pred.  Okay."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 986.0,
+            "end": 1001.0,
+            "text": " And this is my y prediction.  Now finally I calculate my accuracy score.  Okay.  And this always comes according to our text data.  So first of all, I import many libraries from matrix."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1001.0,
+            "end": 1009.0,
+            "text": " Import.  Okay.  What I am going to import?  Accuracy score.  And classification matrix."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1009.0,
+            "end": 1021.0,
+            "text": " Classification report.  And precision recall will come in the classification report.  So I will do both these things.  And I write score here.  And here I will have accuracy score."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1021.0,
+            "end": 1033.0,
+            "text": " And here one will go to y pred and one will go to y test.  So here we will see what is the accuracy.  And I print score here.  Okay.  So here we are getting 92% test accuracy."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1033.0,
+            "end": 1046.0,
+            "text": " Which is very very good.  Okay.  So you definitely see how good accuracy I am getting from all these hyperparameter tuning.  If I want to increase it more, I will play with other parameters.  Apart from that, you can also use classification report."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1046.0,
+            "end": 1061.0,
+            "text": " So I initialize the classification report and write y pred comma y test here.  So what will you get from this?  You will get precision recall.  So I print this so that its format is proper.  And here is mine."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1061.0,
+            "end": 1074.0,
+            "text": " So overall I am getting 92% with good precision recall and F1 score.  So this is a very good model which we made.  Now here is the whole process.  If you say that Krish you did not do anything in EDA.  What all did you have to do in EDA?"
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1074.0,
+            "end": 1082.0,
+            "text": " You can do a lot of things in EDA.  You can do feature selection.  You can do EDA.  I will tell you the example of doing EDA.  So what I will do here is EDA."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1082.0,
+            "end": 1098.0,
+            "text": " If I want to do EDA, then I can write snh.pairplot.  And here I put df.  And not df, I put x train.  And there is a hui parameter.  I can put this."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1098.0,
+            "end": 1107.0,
+            "text": " The hui parameter is y.  y underscore train.  So see if I execute, then some error is coming.  So truth value of a series is fine.  There is no problem."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1107.0,
+            "end": 1121.0,
+            "text": " We can also do this that here instead of writing like this,  I take it from df.  Because we can capture the whole information from the data frame.  Because we will know from it.  There are basically categories in the hui parameter."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1121.0,
+            "end": 1133.0,
+            "text": " So I write species here.  So see this is executing quickly.  And see how well all the diagrams are visible.  And here it shows you the relation of petal length and sepal width.  Everything is highly correlated."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1133.0,
+            "end": 1145.0,
+            "text": " If you want to see the correlation directly,  then you write like this df.core.  End.  So here you have direct correlation.  Here you can see positive correlation in everything."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1145.0,
+            "end": 1156.0,
+            "text": " If all this correlation is very good,  accuracy is usually high.  So you can definitely do this type of EDA.  But our main focus was how to do this.  How to do this hyperparameter tuning."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1156.0,
+            "end": 1169.0,
+            "text": " So I hope you liked this video.  If you like it, then please make sure you subscribe to the channel.  Press the bell notification icon.  And yes, I will keep up such type of videos.  Share it with all your friends."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1169.0,
+            "end": 1175.0,
+            "text": " I will see you all in the next video.  Have a great day.  Thank you, OneDoll.  And whenever you practice, take a little complex data set.  It's not that simple."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1175.0,
+            "end": 1186.0,
+            "text": " Because my main aim here was to put hyperparameter tuning.  But as we go ahead, I will take more complex data set and show you.  So this was it from my side.  Have a great day.  Thank you, OneDoll."
+        },
+        {
+            "number": "09",
+            "title": "Logistic Regression Practical Implementation In Python",
+            "start": 1186.0,
+            "end": 1187.0,
+            "text": " Bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning and in today's video we will see about Logistic Regression Practical Implementation. Now one thing you should always keep in mind, all the best practices like hyper parameter tuning should be focused on it. Any algorithm you basically implement then. So in this video I am going to cover all the points. So please make sure to watch the video till the end and subscribe to the channel. Press the bell notification icon and share it with maximum people because I am making Hindi videos of data science. So let me share the screen with you. So here is the screen and I will write the whole line by line code here and explain how we implement. See guys, I am not taking a very big data set right now. We will see later because if you take any data set then you have to do feature engineering, EDA, so it is a very long process. So here I will focus that if you take any logistic regression then how to tune it to hyper parameter. And the process of tuning is very important and every algorithm should be done in the same way. So let's start without wasting any time. The first step we should do is import all the libraries. So first I will import Seaborn which is a visualization library. After that I will import Pandas which we will use for data frames and for any transformation we will use this library for that specific thing. After that we will use NumPy. So here I have executed. Just to start with I will take a basic problem statement and after that you can do any assignment with the problem statement. So here is my data frame and the data set which we are going to take is a very famous data set. We call it Iris data set. So I am going to take that. If you want to load it then it is already available in the library. SNS is Seaborn's library. So I will write Seaborn.loaddata set. So here I will write specifically loaddata set and here I will write Iris. Okay. And we will put this in df.head. So here is my data set. Here is a very simple data set. You have features, your independent features are sepal length, sepal width, petal length and petal width. We will predict the species column with these features. Now how many types of species are there here. If I show you, you will see that you will write species.unique. When you write like this then basically all the unique categories are of setosa, versicolor and virgini. Now all the records here, the output of either one of these three will be there. Okay. So you have to remember this thing. Now the next thing we have to focus on is, Whenever you take any data set, first check if there are any null values. Now to find out whether there are null values or not, what can you do? You can call a function df.isNull. You can call .sum and you will get to know whether any missing values are there or not. In the next problem statement, we will see how we solve missing values. There are many different ways. But it is better that we understand it in a complete basic way and understand it well. Now the second thing is that whenever we solve the problem statement of logistic regression, then in logistic regression, it is used well for binary classification. But here our number of outputs is three categories. So three categories are multiclass classification. We will focus on binary classification. So what I do is, I take out all the outputs of setosa from this data set. Okay. So if I have to take out the setosa category from the data set, then I will write it in a very simple way. df.of species, which is my species category, is not equal to setosa. So if I write this, then I will have to write setosa. So if I write this, then you will get false and true values. False and true values basically means that wherever your setosa is not there, all those will be true and where they are, they will be false. If I have to take it out, then I can write it like this. Okay. So wherever it is true, it will basically give you the setosa category. But here what I have to focus on is to take out setosa. I will work with other two categories, that is versicolor and virginica. Now I have to take out all the data points from this. Right now, I am only getting to know about one column. So if I write this df, then wherever my true will be, the same columns will be visible. So in short, you will see only versicolor and virginica. Not all the other columns. All the other rows and where the species setosa is not visible. Okay. So this is my data set. And since I am solving binary classification, I am going to use this. So if I go and write df.head, then I will get all these things. Now the next step will be very important. Okay. And in the next step, we will try one thing. First of all, there are two categories of versicolor and virginica. We cannot give it to our model just like that. It has to be converted into some numerical format. Like we can assign labels 0 and 1. So there are many different ways to do this. I will tell you a very simple way which we call map. So here I will write df of species.map. And here in map, I will write what to assign to versicolor and what to assign to virginica. So here I will write versicolor colon 0. I am saying, assign 0 label to versicolor wherever it is. And assign 1 label to virginica wherever it is. Okay. So I hope you are understanding this. And you have to keep this in numerical format only. Do not keep 0 and 1 in string. Otherwise, you will not be able to see those things. Now when I execute this, then you see the df of species, which was of versicolor and virginica, has become 0 and 1. Now we will assign this to df of species. So this is my step. A very good step. It is getting an invalid syntax because I have written pipe here by mistake. Now if I go and see df.head, then you will get 0 and 1. So this is my whole 0 value. Now what will be the next step? Now we will divide this into independent and dependent features. So I will do the split here. Independent split my dataset into independent and dependent features. Okay. So I hope you have understood this much. Now to do this, all my independent features like sepal length, petal width, petal length, petal width, these are my independent features. I will put all these in one variable. So for that I will use iloc. So I will write df.iloc here. And I will write here colon, colon, minus 1. Okay. This means that except all the columns, except the last column, take all the other columns. And in y, basically I will put my dependent feature. Dependent means my output feature. So here I will write colon, minus 1. Minus 1 means only the last feature. Okay. And this is my x and y. So this much is done. Now in the next step, we have to do a very important step. So this is my x and this is my y. So you can see here 0 and 1. Okay. Now in the next step, we will basically use train test split. Now for train test split, if we want to remember how to do it, you just search sklearn train test split. You will get it here. And you will also know where this specific model is. And which library this model is in. So from sklearn.model selection, I will import train test split. Okay. So here I write from sklearn.model selection, import train test split. Okay. This is done. Now for the next train test, you can write the code from here. So here is my train test split code. So here I have copied and pasted. I have removed dot dot dot here. The size of this I keep, I will keep 25% here. So this is my x train x test, y train y test. Perfect. Here we have done it very well. Now always remember that the test data is used for validation. The model will predict from it and basically find out what things are there. We can do everything about how the accuracy is coming. So we will use x train and y train specifically for our work. And we will probably validate it, cross-validate it and do different things. Now first thing, always remember if I see sklearn of logistic regression. sklearn logistic regression. Okay. Now if I go to sklearn.model and see, then you see a lot of parameters here. Like penalty parameter. We saw that L1, L2 is normalization, elastic net is normalization. I have already explained all this theory in my machine learning playlist videos. Okay. So there are a lot of parameters here but the most important parameter is your penalty. After that your C value. C value is also an important hyper parameter. I have discussed mathematically again. We will keep looking at the value of C according to the other values. Okay. And you can play with all the other parameters. But today I will show you a format that how you can do hyper parameter tuning with all these parameters. And for that we will use grid search CV. What does grid search CV do? It checks with all the combinations that with whom is the best accuracy. So first thing I import here from sklearn.linearmodel. And here I import logistic regression. Okay. So this is my logistic regression. After that I do regression is equal to logistic regression. And here I put this regression. So this regression is done. My model is basically made. And I give it the name classifier. Classifier is fine because logistic regression basically does classification. Now grid search CV is used to do hyper parameter tuning. See here I have selected all the parameters by default. Right. Penalty is L2, dual is this, C is this, value is this. But you can play with all these parameters. Okay. I will show you two parameters how to play. But after seeing these two parameters you will easily understand the rest of the parameters. So I will do from sklearn.model selection. And first thing I will import grid search CV. So finally I imported grid search CV. And here I will define parameters. Now what I write in parameters, it will always have to be written in the dictionary. Now to write anything in parameters, first thing I have to pick a keyword. Like I am saying I am going to play with penalty. So I copy the penalty. See here I copied the penalty. And inside this I started specifying like a dictionary. Okay. We will also keep the penalty in the string because it will play with all the parameters. Now L2 is not the only penalty parameter. There are many penalty parameters. Like L1 is also done. So I will put all of them in the list. So this is my L1. Similarly I will do L1, L2. And the last parameter which we use is called elastic net. Okay. So all these parameters are mine. Now next thing, the second parameter with which I am going to play is my, let's say value of C, capital C. So here what I will see is capital C. Now I can put different values in capital C. I can put values again. What I will do is put this key in the dictionary and here I select different values. Like I will start with 1. Let's say 1, 2, 3, 4, 5, 6, 8, comma, let's say 10, 20, 30, 40, 50. We can take many such parameters. Means what my algorithm is going to do? It is going to check all these parameters and tell which combination is best. For now I am taking only these two for the film work. Because I can tell you. If you want to play with other parameters, like you want to play with max iteration. Let's say I have taken max iteration. And here I have put max iteration. So I will put comma here. Now in this max iteration, I will put colon here and take different values. Just say 100, 200, 300. Let's say I have to check these three combinations. So I have defined all these parameters. And I will execute it. It means I am doing hyper parameter tuning with all these parameters. After that I put grid search CV. Now see here when I assign grid search CV, then which parameters are taken. Now I have to play with all these parameters. So first thing is estimator. Always remember which model is estimator. So here in model I will write classifier. Now the second parameter which will be here specifically is param grid. Now in param grid, what happens? In param grid, this parameter will go. So I will write parameter here. Parameter, I have defined this parameter here. It means it will play with all these parameters. Now after this, one more parameter comes which we call scoring. Always remember scoring will be accuracy of classification problem. If I talk about regression, it is called negative mean squared error. You can search scoring parameters in SK learn. So you will know all that. But in case of classification, we should focus on accuracy. And apart from this, one more parameter used is cross validation. Cross validation is a very important thing. It means it will divide our training dataset internally in different ways and apply all these parameters and find out which one is the best. So this is my grid search CV. So I will write classifier underscore regressor here. It means this is my model name now. And I have executed it. Classifier, okay. Here my spelling was wrong. No problem. You should get an error. Then you will know how you are performing. Now we will put fit on X train in front of classifier underscore regressor. Form a Y train. Now when I fit these two, it will play with all the parameters. There are some warnings, no problem. But it is basically using all these combinations. And finally my grid search CV is trained. Now I have to find out which parameter has been selected after training this much. Which parameter has been selected? So what I can do is I will print and write classifier regressor dot best param. Best param. So if I execute, then see C value is selected 1. Max iteration value is selected 100. And penalty value is selected L2. It means from all these parameters, they have got the best combination and output from this. Okay, very easy. Similarly, if I want to print, what was their score with this combination? What was their accuracy score? So here I write dot best underscore score. So here you can see 97% accuracy is coming. When there are many combinations in the training data set. Now finally I do prediction with this model. So here I put prediction. Okay. And in prediction, I put all this. What will I do in prediction? I will write classifier dot regressor dot predict. And here I write x test. So here you can see all my predictions are coming. We will save this in y underscore pred. Okay. And this is my y prediction. Now finally I calculate my accuracy score. Okay. And this always comes according to our text data. So first of all, I import many libraries from matrix. Import. Okay. What I am going to import? Accuracy score. And classification matrix. Classification report. And precision recall will come in the classification report. So I will do both these things. And I write score here. And here I will have accuracy score. And here one will go to y pred and one will go to y test. So here we will see what is the accuracy. And I print score here. Okay. So here we are getting 92% test accuracy. Which is very very good. Okay. So you definitely see how good accuracy I am getting from all these hyperparameter tuning. If I want to increase it more, I will play with other parameters. Apart from that, you can also use classification report. So I initialize the classification report and write y pred comma y test here. So what will you get from this? You will get precision recall. So I print this so that its format is proper. And here is mine. So overall I am getting 92% with good precision recall and F1 score. So this is a very good model which we made. Now here is the whole process. If you say that Krish you did not do anything in EDA. What all did you have to do in EDA? You can do a lot of things in EDA. You can do feature selection. You can do EDA. I will tell you the example of doing EDA. So what I will do here is EDA. If I want to do EDA, then I can write snh.pairplot. And here I put df. And not df, I put x train. And there is a hui parameter. I can put this. The hui parameter is y. y underscore train. So see if I execute, then some error is coming. So truth value of a series is fine. There is no problem. We can also do this that here instead of writing like this, I take it from df. Because we can capture the whole information from the data frame. Because we will know from it. There are basically categories in the hui parameter. So I write species here. So see this is executing quickly. And see how well all the diagrams are visible. And here it shows you the relation of petal length and sepal width. Everything is highly correlated. If you want to see the correlation directly, then you write like this df.core. End. So here you have direct correlation. Here you can see positive correlation in everything. If all this correlation is very good, accuracy is usually high. So you can definitely do this type of EDA. But our main focus was how to do this. How to do this hyperparameter tuning. So I hope you liked this video. If you like it, then please make sure you subscribe to the channel. Press the bell notification icon. And yes, I will keep up such type of videos. Share it with all your friends. I will see you all in the next video. Have a great day. Thank you, OneDoll. And whenever you practice, take a little complex data set. It's not that simple. Because my main aim here was to put hyperparameter tuning. But as we go ahead, I will take more complex data set and show you. So this was it from my side. Have a great day. Thank you, OneDoll. Bye."
+}

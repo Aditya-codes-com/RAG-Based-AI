@@ -1,0 +1,418 @@
+{
+    "chunks": [
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 0.0,
+            "end": 18.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning.  And in today's video, we are going to see the practical implementation of decision tree.  We have already seen the in-depth intuition of decision tree.  If I say decision tree classifier specifically,"
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 18.0,
+            "end": 36.0,
+            "text": " apart from that, we have also seen post pruning and pre pruning.  So today we are basically going to try the practical implementation of decision tree.  We will make decision tree by taking a data set.  After that, we will also try to apply post pruning.  Now this is a very small data set that I am going to take."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 36.0,
+            "end": 60.0,
+            "text": " Later, I will probably show you pre pruning in the next video with hyper parameter tuning.  So initially we start the work by writing basic import statements.  So here you see, I write import pandas as pd.  Because we need pd, obviously we need pandas, you will also need it.  After that, I use matplotlib.pyplot here."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 60.0,
+            "end": 82.0,
+            "text": " Apart from that, I make matplotlib.inline.  Because I definitely want to use matplotlib.  Because here I will construct the decision tree.  So I take a simple data set from sklearn.  We call one data set specifically Irish data set."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 82.0,
+            "end": 99.0,
+            "text": " And I am taking this Irish data set because I told you one thing.  That when you have to do post pruning, you have to take a small data set.  Because first we will construct the decision tree.  So when we construct a small decision tree, then we will see that it is fine.  We will be able to do post pruning in a very easy way."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 99.0,
+            "end": 114.0,
+            "text": " But in the next video, we will see the case of pre pruning.  There I will take a big data set.  Because there we are going to do hyper parameter tuning.  After that, I imported it.  Here I will take Irish and I import load Irish."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 114.0,
+            "end": 133.0,
+            "text": " By doing this, I will get the entire data set of Irish.  Now when I see Irish here, we get an array.  So this is the whole array which obviously uses four features.  Like sepal length, sepal width, petal length, petal width.  So you will see all these features here."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 133.0,
+            "end": 150.0,
+            "text": " And you will see the entire data here.  Apart from that, this target is basically your output feature.  And this is a multi-class classification problem.  Because the three targets in this are setosa, versicolor and virginica.  So now what I am going to do is if I write it like this."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 150.0,
+            "end": 170.0,
+            "text": " And always remember that this is in key value pairs.  This is in the dictionary.  So if I write this Iris.data, then you will see all your input features.  So this can be sepal length, sepal width, petal length and petal width.  Similarly, if I write Iris.target, then you get its output feature."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 170.0,
+            "end": 193.0,
+            "text": " If you want to import in a different way, then there is another way where you will get a straight data frame.  So I write here import seaborn as sns.  And there is a data set in seaborn too.  If I talk about load data set and if I give Iris here, then you will get that data set.  So some data set like this is made."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 194.0,
+            "end": 210.0,
+            "text": " So you can take this way too.  Now you are getting target in 0s, 1s and 2s.  Here you are getting setosa in versicolor and virginica.  So probably you will have to put a label encoding here.  And you get it specifically here."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 210.0,
+            "end": 228.0,
+            "text": " But for now we have all this data available.  So why should we be more worried and in a simple way we split it.  So let's start.  Now I am going to put this input feature in the data frame.  So this is my data frame."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 228.0,
+            "end": 244.0,
+            "text": " And I write here df.head.  This is done.  Now I take independent features here.  So first thing is always remember that you have to take independent and dependent features.  Independent and dependent features."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 245.0,
+            "end": 264.0,
+            "text": " And you know what are independent features.  We denote it by x.  And here we write df.iloc.  All rows together and we have to make it minus 1 from all columns.  Because species is not our independent feature."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 264.0,
+            "end": 274.0,
+            "text": " Means yes, it is not independent feature.  So this is my x.  Similarly, I denote y here too.  I write y directly.  I write data.target."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 274.0,
+            "end": 286.0,
+            "text": " Because I have already encoded there and we have the dataset present.  So this is my x.  And if you want to see y.  And y is sorry.  Data came here."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 286.0,
+            "end": 294.0,
+            "text": " Was not data?  And what was it?  Iris was sorry.  So I write here iris.target.  x and y."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 294.0,
+            "end": 308.0,
+            "text": " If you see x, this is my y.  So I did this much.  Now next step obviously I will split the train test.  So I write sklearn train test split.  And I see it is available in model selection."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 308.0,
+            "end": 328.0,
+            "text": " sklearn.model selection.  And you must know these steps because I have taught it many times.  So I write train test split here.  And I put it here.  From sklearn.model selection."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 328.0,
+            "end": 339.0,
+            "text": " Import train test split.  Train test split is done.  Now I go here.  I copy this very simply.  Because I do not have to write again and again."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 339.0,
+            "end": 352.0,
+            "text": " And I take this.  x train, x test, y train, y test.  x and y, random test, random state.  If you want the same type, then you can also assign random state.  And this is my x train."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 352.0,
+            "end": 363.0,
+            "text": " x train.  So this is x train.  Now what I am going to do according to this.  I will use this classifier in training and in test we will test.  And we will see the accuracy."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 363.0,
+            "end": 380.0,
+            "text": " Now if you want to import decision tree classifier.  So you write sklearn decision tree classifier.  So here it is.  And we are going to use this.  From sklearn.tree import decision tree."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 380.0,
+            "end": 399.0,
+            "text": " So I will write quickly.  From sklearn.tree import decision tree.  Decision tree or decision tree classifier.  Ok I have written the spelling wrong.  That's why I can see all this."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 399.0,
+            "end": 414.0,
+            "text": " And here we put decision tree classifier regressor.  Now we are not talking about regressor.  So we will take classifier.  Now let's make the tree model.  So here I write decision tree model."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 414.0,
+            "end": 431.0,
+            "text": " And I initialized this with decision tree classifier.  Now whenever I initialize anything by default.  So whatever is default here all values are selected.  Now max depth I have already put none here by default.  And many features you will see none."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 431.0,
+            "end": 441.0,
+            "text": " So what does this mean?  Whatever decision tree we are making here.  This becomes a post pruning technique.  Because by default whatever parameters are there.  So this will be our post pruning technique."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 441.0,
+            "end": 452.0,
+            "text": " So first of all we will make decision tree.  After that we will prune it.  So this is our plan.  Now I have made decision tree here.  Now let's do one thing."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 452.0,
+            "end": 466.0,
+            "text": " We will fit this tree model in x.  Means x train comma y train.  This is my training data set.  So this is trained.  So this is my model tree model."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 466.0,
+            "end": 480.0,
+            "text": " Now if it is so simple then what are you teaching?  I will not stop here guys.  You have obviously got the model here.  But we will construct decision tree.  Now to construct I will use sklearn again."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 480.0,
+            "end": 492.0,
+            "text": " From sklearn import tree.  Now in this tree basically we will use plot.figure first.  We are going to use matplotlib.  Here I am going to put fig size.  I put a very big size."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 492.0,
+            "end": 508.0,
+            "text": " So that we can see clearly.  Fig size is equal to 15 comma 10.  Because we need a very big tree.  After that we will write here tree.plot underscore.  And here there is a function plot underscore tree."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 508.0,
+            "end": 531.0,
+            "text": " And here I will put my model which is tree model.  And in plot underscore tree there is a good feature which we call filled.  So the boxes that will be made of decision tree will be filled.  So it will be filled with some colors.  Now when I execute this then you will see that automatically a decision tree is being constructed."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 531.0,
+            "end": 541.0,
+            "text": " And you observe one thing here guys.  Every tree has a binary class.  Means binary division happens.  Here it is binary, here it is binary, here it is binary.  So we call this a cut tree."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 541.0,
+            "end": 560.0,
+            "text": " And here by default if you see guinea is used.  So always remember that guinea has a very important property.  That the value of guinea will be in between 0 to 0.5.  So you see here after first split always guinea is 0.5.  Otherwise here 0.0."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 560.0,
+            "end": 576.0,
+            "text": " Guinea always ranges from 0 to 0.5.  So you see in any block here it is 0 to 0.5.  Now we will understand how it is divisioned.  Now in the first block we will see.  Here it was 31, 35, 34."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 576.0,
+            "end": 595.0,
+            "text": " 31 belongs to first category, 35 is the number of count that belongs to second category and 34.  So if I talk about 31 is setosa category, 35 is versicolor category and 34 is virginica category.  Now when next split happens and which feature is used?  X of 3.  What is X of 3?"
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 595.0,
+            "end": 606.0,
+            "text": " Which is the third feature?  0, 1, 2, 3.  0, 1, 2, 3 basically it is petal length.  So it is split according to petal length.  Now here you can see that guinea is 0.0."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 606.0,
+            "end": 624.0,
+            "text": " 0.0 means this is our leaf node.  Leaf node is very clear.  If 1 comes or sorry if 0.5 comes in case of guinea, it means it is an impure node, an impure split.  So here 0.0 means 31, 0, 0.  So here setosa is clearly visible to you at any time."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 624.0,
+            "end": 638.0,
+            "text": " This means whenever your X of 3 or value is less than or equal to 0.8,  then we can always confirm that it actually belongs to setosa.  Now if you see in the right hand side, 35 is here and 34 is here.  So this is an impure split.  So it will split more."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 638.0,
+            "end": 647.0,
+            "text": " So these two have split.  Here it is 34, 4.  Here it is 1, 30.  After that it will split more.  So we have split this to the whole leaf node."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 647.0,
+            "end": 667.0,
+            "text": " We have split this to the whole leaf node.  But now see whenever I split this to the whole leaf node,  like this is my leaf node, this is my leaf node, this is my leaf node, this is my leaf node, this is my leaf node.  But see here when I split its category,  here it is 34, maybe the second category which was ours,"
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 667.0,
+            "end": 682.0,
+            "text": " if I talk here, what was the second category?  Setosa, virginica and versicolor.  Yes, virginica and versicolor.  You can see there.  So here you see, after this split, you are getting 34 versicolor and 4 virginica."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 682.0,
+            "end": 698.0,
+            "text": " So here you can clearly see that the majority is versicolor.  Its output.  And here also you can see that virginica is 30 and this is versicolor 1.  Now in this split, the features I used are XOF2, XOF2, XOF2, whatever feature can be there.  Here XOF2, this can be sepal width."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 698.0,
+            "end": 719.0,
+            "text": " Second feature.  Now here you always have to understand why we will call this postproning.  Because after this, we are doing unnecessary split.  Our aim should always be to split up to here and close it.  Because see, maximum numbers, here 34 is versicolor and 4 is virginica."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 719.0,
+            "end": 733.0,
+            "text": " In this case, 1 is versicolor and 30 is virginica.  So even if we split up to here, whatever majority comes here,  then only specific output will come.  So we will put some hyperparameters here in decision tree.  In this tree model."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 733.0,
+            "end": 747.0,
+            "text": " So which hyperparameter will we put?  We can use one hyperparameter, max depth.  Now what is max depth in this?  See, your first depth, second depth.  If I say second depth, then probably I feel that this decision tree will be made up to here."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 747.0,
+            "end": 762.0,
+            "text": " So if I change it, I write max depth hyperparameter here.  2.  Let's say.  So after that I did this tree model and I defined it.  Now see how well it is made and my postponing has been done up to here."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 762.0,
+            "end": 777.0,
+            "text": " 1, 2.  We went up to the second level.  Now whenever it comes up to here, here 34 is the most versicolor.  This 30 is virginica.  So whenever it comes in this node, then our output will be versicolor."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 777.0,
+            "end": 791.0,
+            "text": " If it comes in this node, then our output will be virginica.  Because maximum number of categories are these.  So I hope you are understanding.  This is a perfect example of postponing.  Apart from this, you can also play with different parameters."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 791.0,
+            "end": 812.0,
+            "text": " You can take minimum fraction, you can do it with guinea, you can do it with entropy.  It is your choice.  But what we will do is that we will do it in the big data set and pre-pruning technique.  In pre-pruning, what I will do is that I will play with multiple options with all these parameters.  And we will take the best parameter that is selected."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 812.0,
+            "end": 825.0,
+            "text": " Now we will not look here.  So this is my model.  Tree model.  Now I will predict tree model.predict on X test.  So this is my prediction stage."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 828.0,
+            "end": 843.0,
+            "text": " Prediction.  And here I write y underscore pred.  So if you do X test, capital X.  No problem, we are not afraid.  So if I see my y pred, then you see 1, 0, 2, all this is being predicted."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 843.0,
+            "end": 861.0,
+            "text": " Now I will check the accuracy.  See, from sklearn.metrics.metrics.import.  I always make spelling mistakes in sklearn case.  Accuracy.  Score."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 861.0,
+            "end": 878.0,
+            "text": " And I check both the classification report.  And my score will be here.  Accuracy score.  And here I will put y pred, y test.  Let's print the score here."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 878.0,
+            "end": 901.0,
+            "text": " So you will get a good score, 98%.  If you want to see the classification report, then you can directly check the classification report here.  Let's check.  Okay.  And here is my, I will print this so that I can understand the order correctly."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 901.0,
+            "end": 920.0,
+            "text": " It will look like this.  So you can see here that overall we have seen precision recall F1 score is coming close to 98.  Which is a very good model after doing pruning.  So this is our whole technique.  Here we have seen the practical implementation of decision tree of post pruning."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 920.0,
+            "end": 934.0,
+            "text": " In the next video, we will see what we will call pre pruning.  And we will see how to do hyper parameter tuning.  This is very important.  Here I saw, first made a tree, then I saw the parameters, then I split it.  So I hope you liked this video."
+        },
+        {
+            "number": "20",
+            "title": "Part 3- Decision Tree And Post Prunning Practical Implementation In Hindi ",
+            "start": 934.0,
+            "end": 945.0,
+            "text": " I hope, please make sure that you subscribe the channel, press the bell notification icon.  I will see you all in the next video.  Namaste, Sat Sri Akal, Tata, Bye Bye.  Take care."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning. And in today's video, we are going to see the practical implementation of decision tree. We have already seen the in-depth intuition of decision tree. If I say decision tree classifier specifically, apart from that, we have also seen post pruning and pre pruning. So today we are basically going to try the practical implementation of decision tree. We will make decision tree by taking a data set. After that, we will also try to apply post pruning. Now this is a very small data set that I am going to take. Later, I will probably show you pre pruning in the next video with hyper parameter tuning. So initially we start the work by writing basic import statements. So here you see, I write import pandas as pd. Because we need pd, obviously we need pandas, you will also need it. After that, I use matplotlib.pyplot here. Apart from that, I make matplotlib.inline. Because I definitely want to use matplotlib. Because here I will construct the decision tree. So I take a simple data set from sklearn. We call one data set specifically Irish data set. And I am taking this Irish data set because I told you one thing. That when you have to do post pruning, you have to take a small data set. Because first we will construct the decision tree. So when we construct a small decision tree, then we will see that it is fine. We will be able to do post pruning in a very easy way. But in the next video, we will see the case of pre pruning. There I will take a big data set. Because there we are going to do hyper parameter tuning. After that, I imported it. Here I will take Irish and I import load Irish. By doing this, I will get the entire data set of Irish. Now when I see Irish here, we get an array. So this is the whole array which obviously uses four features. Like sepal length, sepal width, petal length, petal width. So you will see all these features here. And you will see the entire data here. Apart from that, this target is basically your output feature. And this is a multi-class classification problem. Because the three targets in this are setosa, versicolor and virginica. So now what I am going to do is if I write it like this. And always remember that this is in key value pairs. This is in the dictionary. So if I write this Iris.data, then you will see all your input features. So this can be sepal length, sepal width, petal length and petal width. Similarly, if I write Iris.target, then you get its output feature. If you want to import in a different way, then there is another way where you will get a straight data frame. So I write here import seaborn as sns. And there is a data set in seaborn too. If I talk about load data set and if I give Iris here, then you will get that data set. So some data set like this is made. So you can take this way too. Now you are getting target in 0s, 1s and 2s. Here you are getting setosa in versicolor and virginica. So probably you will have to put a label encoding here. And you get it specifically here. But for now we have all this data available. So why should we be more worried and in a simple way we split it. So let's start. Now I am going to put this input feature in the data frame. So this is my data frame. And I write here df.head. This is done. Now I take independent features here. So first thing is always remember that you have to take independent and dependent features. Independent and dependent features. And you know what are independent features. We denote it by x. And here we write df.iloc. All rows together and we have to make it minus 1 from all columns. Because species is not our independent feature. Means yes, it is not independent feature. So this is my x. Similarly, I denote y here too. I write y directly. I write data.target. Because I have already encoded there and we have the dataset present. So this is my x. And if you want to see y. And y is sorry. Data came here. Was not data? And what was it? Iris was sorry. So I write here iris.target. x and y. If you see x, this is my y. So I did this much. Now next step obviously I will split the train test. So I write sklearn train test split. And I see it is available in model selection. sklearn.model selection. And you must know these steps because I have taught it many times. So I write train test split here. And I put it here. From sklearn.model selection. Import train test split. Train test split is done. Now I go here. I copy this very simply. Because I do not have to write again and again. And I take this. x train, x test, y train, y test. x and y, random test, random state. If you want the same type, then you can also assign random state. And this is my x train. x train. So this is x train. Now what I am going to do according to this. I will use this classifier in training and in test we will test. And we will see the accuracy. Now if you want to import decision tree classifier. So you write sklearn decision tree classifier. So here it is. And we are going to use this. From sklearn.tree import decision tree. So I will write quickly. From sklearn.tree import decision tree. Decision tree or decision tree classifier. Ok I have written the spelling wrong. That's why I can see all this. And here we put decision tree classifier regressor. Now we are not talking about regressor. So we will take classifier. Now let's make the tree model. So here I write decision tree model. And I initialized this with decision tree classifier. Now whenever I initialize anything by default. So whatever is default here all values are selected. Now max depth I have already put none here by default. And many features you will see none. So what does this mean? Whatever decision tree we are making here. This becomes a post pruning technique. Because by default whatever parameters are there. So this will be our post pruning technique. So first of all we will make decision tree. After that we will prune it. So this is our plan. Now I have made decision tree here. Now let's do one thing. We will fit this tree model in x. Means x train comma y train. This is my training data set. So this is trained. So this is my model tree model. Now if it is so simple then what are you teaching? I will not stop here guys. You have obviously got the model here. But we will construct decision tree. Now to construct I will use sklearn again. From sklearn import tree. Now in this tree basically we will use plot.figure first. We are going to use matplotlib. Here I am going to put fig size. I put a very big size. So that we can see clearly. Fig size is equal to 15 comma 10. Because we need a very big tree. After that we will write here tree.plot underscore. And here there is a function plot underscore tree. And here I will put my model which is tree model. And in plot underscore tree there is a good feature which we call filled. So the boxes that will be made of decision tree will be filled. So it will be filled with some colors. Now when I execute this then you will see that automatically a decision tree is being constructed. And you observe one thing here guys. Every tree has a binary class. Means binary division happens. Here it is binary, here it is binary, here it is binary. So we call this a cut tree. And here by default if you see guinea is used. So always remember that guinea has a very important property. That the value of guinea will be in between 0 to 0.5. So you see here after first split always guinea is 0.5. Otherwise here 0.0. Guinea always ranges from 0 to 0.5. So you see in any block here it is 0 to 0.5. Now we will understand how it is divisioned. Now in the first block we will see. Here it was 31, 35, 34. 31 belongs to first category, 35 is the number of count that belongs to second category and 34. So if I talk about 31 is setosa category, 35 is versicolor category and 34 is virginica category. Now when next split happens and which feature is used? X of 3. What is X of 3? Which is the third feature? 0, 1, 2, 3. 0, 1, 2, 3 basically it is petal length. So it is split according to petal length. Now here you can see that guinea is 0.0. 0.0 means this is our leaf node. Leaf node is very clear. If 1 comes or sorry if 0.5 comes in case of guinea, it means it is an impure node, an impure split. So here 0.0 means 31, 0, 0. So here setosa is clearly visible to you at any time. This means whenever your X of 3 or value is less than or equal to 0.8, then we can always confirm that it actually belongs to setosa. Now if you see in the right hand side, 35 is here and 34 is here. So this is an impure split. So it will split more. So these two have split. Here it is 34, 4. Here it is 1, 30. After that it will split more. So we have split this to the whole leaf node. We have split this to the whole leaf node. But now see whenever I split this to the whole leaf node, like this is my leaf node, this is my leaf node, this is my leaf node, this is my leaf node, this is my leaf node. But see here when I split its category, here it is 34, maybe the second category which was ours, if I talk here, what was the second category? Setosa, virginica and versicolor. Yes, virginica and versicolor. You can see there. So here you see, after this split, you are getting 34 versicolor and 4 virginica. So here you can clearly see that the majority is versicolor. Its output. And here also you can see that virginica is 30 and this is versicolor 1. Now in this split, the features I used are XOF2, XOF2, XOF2, whatever feature can be there. Here XOF2, this can be sepal width. Second feature. Now here you always have to understand why we will call this postproning. Because after this, we are doing unnecessary split. Our aim should always be to split up to here and close it. Because see, maximum numbers, here 34 is versicolor and 4 is virginica. In this case, 1 is versicolor and 30 is virginica. So even if we split up to here, whatever majority comes here, then only specific output will come. So we will put some hyperparameters here in decision tree. In this tree model. So which hyperparameter will we put? We can use one hyperparameter, max depth. Now what is max depth in this? See, your first depth, second depth. If I say second depth, then probably I feel that this decision tree will be made up to here. So if I change it, I write max depth hyperparameter here. 2. Let's say. So after that I did this tree model and I defined it. Now see how well it is made and my postponing has been done up to here. 1, 2. We went up to the second level. Now whenever it comes up to here, here 34 is the most versicolor. This 30 is virginica. So whenever it comes in this node, then our output will be versicolor. If it comes in this node, then our output will be virginica. Because maximum number of categories are these. So I hope you are understanding. This is a perfect example of postponing. Apart from this, you can also play with different parameters. You can take minimum fraction, you can do it with guinea, you can do it with entropy. It is your choice. But what we will do is that we will do it in the big data set and pre-pruning technique. In pre-pruning, what I will do is that I will play with multiple options with all these parameters. And we will take the best parameter that is selected. Now we will not look here. So this is my model. Tree model. Now I will predict tree model.predict on X test. So this is my prediction stage. Prediction. And here I write y underscore pred. So if you do X test, capital X. No problem, we are not afraid. So if I see my y pred, then you see 1, 0, 2, all this is being predicted. Now I will check the accuracy. See, from sklearn.metrics.metrics.import. I always make spelling mistakes in sklearn case. Accuracy. Score. And I check both the classification report. And my score will be here. Accuracy score. And here I will put y pred, y test. Let's print the score here. So you will get a good score, 98%. If you want to see the classification report, then you can directly check the classification report here. Let's check. Okay. And here is my, I will print this so that I can understand the order correctly. It will look like this. So you can see here that overall we have seen precision recall F1 score is coming close to 98. Which is a very good model after doing pruning. So this is our whole technique. Here we have seen the practical implementation of decision tree of post pruning. In the next video, we will see what we will call pre pruning. And we will see how to do hyper parameter tuning. This is very important. Here I saw, first made a tree, then I saw the parameters, then I split it. So I hope you liked this video. I hope, please make sure that you subscribe the channel, press the bell notification icon. I will see you all in the next video. Namaste, Sat Sri Akal, Tata, Bye Bye. Take care."
+}

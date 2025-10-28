@@ -1,0 +1,1195 @@
+{
+    "chunks": [
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 0.0,
+            "end": 6.6000000000000005,
+            "text": " Hello guys, so we are going to start a new algorithm which is called boosting algorithms."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 6.6000000000000005,
+            "end": 13.0,
+            "text": " Obviously, in our previous video we saw what is random forest, what is bagging technique"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 13.0,
+            "end": 25.0,
+            "text": " and how random forest trains a particular dataset, how row sampling and feature sampling is done"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 25.0,
+            "end": 32.0,
+            "text": " and through that how we train base learners and make predictions from our model."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 32.0,
+            "end": 36.0,
+            "text": " So we have completed about random forest regression and classifier."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 36.0,
+            "end": 41.0,
+            "text": " Now let's know about boosting technique which is the second category of ensemble techniques."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 41.0,
+            "end": 46.0,
+            "text": " In boosting we are going to study these three algorithms AdaBoost, GradientBoost and XGBoost."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 46.0,
+            "end": 48.0,
+            "text": " We will cover them one by one."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 48.0,
+            "end": 52.0,
+            "text": " In this video we will focus on what is boosting."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 52.0,
+            "end": 56.0,
+            "text": " We will focus on what is boosting technique."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 56.0,
+            "end": 62.0,
+            "text": " After that in our next video we will see what is AdaBoost and how it works."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 62.0,
+            "end": 66.0,
+            "text": " So let's understand about boosting techniques."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 66.0,
+            "end": 72.0,
+            "text": " But before that it is very important for us to understand that we have already done this discussion."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 72.0,
+            "end": 78.0,
+            "text": " In decision tree if you try to solve any problem statement then by default"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 78.0,
+            "end": 84.0,
+            "text": " the decision tree splits the dataset to leaf nodes."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 84.0,
+            "end": 88.0,
+            "text": " Let's say these are my leaf nodes and from this which nodes will be there?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 88.0,
+            "end": 93.0,
+            "text": " These will be there, these will be there, these will be there, these will be there."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 93.0,
+            "end": 99.0,
+            "text": " Now when it is splitting decision tree to leaf nodes then what can happen with decision tree?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 99.0,
+            "end": 104.0,
+            "text": " We call it over fitting."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 104.0,
+            "end": 106.0,
+            "text": " Now what is the case of over fitting?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 106.0,
+            "end": 119.0,
+            "text": " My training accuracy is very high and our test accuracy is less or very less."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 119.0,
+            "end": 122.0,
+            "text": " So this is the case in over fitting."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 122.0,
+            "end": 127.0,
+            "text": " Since our decision tree is completely split till the leaf node."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 127.0,
+            "end": 132.0,
+            "text": " This means that the split is for training data."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 132.0,
+            "end": 135.0,
+            "text": " So here my data will be used for training data."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 135.0,
+            "end": 142.0,
+            "text": " So when our decision tree splits in this way then it rectifies the whole training data."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 142.0,
+            "end": 145.0,
+            "text": " Means it is trained very well."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 145.0,
+            "end": 153.0,
+            "text": " But whenever we have a new test data then it gives problem and test accuracy value is low."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 153.0,
+            "end": 156.0,
+            "text": " We had discussed this in our last video."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 156.0,
+            "end": 163.0,
+            "text": " Now because of this what we use in decision tree is low bias and high variance."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 163.0,
+            "end": 166.0,
+            "text": " Why do we say low bias and high variance?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 166.0,
+            "end": 170.0,
+            "text": " We specifically say bias for our training accuracy."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 170.0,
+            "end": 174.0,
+            "text": " If its training accuracy is very high then we will say low bias."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 174.0,
+            "end": 178.0,
+            "text": " If its test accuracy is very less then we will say high variance."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 178.0,
+            "end": 184.0,
+            "text": " Now basically we used to apply random forest on both of them."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 184.0,
+            "end": 190.0,
+            "text": " After applying random forest which is nothing but a combination of decision tree."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 190.0,
+            "end": 194.0,
+            "text": " And when we used to apply random forest then what we used to get specifically?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 194.0,
+            "end": 202.0,
+            "text": " We used to get low bias and low variance."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 202.0,
+            "end": 207.0,
+            "text": " We used to get low bias and low variance specifically."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 207.0,
+            "end": 215.0,
+            "text": " Means this high variance was made specifically by random forest low variance with respect to the test data."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 215.0,
+            "end": 219.0,
+            "text": " Through this we used to get a generalized model."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 219.0,
+            "end": 225.0,
+            "text": " So now I am just revising your previous discussion about random forest."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 225.0,
+            "end": 228.0,
+            "text": " Now what is boosting technique?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 228.0,
+            "end": 233.0,
+            "text": " Here you have come to know that this is the main thing of bagging technique."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 233.0,
+            "end": 239.0,
+            "text": " In bagging technique you definitely know that we will train base learners parallelly."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 239.0,
+            "end": 251.0,
+            "text": " But if we talk about boosting then here the decision trees will not be trained parallelly."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 251.0,
+            "end": 259.0,
+            "text": " Here the decision trees are sequentially connected."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 259.0,
+            "end": 273.0,
+            "text": " So this means that my boosting technique uses decision trees only but internally all decision trees are sequentially connected."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 273.0,
+            "end": 278.0,
+            "text": " So let's consider that I have a data set here."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 278.0,
+            "end": 280.0,
+            "text": " So this is my data set."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 280.0,
+            "end": 286.0,
+            "text": " So if I tell you from the point of view of diagram then this is my data set."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 286.0,
+            "end": 290.0,
+            "text": " We will know about this in detail only when we will know about AdaBoost."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 290.0,
+            "end": 297.0,
+            "text": " Where we will practice specifically with mathematical formulas, intuition and specific data set."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 297.0,
+            "end": 298.0,
+            "text": " So what will be this data set?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 298.0,
+            "end": 301.0,
+            "text": " First thing is that a decision tree will go first."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 301.0,
+            "end": 303.0,
+            "text": " Let's say this is my decision tree 1."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 303.0,
+            "end": 309.0,
+            "text": " Now this decision tree 1 we will call it weak learner."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 309.0,
+            "end": 315.0,
+            "text": " Now why we call it weak learner we will talk about it during AdaBoost."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 315.0,
+            "end": 321.0,
+            "text": " Now from this decision tree whatever correct prediction of this data set is done that is fine."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 321.0,
+            "end": 327.0,
+            "text": " Remaining wrong prediction is sent to next decision tree for that training purpose."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 327.0,
+            "end": 331.0,
+            "text": " So this is my decision tree 2."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 331.0,
+            "end": 335.0,
+            "text": " This means that from decision tree 1 whatever correct records are there will remain here."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 335.0,
+            "end": 339.0,
+            "text": " Means its training will be here and its output will also be found out here."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 340.0,
+            "end": 345.0,
+            "text": " But whatever wrong predicted data will be there it will send training data to decision tree."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 345.0,
+            "end": 347.0,
+            "text": " It sends whole data points."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 347.0,
+            "end": 352.0,
+            "text": " After that the third decision tree will also be sequentially connected."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 352.0,
+            "end": 358.0,
+            "text": " So here the data points we have sent let's say decision tree 2 has trained this data very well."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 358.0,
+            "end": 361.0,
+            "text": " And after that it has done wrong prediction here."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 361.0,
+            "end": 362.0,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 362.0,
+            "end": 366.0,
+            "text": " That wrong prediction data will go to next decision tree."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 366.0,
+            "end": 373.0,
+            "text": " So by doing this our decision tree n is sequentially connected one after the other."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 373.0,
+            "end": 378.0,
+            "text": " And we call all these decision trees as weak learners."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 378.0,
+            "end": 383.0,
+            "text": " We call them weak learners because when we combine all these combinations sequentially"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 383.0,
+            "end": 388.0,
+            "text": " finally we will get an output which we will see that too."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 388.0,
+            "end": 394.0,
+            "text": " When we combine all these decision trees then it finally becomes strong learner."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 394.0,
+            "end": 399.0,
+            "text": " In random forest we said that it is base learner."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 399.0,
+            "end": 407.0,
+            "text": " But in this case when we will get our model specifically in sequentially"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 407.0,
+            "end": 411.0,
+            "text": " then when we combine all these then it becomes strong learner."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 411.0,
+            "end": 414.0,
+            "text": " If I give you a real world example."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 414.0,
+            "end": 418.0,
+            "text": " KBC let's say you have gone to who will become a millionaire."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 418.0,
+            "end": 423.0,
+            "text": " Who wants to be a millionaire? I hope you all know."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 423.0,
+            "end": 430.0,
+            "text": " Now let's say you are sitting in a hot seat with Amitabh Bachchan and you are answering."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 430.0,
+            "end": 432.0,
+            "text": " Suddenly you get a question."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 432.0,
+            "end": 437.0,
+            "text": " Now you don't know that answer."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 437.0,
+            "end": 441.0,
+            "text": " Let's say that question is in general awareness topic."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 441.0,
+            "end": 443.0,
+            "text": " So what is this?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 443.0,
+            "end": 446.0,
+            "text": " That's why Amitabh Bachchan will say that you can do something."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 446.0,
+            "end": 451.0,
+            "text": " I can give you 5 different expertise."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 451.0,
+            "end": 460.0,
+            "text": " So this is my expertise 1, this is my expertise 2, this is my expertise 3, this is my expertise n."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 460.0,
+            "end": 463.0,
+            "text": " So this means I have so many expertise."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 463.0,
+            "end": 464.0,
+            "text": " Now what I will do?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 464.0,
+            "end": 466.0,
+            "text": " I will give the question to the first expertise."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 466.0,
+            "end": 469.0,
+            "text": " He will say that I don't know. Give it to the next one."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 469.0,
+            "end": 471.0,
+            "text": " He will say that I know a little about it."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 471.0,
+            "end": 476.0,
+            "text": " He will say that I know more about it."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 476.0,
+            "end": 478.0,
+            "text": " I am 70% confident."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 478.0,
+            "end": 480.0,
+            "text": " He will say that I am 20% confident."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " He will say that I am 30% confident."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 482.0,
+            "end": 485.0,
+            "text": " And finally one will say that I am 40% confident."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 485.0,
+            "end": 492.0,
+            "text": " So this confidence we will combine it for the overall output."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 492.0,
+            "end": 495.0,
+            "text": " This is the simple funda in bagging technique."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 495.0,
+            "end": 502.0,
+            "text": " So in this way we bring all this knowledge of weak learners in the final output."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 502.0,
+            "end": 507.0,
+            "text": " So if we combine all these decision trees then it will become strong learner."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 507.0,
+            "end": 509.0,
+            "text": " So this is the whole funda."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 509.0,
+            "end": 511.0,
+            "text": " I hope you are understanding this."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 511.0,
+            "end": 514.0,
+            "text": " So what is weak learner here?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 514.0,
+            "end": 517.0,
+            "text": " First of all we understand what is weak learner?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 517.0,
+            "end": 529.0,
+            "text": " Weak learner means haven't learnt much from the training data set."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 529.0,
+            "end": 534.0,
+            "text": " Consider this much and then I will tell you in detail about this."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 534.0,
+            "end": 539.0,
+            "text": " Why we specifically call it weak learner?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 539.0,
+            "end": 542.0,
+            "text": " Now you have to understand one more thing very importantly."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 542.0,
+            "end": 554.0,
+            "text": " Now the first thing we discussed in the bagging technique was random forest."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 554.0,
+            "end": 558.0,
+            "text": " And in this random forest basically what used to be my output?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 558.0,
+            "end": 562.0,
+            "text": " That used to be majority voting."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 563.0,
+            "end": 568.0,
+            "text": " Majority voting we use in classifier or regression."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 568.0,
+            "end": 572.0,
+            "text": " So majority voting used to be specifically with respect to classification."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 572.0,
+            "end": 575.0,
+            "text": " Where we used to take average of all outputs."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 575.0,
+            "end": 581.0,
+            "text": " Now similarly what we use in boosting technique."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 581.0,
+            "end": 584.0,
+            "text": " Now what we will do specifically in boosting technique?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 584.0,
+            "end": 589.0,
+            "text": " See every weak learner will say that I am 10% confident that I get the output."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 589.0,
+            "end": 593.0,
+            "text": " Decision tree 2 will say that I am 30% confident that I get the output."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 593.0,
+            "end": 595.0,
+            "text": " This particular output will be there."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 595.0,
+            "end": 597.0,
+            "text": " Decision tree will tell some confidence like this."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 597.0,
+            "end": 599.0,
+            "text": " We call this confidence as weights."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 599.0,
+            "end": 601.0,
+            "text": " So what will happen here?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 601.0,
+            "end": 607.0,
+            "text": " The confidence I am talking about 20%-30% is called assignment of weights."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 607.0,
+            "end": 611.0,
+            "text": " This weights is assigned to every weak learner."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 611.0,
+            "end": 616.0,
+            "text": " Assignment of weights to the weak learners."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 616.0,
+            "end": 620.0,
+            "text": " This particular weights is assigned to every weak learner."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 620.0,
+            "end": 624.0,
+            "text": " So finally if I talk about the Adaboost."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 624.0,
+            "end": 628.0,
+            "text": " If I talk about Adaboost or any bagging boosting technique."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 628.0,
+            "end": 630.0,
+            "text": " Here I will write boosting."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 630.0,
+            "end": 634.0,
+            "text": " So the final equation you will get is something like this."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 634.0,
+            "end": 636.0,
+            "text": " Let's say this is my function of boosting."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 636.0,
+            "end": 638.0,
+            "text": " So this is my model 1."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 638.0,
+            "end": 640.0,
+            "text": " Model 1 is this only."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 640.0,
+            "end": 642.0,
+            "text": " Let's consider decision tree 1."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 642.0,
+            "end": 644.0,
+            "text": " Model 1, model 2 and model 3."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 644.0,
+            "end": 650.0,
+            "text": " We are using model 1 and model 2 sequentially."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 650.0,
+            "end": 654.0,
+            "text": " By doing this we are using model 3 sequentially."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 654.0,
+            "end": 658.0,
+            "text": " By doing this we are using model n sequentially."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 658.0,
+            "end": 663.0,
+            "text": " But the sequentially used we will add one more parameter with it."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 663.0,
+            "end": 669.0,
+            "text": " And we will write that parameter as alpha 1, alpha 2, alpha 3 and alpha n."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 669.0,
+            "end": 674.0,
+            "text": " So alpha n is being multiplied specifically with specific models."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 674.0,
+            "end": 678.0,
+            "text": " And obviously there are two types of techniques in boosting."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 678.0,
+            "end": 685.0,
+            "text": " We can use for classification and regression."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 685.0,
+            "end": 690.0,
+            "text": " Now if I talk about what is alpha 1, alpha 2, alpha 3."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 690.0,
+            "end": 694.0,
+            "text": " Alpha 1, alpha 2, alpha 3 up to alpha n."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 694.0,
+            "end": 695.0,
+            "text": " What is this?"
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 695.0,
+            "end": 698.0,
+            "text": " This is specifically your confidence or weights."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 698.0,
+            "end": 700.0,
+            "text": " I can say weights right."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 700.0,
+            "end": 703.0,
+            "text": " Every model is saying that I know 20-30% that this is the output."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 703.0,
+            "end": 706.0,
+            "text": " So we will call this specifically weights."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 706.0,
+            "end": 710.0,
+            "text": " So internally the boosting algorithm works."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 710.0,
+            "end": 716.0,
+            "text": " It takes all the models sequentially along with weights assigned to this."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 716.0,
+            "end": 721.0,
+            "text": " So this is the whole funda of bagging and boosting."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 721.0,
+            "end": 725.0,
+            "text": " And I hope you got to know the differences between boosting and bagging."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 725.0,
+            "end": 731.0,
+            "text": " What used to happen in bagging is we used to train the model parallelly like this."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 731.0,
+            "end": 739.0,
+            "text": " My whole data set used to go to samples and finally we used to aggregate for the output."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 739.0,
+            "end": 742.0,
+            "text": " Finally we used to aggregate for the output."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 742.0,
+            "end": 750.0,
+            "text": " But in this case our model in case of boosting is sequentially connected like this."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 750.0,
+            "end": 752.0,
+            "text": " And finally we get the output."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 752.0,
+            "end": 756.0,
+            "text": " And we will utilize the power of every model with some weights."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 756.0,
+            "end": 758.0,
+            "text": " Whatever output is being given to you."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 758.0,
+            "end": 759.0,
+            "text": " This is the funda."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 759.0,
+            "end": 764.0,
+            "text": " Now let's understand about our first algorithm which is AdaBoost in the next video."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 764.0,
+            "end": 769.0,
+            "text": " But I hope you got an understanding about bagging and boosting."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 769.0,
+            "end": 771.0,
+            "text": " So yes this was it from my side."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 771.0,
+            "end": 773.0,
+            "text": " I hope you like this particular video."
+        },
+        {
+            "number": "34",
+            "title": "What Is Boosting Technique In Machine Learning- Krish Naik Hindi",
+            "start": 773.0,
+            "end": 775.0,
+            "text": " I will see you all in the next video. Thank you."
+        }
+    ],
+    "text": " Hello guys, so we are going to start a new algorithm which is called boosting algorithms. Obviously, in our previous video we saw what is random forest, what is bagging technique and how random forest trains a particular dataset, how row sampling and feature sampling is done and through that how we train base learners and make predictions from our model. So we have completed about random forest regression and classifier. Now let's know about boosting technique which is the second category of ensemble techniques. In boosting we are going to study these three algorithms AdaBoost, GradientBoost and XGBoost. We will cover them one by one. In this video we will focus on what is boosting. We will focus on what is boosting technique. After that in our next video we will see what is AdaBoost and how it works. So let's understand about boosting techniques. But before that it is very important for us to understand that we have already done this discussion. In decision tree if you try to solve any problem statement then by default the decision tree splits the dataset to leaf nodes. Let's say these are my leaf nodes and from this which nodes will be there? These will be there, these will be there, these will be there, these will be there. Now when it is splitting decision tree to leaf nodes then what can happen with decision tree? We call it over fitting. Now what is the case of over fitting? My training accuracy is very high and our test accuracy is less or very less. So this is the case in over fitting. Since our decision tree is completely split till the leaf node. This means that the split is for training data. So here my data will be used for training data. So when our decision tree splits in this way then it rectifies the whole training data. Means it is trained very well. But whenever we have a new test data then it gives problem and test accuracy value is low. We had discussed this in our last video. Now because of this what we use in decision tree is low bias and high variance. Why do we say low bias and high variance? We specifically say bias for our training accuracy. If its training accuracy is very high then we will say low bias. If its test accuracy is very less then we will say high variance. Now basically we used to apply random forest on both of them. After applying random forest which is nothing but a combination of decision tree. And when we used to apply random forest then what we used to get specifically? We used to get low bias and low variance. We used to get low bias and low variance specifically. Means this high variance was made specifically by random forest low variance with respect to the test data. Through this we used to get a generalized model. So now I am just revising your previous discussion about random forest. Now what is boosting technique? Here you have come to know that this is the main thing of bagging technique. In bagging technique you definitely know that we will train base learners parallelly. But if we talk about boosting then here the decision trees will not be trained parallelly. Here the decision trees are sequentially connected. So this means that my boosting technique uses decision trees only but internally all decision trees are sequentially connected. So let's consider that I have a data set here. So this is my data set. So if I tell you from the point of view of diagram then this is my data set. We will know about this in detail only when we will know about AdaBoost. Where we will practice specifically with mathematical formulas, intuition and specific data set. So what will be this data set? First thing is that a decision tree will go first. Let's say this is my decision tree 1. Now this decision tree 1 we will call it weak learner. Now why we call it weak learner we will talk about it during AdaBoost. Now from this decision tree whatever correct prediction of this data set is done that is fine. Remaining wrong prediction is sent to next decision tree for that training purpose. So this is my decision tree 2. This means that from decision tree 1 whatever correct records are there will remain here. Means its training will be here and its output will also be found out here. But whatever wrong predicted data will be there it will send training data to decision tree. It sends whole data points. After that the third decision tree will also be sequentially connected. So here the data points we have sent let's say decision tree 2 has trained this data very well. And after that it has done wrong prediction here. So what will happen? That wrong prediction data will go to next decision tree. So by doing this our decision tree n is sequentially connected one after the other. And we call all these decision trees as weak learners. We call them weak learners because when we combine all these combinations sequentially finally we will get an output which we will see that too. When we combine all these decision trees then it finally becomes strong learner. In random forest we said that it is base learner. But in this case when we will get our model specifically in sequentially then when we combine all these then it becomes strong learner. If I give you a real world example. KBC let's say you have gone to who will become a millionaire. Who wants to be a millionaire? I hope you all know. Now let's say you are sitting in a hot seat with Amitabh Bachchan and you are answering. Suddenly you get a question. Now you don't know that answer. Let's say that question is in general awareness topic. So what is this? That's why Amitabh Bachchan will say that you can do something. I can give you 5 different expertise. So this is my expertise 1, this is my expertise 2, this is my expertise 3, this is my expertise n. So this means I have so many expertise. Now what I will do? I will give the question to the first expertise. He will say that I don't know. Give it to the next one. He will say that I know a little about it. He will say that I know more about it. I am 70% confident. He will say that I am 20% confident. He will say that I am 30% confident. And finally one will say that I am 40% confident. So this confidence we will combine it for the overall output. This is the simple funda in bagging technique. So in this way we bring all this knowledge of weak learners in the final output. So if we combine all these decision trees then it will become strong learner. So this is the whole funda. I hope you are understanding this. So what is weak learner here? First of all we understand what is weak learner? Weak learner means haven't learnt much from the training data set. Consider this much and then I will tell you in detail about this. Why we specifically call it weak learner? Now you have to understand one more thing very importantly. Now the first thing we discussed in the bagging technique was random forest. And in this random forest basically what used to be my output? That used to be majority voting. Majority voting we use in classifier or regression. So majority voting used to be specifically with respect to classification. Where we used to take average of all outputs. Now similarly what we use in boosting technique. Now what we will do specifically in boosting technique? See every weak learner will say that I am 10% confident that I get the output. Decision tree 2 will say that I am 30% confident that I get the output. This particular output will be there. Decision tree will tell some confidence like this. We call this confidence as weights. So what will happen here? The confidence I am talking about 20%-30% is called assignment of weights. This weights is assigned to every weak learner. Assignment of weights to the weak learners. This particular weights is assigned to every weak learner. So finally if I talk about the Adaboost. If I talk about Adaboost or any bagging boosting technique. Here I will write boosting. So the final equation you will get is something like this. Let's say this is my function of boosting. So this is my model 1. Model 1 is this only. Let's consider decision tree 1. Model 1, model 2 and model 3. We are using model 1 and model 2 sequentially. By doing this we are using model 3 sequentially. By doing this we are using model n sequentially. But the sequentially used we will add one more parameter with it. And we will write that parameter as alpha 1, alpha 2, alpha 3 and alpha n. So alpha n is being multiplied specifically with specific models. And obviously there are two types of techniques in boosting. We can use for classification and regression. Now if I talk about what is alpha 1, alpha 2, alpha 3. Alpha 1, alpha 2, alpha 3 up to alpha n. What is this? This is specifically your confidence or weights. I can say weights right. Every model is saying that I know 20-30% that this is the output. So we will call this specifically weights. So internally the boosting algorithm works. It takes all the models sequentially along with weights assigned to this. So this is the whole funda of bagging and boosting. And I hope you got to know the differences between boosting and bagging. What used to happen in bagging is we used to train the model parallelly like this. My whole data set used to go to samples and finally we used to aggregate for the output. Finally we used to aggregate for the output. But in this case our model in case of boosting is sequentially connected like this. And finally we get the output. And we will utilize the power of every model with some weights. Whatever output is being given to you. This is the funda. Now let's understand about our first algorithm which is AdaBoost in the next video. But I hope you got an understanding about bagging and boosting. So yes this was it from my side. I hope you like this particular video. I will see you all in the next video. Thank you."
+}

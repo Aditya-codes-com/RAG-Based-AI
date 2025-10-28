@@ -1,0 +1,278 @@
+{
+    "chunks": [
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 0.0,
+            "end": 17.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning.  In our old videos, we have seen many algorithms.  We have seen decision tree, regressor.  Now the time has come to understand about ensemble techniques."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 17.0,
+            "end": 36.0,
+            "text": " These are very important algorithms.  Nowadays in Kaggle competitions or any hackathon you will see,  many people use these ensemble techniques algorithms.  Because through this you get very good accuracy for any problem statement.  So if you are new in this video and watching for the first time,"
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 36.0,
+            "end": 56.0,
+            "text": " please make sure that you subscribe the channel,  press the bell notification icon and watch all the videos till the end.  Because all the content I teach about data science is very important for interviews.  So without wasting any time, I will share my screen.  So whenever we talk about ensemble techniques,"
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 56.0,
+            "end": 74.0,
+            "text": " the most important thing is that there are two types.  One is bagging algorithms and one is boosting algorithms.  In bagging algorithms, we will study algorithms which we call random forest.  In boosting, we specifically study algorithms which we call AdaBoost,  GradientBoost, XGBoost and CADBoost."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 74.0,
+            "end": 96.0,
+            "text": " And we are going to study all these algorithms later.  Because I will make a detailed video about all these algorithms.  But always remember that you can use bagging and boosting to solve both the problem statements.  One is regression and the other is classification.  So you solve both the problem statements with this technique."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 96.0,
+            "end": 117.0,
+            "text": " But in today's video, we will focus on what is bagging and what is boosting.  So the first topic we are going to cover is about bagging.  And what happens in bagging?  Till now, you have used an algorithm, let's say decision tree.  Now decision tree, because an interview question has also come,"
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 117.0,
+            "end": 141.0,
+            "text": " that why will you use bagging technique like random forest when decision tree is used.  Because multiple decision trees are used in random forest.  But one thing, so such a question can come that why would you want to use random forest instead of decision tree.  Because we can solve the problem statement with decision tree.  And we use decision trees in random forest bagging technique."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 141.0,
+            "end": 166.0,
+            "text": " So such type of interview questions can come.  But you know one thing, if I talk about decision tree,  then you see that there are many chances of overfitting.  Now when overfitting happens, then we can say in the case of bias and variance that it has low bias and high variance.  It has low bias and high variance."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 166.0,
+            "end": 186.0,
+            "text": " Now when this scenario happens, and this scenario basically happens in the case of overfitting.  What does it mean?  Your accuracy is good in training data but your bad accuracy is in test data.  So when your bad accuracy comes, we call it high variance.  When good accuracy comes, we call it low bias."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 186.0,
+            "end": 206.0,
+            "text": " Now how can I bring high variance in low variance with bagging technique?  And this will basically help.  Bagging technique usually helps.  And this bagging technique is nothing but an ensemble technique.  So I will give you an idea what happens in bagging technique."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 206.0,
+            "end": 223.0,
+            "text": " So till now we have seen that we have a data set.  Let's say this is a data set.  We do pre-processing and train it with a model.  And there is only one model.  This model can be anything like decision tree, logistic regression, or may be bias."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 223.0,
+            "end": 243.0,
+            "text": " After training, it starts giving output or prediction in any new input data.  Now this is a simple independent model to use.  If I talk about bagging technique, what happens in bagging technique?  Let's say we have a data set.  Let's say I have so many records in my data set."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 243.0,
+            "end": 265.0,
+            "text": " Now when I have so many data sets, what I will do is  I will not use one model, I will use multiple models.  Let's say this is my model M1, this is my model M2, and this can be any model.  This is model M3, this is model M4.  By doing this, I have N number of models."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 265.0,
+            "end": 285.0,
+            "text": " And this model can be any other model.  Let's say this can be a name bias, this is logistic, this is decision tree.  It can be any other model.  It is not compulsory that all models should be same.  It can be any model."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 285.0,
+            "end": 307.0,
+            "text": " Now from this data set, I will send sample of data to this model.  After that, I will send this model to the second sample of data.  I will send this model to the third sample of data.  Similarly, I will send different models to different samples of data.  Now when I send this data set model, let's say this is D, this is D'"
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 307.0,
+            "end": 329.0,
+            "text": " This is D'', this is D'', this is D'', this is D''.  Always remember that the size of the data size of D' should always be less than D.  Because this whole size of data is this much.  So this D' should be less than D.  This is the condition in bagging technique."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 329.0,
+            "end": 351.0,
+            "text": " Now after giving all this data, I will train this model with this data.  I will train this with this model, I will train this with this model.  Now when we train with the model, we get accuracy.  After that, I will take the mean of all the accuracy of the model.  I will take the average."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 351.0,
+            "end": 373.0,
+            "text": " And this average will show us the accuracy of the model.  This will show the accuracy of the model.  So this is the idea in the whole bagging technique.  We will take the sample of data and give it to all the models.  And the model will be trained and will show the accuracy related to it."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 373.0,
+            "end": 389.0,
+            "text": " And the final accuracy of the model will be the average accuracy.  I will write final accuracy here.  But this is fine, you will say that this training was for data.  How will it be in the case of test data?  Now let's say I have a new record here."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 389.0,
+            "end": 406.0,
+            "text": " Now this new record will go in M1 also.  Let's say this is a binary classification.  If I say that my model M1 is a binary classification.  I gave a new test data.  Now when I gave the test data, M1 is giving its output 0."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 406.0,
+            "end": 422.0,
+            "text": " M2 is giving its output 0.  M3 is giving its output 0.  Let's say the last model is giving its output 1.  Now in this case, what should be the output of this test data?  So here maximum voting happens."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 422.0,
+            "end": 451.0,
+            "text": " Now when I do maximum voting, you can see that the maximum output here is 0.  So this means that if this test data has an output, then its output will be 0.  Now what will happen in the case of regression?  Now in the case of regression, whenever my new test data will come, then the value will be continuous.  So in the case of regression, the output is the average output of all the models."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 451.0,
+            "end": 468.0,
+            "text": " Average output of the models combined.  Because in the case of regression, our value will be continuous.  So this is basically bagging.  What do we do in bagging?  We will take a lot of different algorithms."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 468.0,
+            "end": 495.0,
+            "text": " We will give a lot of different samples to all the models from this data.  So in the case of regression, the final accuracy will be the average accuracy.  In the case of training, whenever we see the test data, then the maximum voting classifier happens.  In the case of classification and in the case of regression, we just have to find out the average output of all the models combined.  So this was the idea about bagging."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 495.0,
+            "end": 520.0,
+            "text": " And here you can see that all the models are trained parallelly with different samples of data.  So this was bagging.  Now you must be thinking that Krish, what is the boosting that we talked about in the second type?  In the case of boosting, we will use weak learners.  I will explain you the details of this when we prepare different algorithms."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 520.0,
+            "end": 533.0,
+            "text": " How do weak learners train?  So what is weak learners?  Let's say that this is my one model M1.  All these models are sequentially connected, not parallelly.  Now these are sequentially connected."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 533.0,
+            "end": 552.0,
+            "text": " A lot of models are sequentially connected.  Let's say this is my M1, this is my M2, this is my M3, this is my M4.  And from here we will give training data.  Now first, this training data will be trained from M1.  It can be any model."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 552.0,
+            "end": 570.0,
+            "text": " But in the future, we will see that bagging and boosting are used in the algorithm.  Internally, the decision tree is used in the algorithm.  Because the power of decision tree is different.  And if there is multiple decision tree, then it solves the problem very well.  Can you make your custom ensemble technique?"
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 570.0,
+            "end": 589.0,
+            "text": " Can you make it with different algorithms?  Yes, definitely, you can make it very easily.  Now what will happen?  When I give training data to M1, then M1 wrongly predicts some data points.  So this wrongly predicted data will only move ahead for M2."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 589.0,
+            "end": 611.0,
+            "text": " So here specifically training will be done for wrongly predicted data.  So here also some data will be wrongly predicted.  So this will go again to the next model.  Since you know that every model predicts something wrong,  so we call it weak learners."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 611.0,
+            "end": 629.0,
+            "text": " And if we combine all these weak learners,  then as a combination sequentially, this will become a strong learner.  When I combine sequentially,  So you must be thinking that how is this, Krish?  Tell me the math."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 629.0,
+            "end": 642.0,
+            "text": " Yes, I will definitely tell you the math.  When I will talk about the algorithm,  there we will discuss specifically about all these things.  Like if I am talking about AdaBoost,  then how will I tell you how weak learners are made in AdaBoost?"
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 642.0,
+            "end": 656.0,
+            "text": " How is the training done?  Similarly, in bagging, I will take the same model of random forest.  Yes, we will also see how training is done in this.  In full detail.  But here was an idea to give you bagging and boosting."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 656.0,
+            "end": 669.0,
+            "text": " And to tell you about them.  And we will take both these techniques as Ensembl techniques.  So I hope you liked this video.  This is a basic idea.  And here I have used many words."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 669.0,
+            "end": 681.0,
+            "text": " Like maximum voting classifier,  according to its related output,  we will calculate its average.  If there is regression value, then its average.  If there is SS001, then according to maximum voting,"
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 681.0,
+            "end": 695.0,
+            "text": " we will take specifically.  And the first example that we are going to see is random forest.  And in random forest, we see that  internally, decision trees are used in random forest.  Okay."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 695.0,
+            "end": 704.0,
+            "text": " Decision trees are used.  So we will see this in depth.  We will understand.  And we are going to see further.  So I hope you liked this video."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 704.0,
+            "end": 712.0,
+            "text": " This was it from my side.  I will see you all in the next video.  In the next video, we will discuss  the in-depth intuition of random forest.  And yes, I will see you all in the next video."
+        },
+        {
+            "number": "26",
+            "title": "Hindi- Ensemble Techniques-Bagging Vs Boosting",
+            "start": 712.0,
+            "end": 714.0,
+            "text": " Bye-bye. Take care."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning. In our old videos, we have seen many algorithms. We have seen decision tree, regressor. Now the time has come to understand about ensemble techniques. These are very important algorithms. Nowadays in Kaggle competitions or any hackathon you will see, many people use these ensemble techniques algorithms. Because through this you get very good accuracy for any problem statement. So if you are new in this video and watching for the first time, please make sure that you subscribe the channel, press the bell notification icon and watch all the videos till the end. Because all the content I teach about data science is very important for interviews. So without wasting any time, I will share my screen. So whenever we talk about ensemble techniques, the most important thing is that there are two types. One is bagging algorithms and one is boosting algorithms. In bagging algorithms, we will study algorithms which we call random forest. In boosting, we specifically study algorithms which we call AdaBoost, GradientBoost, XGBoost and CADBoost. And we are going to study all these algorithms later. Because I will make a detailed video about all these algorithms. But always remember that you can use bagging and boosting to solve both the problem statements. One is regression and the other is classification. So you solve both the problem statements with this technique. But in today's video, we will focus on what is bagging and what is boosting. So the first topic we are going to cover is about bagging. And what happens in bagging? Till now, you have used an algorithm, let's say decision tree. Now decision tree, because an interview question has also come, that why will you use bagging technique like random forest when decision tree is used. Because multiple decision trees are used in random forest. But one thing, so such a question can come that why would you want to use random forest instead of decision tree. Because we can solve the problem statement with decision tree. And we use decision trees in random forest bagging technique. So such type of interview questions can come. But you know one thing, if I talk about decision tree, then you see that there are many chances of overfitting. Now when overfitting happens, then we can say in the case of bias and variance that it has low bias and high variance. It has low bias and high variance. Now when this scenario happens, and this scenario basically happens in the case of overfitting. What does it mean? Your accuracy is good in training data but your bad accuracy is in test data. So when your bad accuracy comes, we call it high variance. When good accuracy comes, we call it low bias. Now how can I bring high variance in low variance with bagging technique? And this will basically help. Bagging technique usually helps. And this bagging technique is nothing but an ensemble technique. So I will give you an idea what happens in bagging technique. So till now we have seen that we have a data set. Let's say this is a data set. We do pre-processing and train it with a model. And there is only one model. This model can be anything like decision tree, logistic regression, or may be bias. After training, it starts giving output or prediction in any new input data. Now this is a simple independent model to use. If I talk about bagging technique, what happens in bagging technique? Let's say we have a data set. Let's say I have so many records in my data set. Now when I have so many data sets, what I will do is I will not use one model, I will use multiple models. Let's say this is my model M1, this is my model M2, and this can be any model. This is model M3, this is model M4. By doing this, I have N number of models. And this model can be any other model. Let's say this can be a name bias, this is logistic, this is decision tree. It can be any other model. It is not compulsory that all models should be same. It can be any model. Now from this data set, I will send sample of data to this model. After that, I will send this model to the second sample of data. I will send this model to the third sample of data. Similarly, I will send different models to different samples of data. Now when I send this data set model, let's say this is D, this is D' This is D'', this is D'', this is D'', this is D''. Always remember that the size of the data size of D' should always be less than D. Because this whole size of data is this much. So this D' should be less than D. This is the condition in bagging technique. Now after giving all this data, I will train this model with this data. I will train this with this model, I will train this with this model. Now when we train with the model, we get accuracy. After that, I will take the mean of all the accuracy of the model. I will take the average. And this average will show us the accuracy of the model. This will show the accuracy of the model. So this is the idea in the whole bagging technique. We will take the sample of data and give it to all the models. And the model will be trained and will show the accuracy related to it. And the final accuracy of the model will be the average accuracy. I will write final accuracy here. But this is fine, you will say that this training was for data. How will it be in the case of test data? Now let's say I have a new record here. Now this new record will go in M1 also. Let's say this is a binary classification. If I say that my model M1 is a binary classification. I gave a new test data. Now when I gave the test data, M1 is giving its output 0. M2 is giving its output 0. M3 is giving its output 0. Let's say the last model is giving its output 1. Now in this case, what should be the output of this test data? So here maximum voting happens. Now when I do maximum voting, you can see that the maximum output here is 0. So this means that if this test data has an output, then its output will be 0. Now what will happen in the case of regression? Now in the case of regression, whenever my new test data will come, then the value will be continuous. So in the case of regression, the output is the average output of all the models. Average output of the models combined. Because in the case of regression, our value will be continuous. So this is basically bagging. What do we do in bagging? We will take a lot of different algorithms. We will give a lot of different samples to all the models from this data. So in the case of regression, the final accuracy will be the average accuracy. In the case of training, whenever we see the test data, then the maximum voting classifier happens. In the case of classification and in the case of regression, we just have to find out the average output of all the models combined. So this was the idea about bagging. And here you can see that all the models are trained parallelly with different samples of data. So this was bagging. Now you must be thinking that Krish, what is the boosting that we talked about in the second type? In the case of boosting, we will use weak learners. I will explain you the details of this when we prepare different algorithms. How do weak learners train? So what is weak learners? Let's say that this is my one model M1. All these models are sequentially connected, not parallelly. Now these are sequentially connected. A lot of models are sequentially connected. Let's say this is my M1, this is my M2, this is my M3, this is my M4. And from here we will give training data. Now first, this training data will be trained from M1. It can be any model. But in the future, we will see that bagging and boosting are used in the algorithm. Internally, the decision tree is used in the algorithm. Because the power of decision tree is different. And if there is multiple decision tree, then it solves the problem very well. Can you make your custom ensemble technique? Can you make it with different algorithms? Yes, definitely, you can make it very easily. Now what will happen? When I give training data to M1, then M1 wrongly predicts some data points. So this wrongly predicted data will only move ahead for M2. So here specifically training will be done for wrongly predicted data. So here also some data will be wrongly predicted. So this will go again to the next model. Since you know that every model predicts something wrong, so we call it weak learners. And if we combine all these weak learners, then as a combination sequentially, this will become a strong learner. When I combine sequentially, So you must be thinking that how is this, Krish? Tell me the math. Yes, I will definitely tell you the math. When I will talk about the algorithm, there we will discuss specifically about all these things. Like if I am talking about AdaBoost, then how will I tell you how weak learners are made in AdaBoost? How is the training done? Similarly, in bagging, I will take the same model of random forest. Yes, we will also see how training is done in this. In full detail. But here was an idea to give you bagging and boosting. And to tell you about them. And we will take both these techniques as Ensembl techniques. So I hope you liked this video. This is a basic idea. And here I have used many words. Like maximum voting classifier, according to its related output, we will calculate its average. If there is regression value, then its average. If there is SS001, then according to maximum voting, we will take specifically. And the first example that we are going to see is random forest. And in random forest, we see that internally, decision trees are used in random forest. Okay. Decision trees are used. So we will see this in depth. We will understand. And we are going to see further. So I hope you liked this video. This was it from my side. I will see you all in the next video. In the next video, we will discuss the in-depth intuition of random forest. And yes, I will see you all in the next video. Bye-bye. Take care."
+}

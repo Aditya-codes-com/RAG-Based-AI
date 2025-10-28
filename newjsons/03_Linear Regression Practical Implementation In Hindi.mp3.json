@@ -1,0 +1,565 @@
+{
+    "chunks": [
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 0.0,
+            "end": 34.0,
+            "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel.  So guys, we will continue the playlist of machine learning and in today's video, we will see the practical implementation of linear regression.  Now whatever implementation I will make you do, I will make sure that how you can play with the parameters of SKlearn linear regression  and how you can make it a good model efficiently.  Now whatever data set I will take, we will do ED and feature engineering there because I will make a separate playlist of ED and feature engineering in Krishna's Hindi channel"
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 34.0,
+            "end": 64.0,
+            "text": " because it is a different detailed process.  So I will try to simplify the projects here but as we go ahead, we will discuss more complex and end to end projects.  So let's go without wasting any time and let's implement linear regression here.  One thing guys, please make sure that you subscribe to the channel, press the bell notification icon and watch the whole video till the end.  All these videos will definitely help you to crack the interview."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 64.0,
+            "end": 97.0,
+            "text": " So let's go guys, we will now see the practical implementation of linear regression.  We will understand the details here, we will discuss about every parameter of linear regression and how to implement it, how to tune it to hyper parameter, we will discuss all these things.  For this problem statement, I will take a data set which we call Boston House Pricing Data Set.  So if you want to import, then we can probably use SKlearn.  So I am going to write here from sklearn.datasets import load underscore Boston."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 97.0,
+            "end": 143.0,
+            "text": " So what is load underscore Boston? Here you will get a data set which basically specifies Boston House Pricing Data Set.  So what we will do with this data set? We will see what is there inside this data set.  So let's go quickly and import some more libraries like import numpy as np, import pandas as pd and import matplotlib.pyplot as plt.  So we are going to import all these libraries and these are all basic libraries which will be very useful for us.  Now the next thing is to load the data set. For data set, I have already used load Boston."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 143.0,
+            "end": 187.0,
+            "text": " So if I write here load underscore Boston and if I call it here, then you will see three things will come according to the key value pairs.  So here you will get a data, so data is a key and its value is this. A target is a separate key and its value is this.  And here if you see feature names and its value is this. So here you can see the entire data clearly.  Now if I go ahead, what are these features? What is this information? These are the names of the features.  So you will get the information of that also here. Per capital crime rate, Jn means proportion of residential land zone for lots over 25,000 sq.ft."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 187.0,
+            "end": 215.0,
+            "text": " There are many such parameters. But always remember that the output features are basically my target.  And what does this target specify? Basically, target specifies the price of the house.  So these are my output features and these are my independent features.  And if you want to know the name of my independent features, then this is your feature name.  So what we will do with this is we will try to construct a data frame."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 215.0,
+            "end": 247.0,
+            "text": " So if I want to make a data frame here, then I will write pd.dataframe and here I will write df.data.  So when I write like this, let's see what is the error. Data frame has no attribute.  There is no problem. I will save this in df.  So if I write df.data, then we know that if I execute df here, then I have three keys here.  Data, target and this is your feature name."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 247.0,
+            "end": 279.0,
+            "text": " So if I write df.data here, then my data frame will be like this.  I hope you are getting it easily.  So this is my data set. So I am going to save this in the data set.  Now if this is my final data set, then you can see all the features here.  Now the main thing is if I want to set up a column here, then I will specifically write df.featureNames in the .columns."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 279.0,
+            "end": 301.0,
+            "text": " So where is df.featureNames coming from? All these feature names will be the names of my columns.  So here is my featureNames.  So I executed here. Now I will go and see my dataset.head.  So all my independent features will be visible here.  So here is my crim, zn, this, this, this, bl, stat, everything."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 301.0,
+            "end": 323.0,
+            "text": " So this is my data set specifically.  Now you need to remember one thing because I have not taken the target feature yet.  So I keep an independent and dependent feature in a different variable.  So here is my independent features and dependent features.  I will keep this in a different variable."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 323.0,
+            "end": 345.0,
+            "text": " I will call x all these independent features which is my data set.  And I will call y, if I write df.target here, then basically my y variable will be made.  So if I execute this and see y, then this is my entire price.  Price of the house.  So it is very clear till here. I have not done anything here in independent and dependent features."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 345.0,
+            "end": 369.0,
+            "text": " Basically we have divided the data.  Now after this step we will write train test split.  Obviously whatever we have to do with our dataset, we have to do with train test split.  So here for train test split, I will search sklearn train test split.  Remember whenever you do not remember anything, you can go here and see the documentation."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 369.0,
+            "end": 392.0,
+            "text": " So from sklearn.modelselection train test split comes.  So I will write here quickly from sklearn.modelselection import train test split.  Now train test split is done.  Now I will copy and paste this thing xtrain, ytrain, all these things.  Because I am going to write the same thing here."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 392.0,
+            "end": 412.0,
+            "text": " I will reduce the size of the dataset.  I will make the dataset 30% which will be my test size.  Now see here my xtrain, xtest, ytrain and ytest.  We will use xtrain and ytrain to train the model.  We will use xtest and ytest to test the model."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 412.0,
+            "end": 429.0,
+            "text": " So here finally I have executed it.  Now I will execute and show the values of xtrain.  So here is my complete values.  xtrain is this, ytrain is this, ytest is this.  Everything is available specifically."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 429.0,
+            "end": 442.0,
+            "text": " So this much is done.  Now what am I going to do in the next step?  I am going to implement linear regression in the next step.  Now to implement linear regression,  This is my xtrain,"
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 442.0,
+            "end": 457.0,
+            "text": " Now to implement linear regression,  First of all I have to import linear regression.  Now from where will it be imported in linear regression?  It is basically inside a model, inside a library which we call linear model.  It is inside sklearn."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 457.0,
+            "end": 474.0,
+            "text": " And what is linear regression?  It is fit intercept true, normalized, it is going to be deprecated very soon.  Now let's understand each and every parameter.  Fit intercept says whether to calculate the intercept for this model.  If set to false, no intercept will be used in calculation."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 474.0,
+            "end": 490.0,
+            "text": " But we obviously have to take this intercept because  Intercept also has a very big importance.  So we will keep the fit intercept by default which is true.  Now normalized bool default is equal to false.  This parameter is ignored when fit intercept is set to false."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 490.0,
+            "end": 506.0,
+            "text": " If true, the independent feature will get normalized before regression.  By subtracting the mean and dividing by L2 norms.  So if I want to standardize or normalize,  Then I will make its value true.  Now default value for fill work is false."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 506.0,
+            "end": 521.0,
+            "text": " So what we will do here is we will try to make it true.  Because by making it true, it can get a good result.  So definitely if you wish to standardize,  Please use standard scalar before calling fit on the estimator with normalized equal to false.  See there are two ways."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 522.0,
+            "end": 543.0,
+            "text": " The first interview question that comes in linear regression is  Do we have to standardize the data or normalize the data?  And always remember that from the theoretical understanding of linear regression,  We know that a gradient descent is formed there.  Now to make gradient descent, we have to standardize the data."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 543.0,
+            "end": 555.0,
+            "text": " So what we will do is normalize.  You can keep the value of normalize true here.  But if you wish to standardize,  If you want to normalize, then you have to do it now.  But we have to standardize in most of the scenarios."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 555.0,
+            "end": 568.0,
+            "text": " So to standardize, we will use standard scalar.  Now what is standard scalar?  Standard scalar basically applies this formula.  We had also studied in statistics.  So let's do standardization here."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 568.0,
+            "end": 584.0,
+            "text": " And according to that, we will standardize x-train with fit transform.  And we will only transform x-test.  And always remember that the output feature should not be done.  So here I write standardization process.  Standardizing the data set."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 584.0,
+            "end": 607.0,
+            "text": " And it is very important to do this because your output model will be very good.  So first thing we see where it is.  It is basically in processing.  So I write here from sklearn.preprocessing import standard scalar.  Now what happens in the next step of standard scalar?"
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 607.0,
+            "end": 617.0,
+            "text": " Always see the documentation.  Understand its process.  So here I will initialize standard scalar.  So I write here scalar is equal to standard scalar.  So I initialized it here."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 617.0,
+            "end": 645.0,
+            "text": " After initializing, all I have to do is that write scalar.fit underscore transform.  So first of all I execute it.  After that I write here scalar.fit underscore transform.  And here I write transform x-train.  Now when I write fit underscore transform is equal to x-train."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 645.0,
+            "end": 665.0,
+            "text": " So the whole x-train data set will be transformed in this formula.  So here you can write fit and then transform.  But here I have done directly fit underscore transform.  And if I execute it, then you see its output comes.  So what I will do with this thing?"
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 665.0,
+            "end": 676.0,
+            "text": " I will put it in x-train.  So this is the step.  Now x-test will also have to do something.  So what I do to x-test?  I write here scalar.transform."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 676.0,
+            "end": 693.0,
+            "text": " Now you tell me why I took fit transform here and why I took transform here.  I have already made such videos in my English channel.  But you definitely give the answer in your comment section.  So this is my x-train and x-test.  I have transformed it."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 693.0,
+            "end": 708.0,
+            "text": " I have made it scalar.  I have standardized it.  If you have to do this again,  Now for the time being we will see this value in x-train.  Earlier it was some other value."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 708.0,
+            "end": 718.0,
+            "text": " It was some such type of value.  If you want to inverse it,  How to inverse it?  You don't have to do anything.  You have to write here scalar.inverse transform."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 718.0,
+            "end": 733.0,
+            "text": " And here you put x-train.  So you will automatically get all the values that were earlier.  So you can do inverse transform anytime.  I hope it was so clear.  I have standardized it."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 733.0,
+            "end": 749.0,
+            "text": " Now I will put the next step from scalar.model selection.  Sorry.  .linear model  And here I have to import linear regression.  Because I have to apply this algorithm."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 749.0,
+            "end": 763.0,
+            "text": " And here we have multiple input features.  So this will be multilinear regression problem.  So here I will do linear regression.  Now while applying linear regression,  If you see the parameters here,"
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 763.0,
+            "end": 774.0,
+            "text": " There are only one or two parameters.  And there are no more parameters than that.  So how can we tune these parameters?  There is one way.  I can use ridge or lasso or elastic net."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 774.0,
+            "end": 791.0,
+            "text": " I have already explained the theory of this in my machine learning playlist.  But we will also use cross validation here.  Now what is cross validation?  Cross validation basically does is  We will divide our training data internally."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 791.0,
+            "end": 811.0,
+            "text": " Basically we will cross validate it by dividing it into multiple train tests.  And every cross validation has a different accuracy.  And we will combine it and find out the mean and get the final output.  So how do we apply cross validation?  So here I will write cross validation."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 811.0,
+            "end": 838.0,
+            "text": " For cross validation we will use a library which we call cross val score.  So here I will write from sklearn.model selection import cross val score.  So we are going to use cross val score specifically.  Now let's see how to use cross val score.  First of all, I will create a regression object by using linear regression."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 838.0,
+            "end": 852.0,
+            "text": " So this is my regression object.  Now see how I use cross val score.  So this is cross val score.  And the first parameter of cross val score will be the estimator which I have created.  So I will write regression here."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 852.0,
+            "end": 868.0,
+            "text": " Comma.  After this my training data set and my test data set.  So here I will write y underscore train.  So obviously I will train in both these data sets.  Here the scoring parameter that is used."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 868.0,
+            "end": 884.0,
+            "text": " We saw that in performance matrix  we saw about R square, adjusted R square in linear regression.  Apart from that we also defined what are the loss functions of linear regression.  Mean squared error, mean absolute error.  So if I have a scoring parameter."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 884.0,
+            "end": 900.0,
+            "text": " If you see here in cross val score.  So if there is confusion in cross val score then I will open it here.  Cross val score.  Cross val score sklearn.  Whenever you see documentation, you will have a better understanding."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 900.0,
+            "end": 913.0,
+            "text": " So here your first parameter goes to estimator.  After that x and y goes.  After that your cross validation goes.  So that much time it will cross validate by checking different accuracy.  And here is scoring."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 913.0,
+            "end": 927.0,
+            "text": " Now this scoring parameter is the parameter of accuracy.  In the case of regression, what loss function do I use?  Mean squared error, mean absolute error.  And if you want to know how different types of scoring parameters are there.  So here is one more thing."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 927.0,
+            "end": 942.0,
+            "text": " If you go to this page where model evaluation is in .html in sklearn.  Here you will see that we use the accuracy of classification.  We use balanced accuracy.  Top k accuracy, F1, F1 micro, macro, weighted.  We use many such examples."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 942.0,
+            "end": 956.0,
+            "text": " Similarly, in the case of regression, we use many.  Negative mean absolute error, negative mean squared error.  If you want to use mean squared error.  I will use this specific thing which we call negative mean squared error.  So from here you can definitely see."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 956.0,
+            "end": 968.0,
+            "text": " And I will copy paste the same thing here.  So this is my negative mean squared error.  So this will be my scoring parameter.  This is not a classification problem, this is a regression problem statement.  That's why I am writing like this."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 968.0,
+            "end": 984.0,
+            "text": " So after that finally I do cross validation 5 times.  If cross validating is happening 5 times.  It means that my 5 different models will not be created in it.  But with different data, the same model will be trained.  So 5 different types of accuracy will come."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 984.0,
+            "end": 997.0,
+            "text": " So this is my whole value.  What I do is, if I execute this.  So see, the mean squared error of my first model which was with the train test.  First cross validation.  Its mean squared error came this much."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 997.0,
+            "end": 1008.0,
+            "text": " After that this much came.  This much came in third, this much came in fourth, this much came in fifth.  If I do cross validation 10.  Then I will get 10 cross validation.  This is my first, second, third, fourth, fifth, sixth."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1008.0,
+            "end": 1022.0,
+            "text": " So I will call this mean squared error.  This will be my list.  And after that if I have to calculate its mean.  Then I will write here np.mean of MSE.  So this is my final output."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1022.0,
+            "end": 1035.0,
+            "text": " So this is my final MSE, mean squared error.  It means after this much cross validation.  My MSE is coming out very good.  And always remember this should be minimum.  Because mean squared error is what?"
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1035.0,
+            "end": 1048.0,
+            "text": " It is the difference between predicted and truth value.  So we should minimize it.  Now we have done this much.  Now what should be the next step?  Next step basically is we will do prediction."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1048.0,
+            "end": 1068.0,
+            "text": " Now here we will do prediction in our test data.  So here I will specifically write regression.predict.  Regression.predict.  And always remember guys whenever we are verifying this.  Focus every parameter very well."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1068.0,
+            "end": 1085.0,
+            "text": " So regression.predict and here I will specifically write xtest.  And this will be my reg.predict.  And this is done.  Let's see what will be the output.  We are going to do predict in this."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1085.0,
+            "end": 1101.0,
+            "text": " We have not called fit.  So now what I do in next step?  Here we have missed one thing to fit.  So cross validation obviously my value is coming out as minus 25.  But we have to fit definitely."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1101.0,
+            "end": 1116.0,
+            "text": " So regression.fit on x, y.  So I do this thing.  So this is my linear regression object.  And I have also checked with cross validation.  And I don't give x, y."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1116.0,
+            "end": 1132.0,
+            "text": " I give x train.  x train and y train.  Always remember that I have verified with cross validation that how much I get here.  Negative mean squared error.  So this is done."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1132.0,
+            "end": 1143.0,
+            "text": " Now I will execute this.  This is my execution.  reg underscore red.  And I have executed this.  So my entire prediction of values is here."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1143.0,
+            "end": 1154.0,
+            "text": " Now is this prediction correct or not?  How is this prediction?  If we want to see it then what we will do?  We will specifically compare this with our truth value.  Where is our truth value?"
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1154.0,
+            "end": 1162.0,
+            "text": " Our truth value is y test.  Our truth value is y test.  So how will we do this?  What I do here?  I import a seaborn."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1162.0,
+            "end": 1177.0,
+            "text": " Now I will see this basically in a visualized way.  Here I use sns.distplot.  Distplot means distance plot.  And here I will write my prediction values.  What is this?"
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1177.0,
+            "end": 1197.0,
+            "text": " reg underscore red, y underscore test.  If I subtract these two predictions and see.  See how I am comparing here.  Because this is a regression problem statement.  If I subtract this and see, something like this is coming."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1197.0,
+            "end": 1212.0,
+            "text": " What is this coming?  Something like this is coming.  Now let's say I use another parameter here.  Where I write kde.  There is a good parameter in distplot which we call kde."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1212.0,
+            "end": 1229.0,
+            "text": " It is done, kind is done.  In kind we basically use kde plot.  Kind is equal to kde.  So I write here kind is equal to kde.  So you see here guys, this type of graph is being created."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1229.0,
+            "end": 1246.0,
+            "text": " This type of graph is being created.  It means the difference between the prediction and the test is good.  Its variance is very less.  There are many points between plus 10 and minus 10.  And the difference of remaining outliers is high."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1246.0,
+            "end": 1267.0,
+            "text": " But the difference between the rest is between minus 10 and plus 10.  So from this we get an assumption that my data set is good.  Now we can do one more thing in this.  When we are doing this prediction,  Always remember that this x test and x training is done by standardizing."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1267.0,
+            "end": 1281.0,
+            "text": " If we will do it in inverse, then this graph will shift to the left side.  So always remember that the variance is very less here.  Minus 10 to plus 10.  So this is a very good thing.  It means my model has done a good prediction."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1281.0,
+            "end": 1302.0,
+            "text": " Apart from this, you can also use sklearn.metrics to import R2.  So let's see R2.  R2 score.  You can use R2 score.  I write the score here."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1302.0,
+            "end": 1322.0,
+            "text": " I call R2 score.  And this will be my value.  So if I see both of them and the value of the score,  Then I get my R2 square.  There is no default function for adjusted R2."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1322.0,
+            "end": 1341.0,
+            "text": " So you have to apply the formula that I told you in the theoretical.  So I hope you understood this.  The end to end practical implementation.  And how I applied cross validation and got this specific thing.  By applying the same regression algorithm."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1341.0,
+            "end": 1355.0,
+            "text": " And always remember that you have to fit this.  I will tell you one more technique in the later stages.  How can we do this with grid search CV.  We can do it with grid search CV with different parameters.  I will apply that in the next algorithm."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1355.0,
+            "end": 1366.0,
+            "text": " Because there are very few parameters in linear regression.  With which you can tune the hyper parameter.  There is nothing like this.  You have seen it in the documentation.  So that's why I did fit and this."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1366.0,
+            "end": 1376.0,
+            "text": " So the first step is you took the dataset.  Clean, weaning, EDA, do all that.  Standardize the dataset.  And tell the difference between fit and transform.  Why was the transform used?"
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1376.0,
+            "end": 1385.0,
+            "text": " After that I applied linear regression.  After that I applied cross val score.  After that I did prediction.  And finally I got this output.  Its difference was very less."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1385.0,
+            "end": 1395.0,
+            "text": " Minus 10 to plus 10.  And I am calculating R square.  So I am getting 66%.  And obviously linear regression makes a straight line.  So its error rate is a little high."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1395.0,
+            "end": 1404.0,
+            "text": " But when we will see later,  Different techniques, this accuracy will increase.  Okay.  So I hope you liked this video.  This was it from my side."
+        },
+        {
+            "number": "03",
+            "title": "Linear Regression Practical Implementation In Hindi",
+            "start": 1404.0,
+            "end": 1409.0,
+            "text": " Please make sure that you subscribe the channel.  I will see you in the next video.  Have a great day. Thank you and all.  Bye."
+        }
+    ],
+    "text": " Hello all, my name is Krishnayak and welcome to my YouTube channel. So guys, we will continue the playlist of machine learning and in today's video, we will see the practical implementation of linear regression. Now whatever implementation I will make you do, I will make sure that how you can play with the parameters of SKlearn linear regression and how you can make it a good model efficiently. Now whatever data set I will take, we will do ED and feature engineering there because I will make a separate playlist of ED and feature engineering in Krishna's Hindi channel because it is a different detailed process. So I will try to simplify the projects here but as we go ahead, we will discuss more complex and end to end projects. So let's go without wasting any time and let's implement linear regression here. One thing guys, please make sure that you subscribe to the channel, press the bell notification icon and watch the whole video till the end. All these videos will definitely help you to crack the interview. So let's go guys, we will now see the practical implementation of linear regression. We will understand the details here, we will discuss about every parameter of linear regression and how to implement it, how to tune it to hyper parameter, we will discuss all these things. For this problem statement, I will take a data set which we call Boston House Pricing Data Set. So if you want to import, then we can probably use SKlearn. So I am going to write here from sklearn.datasets import load underscore Boston. So what is load underscore Boston? Here you will get a data set which basically specifies Boston House Pricing Data Set. So what we will do with this data set? We will see what is there inside this data set. So let's go quickly and import some more libraries like import numpy as np, import pandas as pd and import matplotlib.pyplot as plt. So we are going to import all these libraries and these are all basic libraries which will be very useful for us. Now the next thing is to load the data set. For data set, I have already used load Boston. So if I write here load underscore Boston and if I call it here, then you will see three things will come according to the key value pairs. So here you will get a data, so data is a key and its value is this. A target is a separate key and its value is this. And here if you see feature names and its value is this. So here you can see the entire data clearly. Now if I go ahead, what are these features? What is this information? These are the names of the features. So you will get the information of that also here. Per capital crime rate, Jn means proportion of residential land zone for lots over 25,000 sq.ft. There are many such parameters. But always remember that the output features are basically my target. And what does this target specify? Basically, target specifies the price of the house. So these are my output features and these are my independent features. And if you want to know the name of my independent features, then this is your feature name. So what we will do with this is we will try to construct a data frame. So if I want to make a data frame here, then I will write pd.dataframe and here I will write df.data. So when I write like this, let's see what is the error. Data frame has no attribute. There is no problem. I will save this in df. So if I write df.data, then we know that if I execute df here, then I have three keys here. Data, target and this is your feature name. So if I write df.data here, then my data frame will be like this. I hope you are getting it easily. So this is my data set. So I am going to save this in the data set. Now if this is my final data set, then you can see all the features here. Now the main thing is if I want to set up a column here, then I will specifically write df.featureNames in the .columns. So where is df.featureNames coming from? All these feature names will be the names of my columns. So here is my featureNames. So I executed here. Now I will go and see my dataset.head. So all my independent features will be visible here. So here is my crim, zn, this, this, this, bl, stat, everything. So this is my data set specifically. Now you need to remember one thing because I have not taken the target feature yet. So I keep an independent and dependent feature in a different variable. So here is my independent features and dependent features. I will keep this in a different variable. I will call x all these independent features which is my data set. And I will call y, if I write df.target here, then basically my y variable will be made. So if I execute this and see y, then this is my entire price. Price of the house. So it is very clear till here. I have not done anything here in independent and dependent features. Basically we have divided the data. Now after this step we will write train test split. Obviously whatever we have to do with our dataset, we have to do with train test split. So here for train test split, I will search sklearn train test split. Remember whenever you do not remember anything, you can go here and see the documentation. So from sklearn.modelselection train test split comes. So I will write here quickly from sklearn.modelselection import train test split. Now train test split is done. Now I will copy and paste this thing xtrain, ytrain, all these things. Because I am going to write the same thing here. I will reduce the size of the dataset. I will make the dataset 30% which will be my test size. Now see here my xtrain, xtest, ytrain and ytest. We will use xtrain and ytrain to train the model. We will use xtest and ytest to test the model. So here finally I have executed it. Now I will execute and show the values of xtrain. So here is my complete values. xtrain is this, ytrain is this, ytest is this. Everything is available specifically. So this much is done. Now what am I going to do in the next step? I am going to implement linear regression in the next step. Now to implement linear regression, This is my xtrain, Now to implement linear regression, First of all I have to import linear regression. Now from where will it be imported in linear regression? It is basically inside a model, inside a library which we call linear model. It is inside sklearn. And what is linear regression? It is fit intercept true, normalized, it is going to be deprecated very soon. Now let's understand each and every parameter. Fit intercept says whether to calculate the intercept for this model. If set to false, no intercept will be used in calculation. But we obviously have to take this intercept because Intercept also has a very big importance. So we will keep the fit intercept by default which is true. Now normalized bool default is equal to false. This parameter is ignored when fit intercept is set to false. If true, the independent feature will get normalized before regression. By subtracting the mean and dividing by L2 norms. So if I want to standardize or normalize, Then I will make its value true. Now default value for fill work is false. So what we will do here is we will try to make it true. Because by making it true, it can get a good result. So definitely if you wish to standardize, Please use standard scalar before calling fit on the estimator with normalized equal to false. See there are two ways. The first interview question that comes in linear regression is Do we have to standardize the data or normalize the data? And always remember that from the theoretical understanding of linear regression, We know that a gradient descent is formed there. Now to make gradient descent, we have to standardize the data. So what we will do is normalize. You can keep the value of normalize true here. But if you wish to standardize, If you want to normalize, then you have to do it now. But we have to standardize in most of the scenarios. So to standardize, we will use standard scalar. Now what is standard scalar? Standard scalar basically applies this formula. We had also studied in statistics. So let's do standardization here. And according to that, we will standardize x-train with fit transform. And we will only transform x-test. And always remember that the output feature should not be done. So here I write standardization process. Standardizing the data set. And it is very important to do this because your output model will be very good. So first thing we see where it is. It is basically in processing. So I write here from sklearn.preprocessing import standard scalar. Now what happens in the next step of standard scalar? Always see the documentation. Understand its process. So here I will initialize standard scalar. So I write here scalar is equal to standard scalar. So I initialized it here. After initializing, all I have to do is that write scalar.fit underscore transform. So first of all I execute it. After that I write here scalar.fit underscore transform. And here I write transform x-train. Now when I write fit underscore transform is equal to x-train. So the whole x-train data set will be transformed in this formula. So here you can write fit and then transform. But here I have done directly fit underscore transform. And if I execute it, then you see its output comes. So what I will do with this thing? I will put it in x-train. So this is the step. Now x-test will also have to do something. So what I do to x-test? I write here scalar.transform. Now you tell me why I took fit transform here and why I took transform here. I have already made such videos in my English channel. But you definitely give the answer in your comment section. So this is my x-train and x-test. I have transformed it. I have made it scalar. I have standardized it. If you have to do this again, Now for the time being we will see this value in x-train. Earlier it was some other value. It was some such type of value. If you want to inverse it, How to inverse it? You don't have to do anything. You have to write here scalar.inverse transform. And here you put x-train. So you will automatically get all the values that were earlier. So you can do inverse transform anytime. I hope it was so clear. I have standardized it. Now I will put the next step from scalar.model selection. Sorry. .linear model And here I have to import linear regression. Because I have to apply this algorithm. And here we have multiple input features. So this will be multilinear regression problem. So here I will do linear regression. Now while applying linear regression, If you see the parameters here, There are only one or two parameters. And there are no more parameters than that. So how can we tune these parameters? There is one way. I can use ridge or lasso or elastic net. I have already explained the theory of this in my machine learning playlist. But we will also use cross validation here. Now what is cross validation? Cross validation basically does is We will divide our training data internally. Basically we will cross validate it by dividing it into multiple train tests. And every cross validation has a different accuracy. And we will combine it and find out the mean and get the final output. So how do we apply cross validation? So here I will write cross validation. For cross validation we will use a library which we call cross val score. So here I will write from sklearn.model selection import cross val score. So we are going to use cross val score specifically. Now let's see how to use cross val score. First of all, I will create a regression object by using linear regression. So this is my regression object. Now see how I use cross val score. So this is cross val score. And the first parameter of cross val score will be the estimator which I have created. So I will write regression here. Comma. After this my training data set and my test data set. So here I will write y underscore train. So obviously I will train in both these data sets. Here the scoring parameter that is used. We saw that in performance matrix we saw about R square, adjusted R square in linear regression. Apart from that we also defined what are the loss functions of linear regression. Mean squared error, mean absolute error. So if I have a scoring parameter. If you see here in cross val score. So if there is confusion in cross val score then I will open it here. Cross val score. Cross val score sklearn. Whenever you see documentation, you will have a better understanding. So here your first parameter goes to estimator. After that x and y goes. After that your cross validation goes. So that much time it will cross validate by checking different accuracy. And here is scoring. Now this scoring parameter is the parameter of accuracy. In the case of regression, what loss function do I use? Mean squared error, mean absolute error. And if you want to know how different types of scoring parameters are there. So here is one more thing. If you go to this page where model evaluation is in .html in sklearn. Here you will see that we use the accuracy of classification. We use balanced accuracy. Top k accuracy, F1, F1 micro, macro, weighted. We use many such examples. Similarly, in the case of regression, we use many. Negative mean absolute error, negative mean squared error. If you want to use mean squared error. I will use this specific thing which we call negative mean squared error. So from here you can definitely see. And I will copy paste the same thing here. So this is my negative mean squared error. So this will be my scoring parameter. This is not a classification problem, this is a regression problem statement. That's why I am writing like this. So after that finally I do cross validation 5 times. If cross validating is happening 5 times. It means that my 5 different models will not be created in it. But with different data, the same model will be trained. So 5 different types of accuracy will come. So this is my whole value. What I do is, if I execute this. So see, the mean squared error of my first model which was with the train test. First cross validation. Its mean squared error came this much. After that this much came. This much came in third, this much came in fourth, this much came in fifth. If I do cross validation 10. Then I will get 10 cross validation. This is my first, second, third, fourth, fifth, sixth. So I will call this mean squared error. This will be my list. And after that if I have to calculate its mean. Then I will write here np.mean of MSE. So this is my final output. So this is my final MSE, mean squared error. It means after this much cross validation. My MSE is coming out very good. And always remember this should be minimum. Because mean squared error is what? It is the difference between predicted and truth value. So we should minimize it. Now we have done this much. Now what should be the next step? Next step basically is we will do prediction. Now here we will do prediction in our test data. So here I will specifically write regression.predict. Regression.predict. And always remember guys whenever we are verifying this. Focus every parameter very well. So regression.predict and here I will specifically write xtest. And this will be my reg.predict. And this is done. Let's see what will be the output. We are going to do predict in this. We have not called fit. So now what I do in next step? Here we have missed one thing to fit. So cross validation obviously my value is coming out as minus 25. But we have to fit definitely. So regression.fit on x, y. So I do this thing. So this is my linear regression object. And I have also checked with cross validation. And I don't give x, y. I give x train. x train and y train. Always remember that I have verified with cross validation that how much I get here. Negative mean squared error. So this is done. Now I will execute this. This is my execution. reg underscore red. And I have executed this. So my entire prediction of values is here. Now is this prediction correct or not? How is this prediction? If we want to see it then what we will do? We will specifically compare this with our truth value. Where is our truth value? Our truth value is y test. Our truth value is y test. So how will we do this? What I do here? I import a seaborn. Now I will see this basically in a visualized way. Here I use sns.distplot. Distplot means distance plot. And here I will write my prediction values. What is this? reg underscore red, y underscore test. If I subtract these two predictions and see. See how I am comparing here. Because this is a regression problem statement. If I subtract this and see, something like this is coming. What is this coming? Something like this is coming. Now let's say I use another parameter here. Where I write kde. There is a good parameter in distplot which we call kde. It is done, kind is done. In kind we basically use kde plot. Kind is equal to kde. So I write here kind is equal to kde. So you see here guys, this type of graph is being created. This type of graph is being created. It means the difference between the prediction and the test is good. Its variance is very less. There are many points between plus 10 and minus 10. And the difference of remaining outliers is high. But the difference between the rest is between minus 10 and plus 10. So from this we get an assumption that my data set is good. Now we can do one more thing in this. When we are doing this prediction, Always remember that this x test and x training is done by standardizing. If we will do it in inverse, then this graph will shift to the left side. So always remember that the variance is very less here. Minus 10 to plus 10. So this is a very good thing. It means my model has done a good prediction. Apart from this, you can also use sklearn.metrics to import R2. So let's see R2. R2 score. You can use R2 score. I write the score here. I call R2 score. And this will be my value. So if I see both of them and the value of the score, Then I get my R2 square. There is no default function for adjusted R2. So you have to apply the formula that I told you in the theoretical. So I hope you understood this. The end to end practical implementation. And how I applied cross validation and got this specific thing. By applying the same regression algorithm. And always remember that you have to fit this. I will tell you one more technique in the later stages. How can we do this with grid search CV. We can do it with grid search CV with different parameters. I will apply that in the next algorithm. Because there are very few parameters in linear regression. With which you can tune the hyper parameter. There is nothing like this. You have seen it in the documentation. So that's why I did fit and this. So the first step is you took the dataset. Clean, weaning, EDA, do all that. Standardize the dataset. And tell the difference between fit and transform. Why was the transform used? After that I applied linear regression. After that I applied cross val score. After that I did prediction. And finally I got this output. Its difference was very less. Minus 10 to plus 10. And I am calculating R square. So I am getting 66%. And obviously linear regression makes a straight line. So its error rate is a little high. But when we will see later, Different techniques, this accuracy will increase. Okay. So I hope you liked this video. This was it from my side. Please make sure that you subscribe the channel. I will see you in the next video. Have a great day. Thank you and all. Bye."
+}

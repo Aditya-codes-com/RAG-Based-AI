@@ -1,0 +1,159 @@
+{
+    "chunks": [
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 0.0,
+            "end": 23.0,
+            "text": " Hello all, my name is Prashnak and welcome to my YouTube channel.  So guys, we will continue the playlist of automated EDA.  And in today's video, we will talk about an amazing library which is called as Sulk Bills.  In our previous videos, we have seen about Pandas profiling, about AutoViz.  And you can see that with just three lines of code, how easily we can do EDA, that is Exploratory Data Analysis."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 23.0,
+            "end": 56.0,
+            "text": " But always remember this thing, the final aim of the Exploratory Data Analysis is to analyze the data, is to understand the data.  It means understanding the data is your most important task in EDA.  And all these libraries are very helpful if you have already developed a good proficiency in EDA.  Your task, your work can be done very quickly and all this can definitely be used in the industries.  So let's talk about SweetWiz library, an amazing library."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 56.0,
+            "end": 73.0,
+            "text": " I share my screen.  So this is SweetWiz and you can see how well an HTML report is made according to the data.  Whatever data you have, everything can be made according to that data.  So this is its page by page.  I will tell you step by step."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 73.0,
+            "end": 101.0,
+            "text": " After that, I will also tell you how you can practice the next thing for any data set.  So first thing to start, we have to install SweetWiz library and you can write pip install SweetWiz and the installation will be done automatically.  Now I take a random data set here.  Diamonds data set, Titanic data set, Iris data set, but many people know about the Titanic data set.  So I execute it."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 101.0,
+            "end": 126.0,
+            "text": " And I will also show you how this data set is.  And why do we usually tell this data set in examples?  Because it has all types of variables, categorical variables, missing values, numerical features, discrete numerical features, many different features.  Now see the magic of SweetWiz.  What can SweetWiz do in their case?"
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 126.0,
+            "end": 150.0,
+            "text": " Now I will write import SweetWiz as sv here.  And then I will put sv.analyze of this data frame here.  And I will write show underscore html here.  So as I write this, you will see that SweetWiz underscore report dot html will be created automatically.  Now I will execute this data set."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 150.0,
+            "end": 172.0,
+            "text": " It is a big data set with many features.  We can see how fast this is happening.  Now see here SweetWiz underscore report dot html was generated in notebook slash Clover lab.  So if you click here in the folder, then your html page opens here.  I download it because it is a complete report."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 172.0,
+            "end": 189.0,
+            "text": " You can also convert it to pdf later.  And after that I execute it.  Now here is the complete html pages and all the features have been told.  Now see what is the most amazing thing in it.  Let's zoom in a little bit here."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 189.0,
+            "end": 206.0,
+            "text": " You can see here that there is some information about the survive column.  There is information about the passenger class.  There is some information about the sex column.  And automatically it is also detecting missing values.  See there is so much percentage of missing values in age."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 206.0,
+            "end": 219.0,
+            "text": " There is no such percentage of missing values in siblings and spouse.  So here you see that there are missing values in two specific rows in Embark.  There are no missing values in the class.  Who adult underscore male.  There are a lot of missing values in the deck."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 219.0,
+            "end": 234.0,
+            "text": " It is treating 77% of the red mark.  And here as I said, there are both categorical and numerical features.  Now let's go to the right-hand side graph.  If you understand, I clicked the survive column.  You know that the output here will be 0 and 1."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 234.0,
+            "end": 250.0,
+            "text": " So according to that, it automatically makes a specific type of bar chart.  Because it is considering 0 and 1 as binary categories.  So here you have categories, which are the top categories.  0 is the most present, 1 is the least present.  And your total value is 891."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 250.0,
+            "end": 267.0,
+            "text": " So you are able to see all this information very well.  If I go to the right-hand side, then you see that according to the survive column,  There is a lot of information given.  Which is this specific information.  So in survive, alive 1.0 provides information."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 267.0,
+            "end": 288.0,
+            "text": " Here categorical association, uncertainty, coefficient 0 to 1.  So it is basically comparing very well.  So here you can see all this information is easily available to you.  Here you can see this feature gives information on survive.  You can get all the information very clearly."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 288.0,
+            "end": 305.0,
+            "text": " Because I turn my face this way so that I can show you this whole thing.  This is very important information.  Data is everything with correlation.  You can see everything very clearly here.  If I select another one, like passenger class."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 305.0,
+            "end": 323.0,
+            "text": " Now you can also give this specific information about the passenger class.  It is given about correlation, it is given about correlation ratio.  And if I go down like this, then see here,  Fair with age, all the correlation is also being shown of the passenger class.  Similarly, I select other columns, all the information is available to you."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 323.0,
+            "end": 341.0,
+            "text": " So this is an amazing thing because if I talk,  And see, I clicked here on association.  If I show on the right hand side, all the associations,  Which we basically use coefficient correlation, Pearson correlation.  It is shown specifically in all things here."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 341.0,
+            "end": 358.0,
+            "text": " If I zoom out, you will see all this data.  It is a very amazing thing, what do you say?  So much information, so much beautiful thing.  Definitely very difficult to find all the places.  So this is the whole thing, you can explore every data point."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 358.0,
+            "end": 376.0,
+            "text": " If you send this HTML page to a stakeholder, he will be very impressed with all these things.  And here you can see, this is a very interactive HTML page.  Here you get all the information.  Now let's say we select age.  So if I show on the right hand side, age is a continuous feature."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 376.0,
+            "end": 397.0,
+            "text": " So here, with respect to that specific value, this is giving the value probability of PDF function type.  And here you can see, most frequent value, smallest value, largest value.  All the information is very clearly given.  So this is an amazing thing, considering a suite based library.  You should definitely check with any data set."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 397.0,
+            "end": 410.0,
+            "text": " Why will it be quickly? Because it makes an interactive HTML, which also does analysis.  So I hope you liked the video.  Please make sure that you subscribe the channel.  Press the bell notification icon.  I will meet you in the next video."
+        },
+        {
+            "number": "31",
+            "title": "In-depth EDA Using SweetViz Library In 2 Lines Of Code- Krish Naik Hindi",
+            "start": 410.0,
+            "end": 412.0,
+            "text": " Thank you, Vandal. Bye-bye. Take care."
+        }
+    ],
+    "text": " Hello all, my name is Prashnak and welcome to my YouTube channel. So guys, we will continue the playlist of automated EDA. And in today's video, we will talk about an amazing library which is called as Sulk Bills. In our previous videos, we have seen about Pandas profiling, about AutoViz. And you can see that with just three lines of code, how easily we can do EDA, that is Exploratory Data Analysis. But always remember this thing, the final aim of the Exploratory Data Analysis is to analyze the data, is to understand the data. It means understanding the data is your most important task in EDA. And all these libraries are very helpful if you have already developed a good proficiency in EDA. Your task, your work can be done very quickly and all this can definitely be used in the industries. So let's talk about SweetWiz library, an amazing library. I share my screen. So this is SweetWiz and you can see how well an HTML report is made according to the data. Whatever data you have, everything can be made according to that data. So this is its page by page. I will tell you step by step. After that, I will also tell you how you can practice the next thing for any data set. So first thing to start, we have to install SweetWiz library and you can write pip install SweetWiz and the installation will be done automatically. Now I take a random data set here. Diamonds data set, Titanic data set, Iris data set, but many people know about the Titanic data set. So I execute it. And I will also show you how this data set is. And why do we usually tell this data set in examples? Because it has all types of variables, categorical variables, missing values, numerical features, discrete numerical features, many different features. Now see the magic of SweetWiz. What can SweetWiz do in their case? Now I will write import SweetWiz as sv here. And then I will put sv.analyze of this data frame here. And I will write show underscore html here. So as I write this, you will see that SweetWiz underscore report dot html will be created automatically. Now I will execute this data set. It is a big data set with many features. We can see how fast this is happening. Now see here SweetWiz underscore report dot html was generated in notebook slash Clover lab. So if you click here in the folder, then your html page opens here. I download it because it is a complete report. You can also convert it to pdf later. And after that I execute it. Now here is the complete html pages and all the features have been told. Now see what is the most amazing thing in it. Let's zoom in a little bit here. You can see here that there is some information about the survive column. There is information about the passenger class. There is some information about the sex column. And automatically it is also detecting missing values. See there is so much percentage of missing values in age. There is no such percentage of missing values in siblings and spouse. So here you see that there are missing values in two specific rows in Embark. There are no missing values in the class. Who adult underscore male. There are a lot of missing values in the deck. It is treating 77% of the red mark. And here as I said, there are both categorical and numerical features. Now let's go to the right-hand side graph. If you understand, I clicked the survive column. You know that the output here will be 0 and 1. So according to that, it automatically makes a specific type of bar chart. Because it is considering 0 and 1 as binary categories. So here you have categories, which are the top categories. 0 is the most present, 1 is the least present. And your total value is 891. So you are able to see all this information very well. If I go to the right-hand side, then you see that according to the survive column, There is a lot of information given. Which is this specific information. So in survive, alive 1.0 provides information. Here categorical association, uncertainty, coefficient 0 to 1. So it is basically comparing very well. So here you can see all this information is easily available to you. Here you can see this feature gives information on survive. You can get all the information very clearly. Because I turn my face this way so that I can show you this whole thing. This is very important information. Data is everything with correlation. You can see everything very clearly here. If I select another one, like passenger class. Now you can also give this specific information about the passenger class. It is given about correlation, it is given about correlation ratio. And if I go down like this, then see here, Fair with age, all the correlation is also being shown of the passenger class. Similarly, I select other columns, all the information is available to you. So this is an amazing thing because if I talk, And see, I clicked here on association. If I show on the right hand side, all the associations, Which we basically use coefficient correlation, Pearson correlation. It is shown specifically in all things here. If I zoom out, you will see all this data. It is a very amazing thing, what do you say? So much information, so much beautiful thing. Definitely very difficult to find all the places. So this is the whole thing, you can explore every data point. If you send this HTML page to a stakeholder, he will be very impressed with all these things. And here you can see, this is a very interactive HTML page. Here you get all the information. Now let's say we select age. So if I show on the right hand side, age is a continuous feature. So here, with respect to that specific value, this is giving the value probability of PDF function type. And here you can see, most frequent value, smallest value, largest value. All the information is very clearly given. So this is an amazing thing, considering a suite based library. You should definitely check with any data set. Why will it be quickly? Because it makes an interactive HTML, which also does analysis. So I hope you liked the video. Please make sure that you subscribe the channel. Press the bell notification icon. I will meet you in the next video. Thank you, Vandal. Bye-bye. Take care."
+}
